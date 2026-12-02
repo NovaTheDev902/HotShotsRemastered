@@ -1,0 +1,8 @@
+load overlay at 001e57d0
+  From: 001003d4 To: 001e57d0 Type: PARAM Op: 0 ANALYSIS function=FUN_001002a0
+load overlay at 201e57d0
+load overlay at 302e57d0
+system.bin at 001e5780
+  From: 00100274 To: 001e5780 Type: PARAM Op: 0 ANALYSIS function=FUN_00100230
+system.bin at 201e5780
+system.bin at 302e5780

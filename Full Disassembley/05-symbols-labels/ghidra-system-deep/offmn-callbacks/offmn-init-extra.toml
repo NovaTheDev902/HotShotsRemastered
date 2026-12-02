@@ -1,0 +1,9 @@
+[general]
+input = "port/work/overlay-analysis-inputs/OFFMN.elf"
+output = "port/work/hot-shots-fore/ghidra-system-deep/offmn-callbacks/recomp-output/"
+ghidra_output = "port/work/hot-shots-fore/ghidra-system-deep/offmn-callbacks/offmn-init-extra-functions.csv"
+single_file_output = false
+patch_syscalls = false
+patch_cop0 = true
+patch_cache = true
+stubs = []

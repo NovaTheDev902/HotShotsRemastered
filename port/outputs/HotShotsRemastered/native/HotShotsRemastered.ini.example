@@ -1,0 +1,47 @@
+# Hot Shots Golf Fore! native port settings.
+# Copy to HotShotsRemastered.ini next to HotShotsRemastered.exe and edit.
+# A setting also given as an environment variable uses the environment value.
+
+# ---- Disc ----
+# Folder holding the extracted disc, or a disc image.
+#PS2X_CD_ROOT=C:\Games\HotShotsGolfFore
+#PS2X_CD_IMAGE=C:\Games\Hot Shots Golf Fore!.iso
+
+# ---- Display ----
+# Internal render scale. 1 = native PS2 size; 3 draws about 1920x1344 for 1080p output.
+PS2X_GS_HW_SCALE=3
+# Window size in pixels.
+HOTSHOTS_WINDOW_WIDTH=1920
+HOTSHOTS_WINDOW_HEIGHT=1080
+# Start in borderless fullscreen. Alt+Enter toggles it at any time.
+HOTSHOTS_FULLSCREEN=0
+# 16:9 field of view in menus and play, and 16:9 output. 0 keeps the original 4:3.
+HOTSHOTS_WIDESCREEN=1
+# Progressive output instead of interlaced fields (removes the shake). 0 restores interlace.
+HOTSHOTS_NO_INTERLACE=1
+# Correct alpha shading on the shot meter. 0 keeps the original look.
+HOTSHOTS_SHOT_METER_FIX=1
+# Output aspect override, e.g. 21:9 (normally set by HOTSHOTS_WIDESCREEN).
+#HOTSHOTS_ASPECT=16:9
+
+# ---- Sound ----
+# Emulated SPU2 sound output. 0 turns it off (silent, or the old sample guesser).
+HOTSHOTS_SPU2_OUTPUT=1
+
+# ---- Controller ----
+# Controller vibration (XInput controllers). 0 turns it off.
+HOTSHOTS_RUMBLE=1
+
+# ---- Speed ----
+# VU1 programs on their own thread. 0 runs them on the game thread (for comparison or if
+# something draws wrongly).
+HOTSHOTS_VU1_THREAD=0
+# Translated VU1 and IOP code. 0 falls back to the interpreters (slower, for comparison).
+HOTSHOTS_VU_AOT=1
+HOTSHOTS_IOP_AOT=1
+# EE cycles between IOP runs.
+HOTSHOTS_IOP_BATCH=2048
+
+# ---- Movies ----
+# Skip the intro movies.
+#HOTSHOTS_SKIP_MOVIES=1

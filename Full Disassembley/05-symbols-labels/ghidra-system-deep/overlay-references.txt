@@ -1,0 +1,14 @@
+load overlay at 001e57d0
+  From: 001003d4 To: 001e57d0 Type: PARAM Op: 0 ANALYSIS function=FUN_001002a0
+load overlay at 201e57d0
+load overlay at 302e57d0
+system.bin at 001e5780
+system.bin at 0022cca0
+system.bin at 201e5780
+system.bin at 2022cca0
+system.bin at 302e5780
+system.bin at 3032cca0
+MWo3 at 0022cc80
+  From: _elfSectionHeaders::00000084 To: 0022cc80 Type: DATA Op: 0 IMPORTED function=unknown
+MWo3 at 2022cc80
+MWo3 at 3032cc80

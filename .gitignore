@@ -1,0 +1,51 @@
+# Retail disc image and everything extracted or derived from it
+*.iso
+*.PSS
+Full Disassembley/01-iso-extraction/
+Full Disassembley/**/SCUS_974.01
+Full Disassembley/**/*.ELF
+Full Disassembley/**/*.BIN
+port/work/hotshots-prepared/
+port/work/hotshots-disc/
+port/work/vu1-captures/
+
+# Bulk decompiler/disassembler output (regenerable from the Ghidra scripts)
+Full Disassembley/**/decompiled-all/
+Full Disassembley/**/disassembly.txt
+Full Disassembley/**/*-output/
+Full Disassembley/**/*.cpp
+Full Disassembley/**/*.c
+
+# Nested runtime repositories have their own history
+port/work/PS2Recomp/
+port/work/native-runtime-candidate/
+
+# Generated translations, builds and probe output
+port/work/hotshots-generated/
+port/work/hotshots-native-build/
+port/work/clean/
+port/work/ps2recomp-build/
+port/work/hot-shots-fore/
+port/work/ghidra-projects/
+*.log
+*.ram
+*.tlog
+*.obj
+*.pdb
+*.exe
+
+# Memory-card host folders and Python caches
+mc0/
+mc1/
+__pycache__/
+*.pyc
+
+# Local game research, generated outputs and machine-specific workbench
+/Easter Eggs/
+/port/work/
+/port/outputs/HotShotsRemastered/diagnostics/
+*.pss
+*.ISO
+*.irx
+*.IRX
+*.ghidra

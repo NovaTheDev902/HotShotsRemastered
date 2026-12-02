@@ -1,0 +1,141 @@
+"""Run a bounded native startup probe and record its actual exit or timeout."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import time
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def wait_for_probe(child, log_path, seconds, stop_on_missing_target):
+    if not stop_on_missing_target:
+        return {"outcome": "exited", "exit_code": child.wait(timeout=seconds)}
+
+    marker = b"[guest-branch:missing-target]"
+    deadline = time.monotonic() + seconds
+    tail = b""
+    with log_path.open("rb") as trace:
+        while True:
+            chunk = trace.read(65536)
+            if marker in tail + chunk:
+                return {"outcome": "missing_target"}
+            tail = (tail + chunk)[-len(marker):]
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise subprocess.TimeoutExpired(child.args, seconds)
+            if chunk:
+                continue
+            code = child.poll()
+            if code is not None:
+                if trace.read(1):
+                    trace.seek(-1, os.SEEK_CUR)
+                    continue
+                return {"outcome": "exited", "exit_code": code}
+            time.sleep(min(0.25, remaining))
+
+
+if __name__ == '__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('executable',type=Path)
+    p.add_argument('boot',type=Path)
+    p.add_argument('--log',type=Path,required=True)
+    p.add_argument('--seconds',type=int,default=20)
+    p.add_argument('--stop-on-missing-target', action='store_true',
+                   help='End the diagnostic replay as soon as an unresolved guest branch is logged')
+    p.add_argument('--cd-image',type=Path)
+    p.add_argument('--cd-root',type=Path,
+                   help='Prepared disc directory for CDROM0 file and IRX opens')
+    inputs = p.add_mutually_exclusive_group()
+    inputs.add_argument('--input-script', help='Wall-clock controller presses, e.g. "t=40:cross;t=45:start"')
+    inputs.add_argument('--input-ticks', help='Guest VSync ticks, e.g. "t=600:cross;t=720:start". Each press lasts eight ticks.')
+    p.add_argument('--game-dir',type=Path,help='Working directory for the game and its relative memory-card paths')
+    p.add_argument('--screenshot',type=Path,
+                   help='Save the uploaded game-frame texture after the runtime capture delay')
+    p.add_argument('--screenshot-delay',type=int,
+                   help='Seconds to wait before saving --screenshot (default: 8)')
+    p.add_argument('--memory-dump',type=Path,
+                   help='Save a non-atomic 32 MiB RDRAM diagnostic snapshot at the capture delay')
+    p.add_argument('--show',action='store_true',
+                   help='Show the game window (probes are hidden by default)')
+    a=p.parse_args()
+    child_env=os.environ.copy()
+    if a.input_script is not None:
+        child_env.pop('HOTSHOTS_INPUT_TICKS', None)
+        child_env['HOTSHOTS_INPUT_SCRIPT']=a.input_script
+    if a.input_ticks is not None:
+        child_env.pop('HOTSHOTS_INPUT_SCRIPT', None)
+        child_env['HOTSHOTS_INPUT_TICKS']=a.input_ticks
+    if child_env.get('HOTSHOTS_INPUT_SCRIPT') and child_env.get('HOTSHOTS_INPUT_TICKS'):
+        p.error('Choose one controller input clock')
+    executable=a.executable.resolve()
+    boot=a.boot.resolve()
+    game_dir=(a.game_dir or Path.cwd()).resolve()
+    game_dir.mkdir(parents=True,exist_ok=True)
+    a.log.parent.mkdir(parents=True,exist_ok=True)
+    result={'executable':str(executable),'boot':str(boot),
+            'executable_sha256':sha256(executable),'boot_sha256':sha256(boot),
+            'cd_image':str(a.cd_image.resolve()) if a.cd_image else None,
+            'cd_image_sha256':sha256(a.cd_image) if a.cd_image else None,
+            'cd_root':str(a.cd_root.resolve()) if a.cd_root else None,
+            'timeout_seconds':a.seconds,'game_dir':str(game_dir)}
+    if a.memory_dump:
+        a.memory_dump.parent.mkdir(parents=True,exist_ok=True)
+        result['memory_dump']=str(a.memory_dump.resolve())
+    if a.screenshot:
+        a.screenshot.parent.mkdir(parents=True,exist_ok=True)
+        result['screenshot']=str(a.screenshot.resolve())
+    if a.screenshot_delay is not None:
+        result['screenshot_delay_seconds']=max(0,a.screenshot_delay)
+    result['input_script']=child_env.get('HOTSHOTS_INPUT_SCRIPT')
+    result['input_ticks']=child_env.get('HOTSHOTS_INPUT_TICKS')
+    result['skip_movies']=child_env.get('HOTSHOTS_SKIP_MOVIES')
+    result['runtime_settings']={
+        name:child_env[name] for name in (
+            'HOTSHOTS_ASPECT', 'HOTSHOTS_GS_BACKEND', 'HOTSHOTS_TARGET_FPS',
+            'HOTSHOTS_FPS_TRACE', 'HOTSHOTS_PROFILE_GUEST', 'HOTSHOTS_TRACE_PAD',
+            'HOTSHOTS_PROFILE_GUEST_DELAY',
+            'HOTSHOTS_TRACE_MC_RPC', 'HOTSHOTS_TRACE_IOP_MEMCARD', 'HOTSHOTS_TRACE_MENU_TICK',
+            'HOTSHOTS_TRACE_EE_THREADS',
+            'HOTSHOTS_TRACE_MPEG_FRAMES', 'PS2X_GS_HW_SCALE',
+        ) if name in child_env
+    }
+    if not a.show:
+        child_env['HOTSHOTS_HIDDEN_WINDOW']='1'
+    if a.cd_image:
+        child_env['PS2X_CD_IMAGE']=str(a.cd_image.resolve())
+    if a.cd_root:
+        child_env['PS2X_CD_ROOT']=str(a.cd_root.resolve())
+    if a.screenshot:
+        child_env['HOTSHOTS_SCREENSHOT']=str(a.screenshot.resolve())
+    if a.memory_dump:
+        child_env['HOTSHOTS_RDRAM_DUMP']=str(a.memory_dump.resolve())
+    if a.screenshot_delay is not None:
+        child_env['HOTSHOTS_SCREENSHOT_DELAY']=str(result['screenshot_delay_seconds'])
+    with a.log.open('w') as log:
+        started=time.monotonic()
+        child=subprocess.Popen([str(executable),str(boot)],
+                               stdout=log,stderr=subprocess.STDOUT,
+                               env=child_env,cwd=game_dir,
+                               creationflags=subprocess.CREATE_NO_WINDOW)
+        result['pid']=child.pid
+        try:
+            result.update(wait_for_probe(child, a.log, a.seconds, a.stop_on_missing_target))
+        except subprocess.TimeoutExpired:
+            result['outcome']='timed_out'
+        finally:
+            if child.poll() is None:
+                child.terminate()
+                try: child.wait(timeout=5)
+                except subprocess.TimeoutExpired: child.kill();child.wait()
+        result['elapsed_seconds']=round(time.monotonic()-started,3)
+    a.log.with_suffix('.json').write_text(json.dumps(result,indent=2))
+    print(json.dumps(result))
