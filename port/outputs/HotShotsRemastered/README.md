@@ -15,4 +15,4 @@ Use `tools/smoke_native.py --require-no-input-script` when checking an autonomou
 
 The [Pinch-Hit verification map](PINCH-HIT.md) indexes the menu, round setup, gameplay state, and test evidence for autonomous play.
 
-The [tracked-file audit](AUDIT.md) records what's pushed to GitHub versus local-only, and why.
+The [tracked-file audit](AUDIT.md) records what's pushed to GitHub versus local-only, and why. The [tool reference](tools/README.md) covers what every script in `tools/` does.
