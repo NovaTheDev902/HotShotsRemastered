@@ -8,7 +8,7 @@ This design covers **game completion** only. A separate, smaller effort — **pr
 
 ## Goals
 
-- Every mode the disc exposes is reachable from the title screen and playable start to finish, matching the original's behavior (shot meter timing, ball travel, camera, penalties, scoring).
+- Every mode the disc exposes is reachable from the title screen and playable start to finish, matching the original's behavior (shot meter timing, ball travel, camera, penalties, scoring). "Playable" means one human controller plus CPU/AI opponents filling any other slots a mode has (e.g. VS Mode) — local multiplayer with multiple real human players/controllers and any split-screen rendering it would need are explicitly out of scope (decided during design).
 - Full save/load: every memory-card slot, profile creation, and persistence of in-progress and completed rounds.
 - Every movie plays to completion with correct image and audio.
 - Every mode runs with correct audio (music and sound effects), not just a silent or placeholder track.
@@ -35,6 +35,7 @@ Ways this could look finished but actually be a failure:
 - Close VU1 performance gaps by extending AOT translation coverage (profiling-guided, per `PERFORMANCE.md`'s method), not by re-attempting the batching/threading approaches already tried and reverted (`fps-vu1-batch`, `fps-vif1-bulk-unpack*`), unless a future re-profile under this plan's broader workload specifically justifies revisiting that.
 - No copyrighted disc-derived asset (the ISO, extracted files, raw overlay binaries, bulk decompiled `.c` output) is ever committed; this is already enforced by `.gitignore` and must stay true as new overlays/modes get investigated.
 - Every existing passing test stays passing; a change that breaks `ps2x_tests` or an IOP suite is a regression, not a trade-off to accept.
+- "Matching the original's behavior" (my call, since no reference-capture process is documented): verify deterministic state exactly — scoring math, penalty rules, RNG-driven hole/course generation, and any other value readable from guest memory — by comparing captured values against the known-correct byte, the way `PINCH-HIT.md`'s existing investigations already do. Treat shot-feel/camera/timing as best-effort against `ROADMAP.md`'s qualitative description unless real hardware or reference footage becomes available later, in which case tighten this.
 
 ## Approaches Considered
 
@@ -53,7 +54,8 @@ Milestones, in order. Each ends with a checked-in, repeatable replay (an `--inpu
 - **M4 — Every other mode M0 finds** (e.g., Training/Practice or Options persistence, if the catalogue turns them up). One sub-milestone per mode found.
 - **M5 — Audio**, across every mode completed so far: music and sound effects, not just correct video.
 - **M6 — Movies beyond the intro.** Re-confirm current status at execution time (`BUILD.md`'s history shows both a VDEC blocker and later RAW8/VIF1 progress; which is current needs re-checking, not assuming).
-- **M7 — Performance sweep.** Once every mode above is functionally complete, reprofile each with `HOTSHOTS_VU_FALLBACK_DIR` and close remaining coverage gaps mode by mode; raise `PS2X_GS_HW_SCALE` toward 1920×1080 only once a mode's frame time has headroom, per `ADR-001`.
+- **M7 — Performance sweep.** Once every mode above is functionally complete, reprofile each with `HOTSHOTS_VU_FALLBACK_DIR` and close remaining coverage gaps mode by mode; raise `PS2X_GS_HW_SCALE` toward 1920×1080 only once a mode's frame time has headroom, per `ADR-001` (amended — see below). "120 distinct guest-rendered frames per second" in the Goals section means `PERFORMANCE.md`'s own already-scoped architecture, not a literal 120 Hz guest simulation: render 120 Hz independently of the ~60 Hz guest simulation by interpolating between consecutive guest-tick states (course, golfer, camera, ball), RT64-style, resetting interpolation history across cuts/teleports, while HUD values and controller sampling stay tied to guest updates. M7 includes building this interpolation/presentation layer, not just VU1 coverage and scale. Treat any throughput claim as evidence only after at least 3 matched runs on the same executable hash — the project's own history (`BUILD.md`, `PERFORMANCE.md`) shows single-run differences under a few percent are noise, not a real gain.
+  - **VU1 backend (decided during design):** `ADR-001` is amended to allow the experimental `microVU`/`kzvu` backend (`HOTSHOTS_VU1_BACKEND=microvu`) as the production VU1 execution path if it continues to outperform AOT coverage once measured across all completed modes — not just the one scene already benchmarked. ADR-001's objection to external dependencies was about redistributing an unlicensed binary to strangers; since this project isn't distributed, that objection doesn't apply. Still extend AOT coverage for whatever microVU doesn't cover or where its correctness isn't verified against the interpreter for a given mode's VU images.
 - **M8 — Golden-digest `vu_replay` test.** Independent of the mode milestones and can land anytime: give `vu_replay.cpp` a recorded golden digest to assert against, closing `TESTING.md`'s highest-priority gap so every coverage change above is checked automatically instead of by eyeballing a hex string.
 
 ## What's left to the builder

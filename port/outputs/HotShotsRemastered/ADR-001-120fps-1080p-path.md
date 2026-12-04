@@ -4,6 +4,12 @@
 **Date:** 2026-12-04
 **Deciders:** Project owner
 
+## Amendment (2026-12-04, during game-completion design)
+
+The original research for this ADR missed that `native/PERFORMANCE.md` already documents a third, working option for VU1 execution beyond "extend AOT coverage" and "the batching/threading experiments already reverted": an experimental `microVU` backend (`HOTSHOTS_VU1_BACKEND=microvu`), linking PCSX2's own VU1 implementation as `kzvu.lib`. A single matched comparison showed it roughly doubling the tee replay's guest frame rate (~26 FPS vs. ~14–15 FPS for the AOT-only path at the time) — far larger than any AOT coverage increment measured so far.
+
+This ADR's Option B rejected borrowing PCSX2 code specifically because redistributing an unlicensed binary to other people is a problem; this project is a personal challenge with no distribution, so that objection doesn't hold for a *VU1* backend the way it does for replacing the whole GS renderer. **Decision, amended:** `microVU`/`kzvu` is allowed as the production VU1 backend if it continues to outperform AOT coverage once measured across every completed gameplay mode (not just the one scene benchmarked so far) — see the game-completion design doc's M7 for the acceptance bar. AOT coverage extension stays the fallback for whatever microVU doesn't cover or can't be correctness-verified against the interpreter for a given mode. The rest of this ADR (native GS backend, live DX11/DX12 as oracle only, gameplay-then-perf sequencing) is unchanged.
+
 ## Context
 
 The project statically recompiles the PS2 EE (R5900) code for all eight guest binaries (`SCUS_974.01`, `NTGUI2.ELF`, and the `SYSTEM`/`GAME`/`MENU`/`MOVIE`/`OFFMN`/`ONMN` overlays) to C++ via a Ghidra-decompile → seed/recover-gaps → `stage_recompiled.py` pipeline, then builds that output against a patched PS2Recomp runtime (`native/engine.patch`, `native/port.cmake`). Two parts of that runtime are not yet where the 1080p/120 FPS goal needs them:
@@ -80,3 +86,4 @@ The real fork is between **Option A** (keep investing in the renderer and VU exe
 5. [ ] Fix staging reproducibility (ROADMAP item 6) before relying on parallel workstreams: resolve the `hotshots_dispatch.cpp` hash/SYSTEM-header-order mismatch `BUILD.md` records between the workbench snapshot and a from-scratch `stage_recompiled.py` regeneration.
 6. [ ] Only after a coverage-driven profile shows VU1/GS-worker time within reach of the 8.33 ms/frame (120 FPS) budget, raise `PS2X_GS_HW_SCALE` toward the multiplier needed for 1920×1080 and re-verify the point/texture/alpha-test correctness checks in `gs_gpu_probe` at that scale.
 7. [ ] Treat the live DX11/DX12 bridge (Option B) as closed for now; keep it only as the GS correctness oracle `gs_replay`/`gs_gpu_probe` already use, and revisit it in a new ADR only if coverage-driven VU1 work plus GS-worker tuning together fail to approach 120 FPS.
+8. [ ] (Amendment) Once every mode in the game-completion design is functionally complete, re-measure `microVU`/`kzvu` against the then-current AOT-coverage baseline across all of them, with matched runs on the same executable hash — not just the single tee comparison already recorded — before deciding it as the permanent production VU1 backend.
