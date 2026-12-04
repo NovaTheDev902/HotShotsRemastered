@@ -54,20 +54,22 @@ Continuing the trace: `FUN_0053f7e0`'s **state 3** is the root menu-item list �
 
 | Item code (`param_2`) | Next state | Sub-code (`+0x84`) | `bRam0051bc90` set to | Display name | Confirmed in replay |
 |---|---|---|---|---|---|
-| `0x10` | 9 | 0 | 0 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x11` | `0xb` | 0 | 2 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x12` | 9 | 0 | 3 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x13` | 9 | 0 | 4 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x14` | 4 | 0 | 7 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x20` | 7 | — | 8 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x21` | 7 | — | 9 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x22` | 7 | — | 10 | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x30` | `0xc` | — | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x31` | `0xd` | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `0x32` | `0xe` | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `3` | 6 | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
-| `4` | 5 | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x10` | 9 | 0 | 0 | round-setup wizard, sub-mode A (OFFMN `FUN_00571b00`, `bc90≤7` path) | deferred — see plan M1 Task 5 |
+| `0x11` | `0xb` | 0 | 2 | round-setup wizard, sub-mode A | deferred — see plan M1 Task 5 |
+| `0x12` | 9 | 0 | 3 | round-setup wizard, sub-mode A | deferred — see plan M1 Task 5 |
+| `0x13` | 9 | 0 | 4 | round-setup wizard, sub-mode A | deferred — see plan M1 Task 5 |
+| `0x14` | 4 | 0 | 7 | round-setup wizard, sub-mode A | deferred — see plan M1 Task 5 |
+| `0x20` | 7 | — | 8 | round-setup wizard, sub-mode B (OFFMN `FUN_00571b00`, `bc90>7` path) | deferred — see plan M1 Task 5 |
+| `0x21` | 7 | — | 9 | round-setup wizard, sub-mode B | deferred — see plan M1 Task 5 |
+| `0x22` | 7 | — | 10 | round-setup wizard, sub-mode B | deferred — see plan M1 Task 5 |
+| `0x30` | `0xc` | — | — | unresolved — needs runtime trace (does not set `bc90`; likely a non-gameplay item — Options/Load/Save/Exit) | deferred — see plan M1 Task 5 |
+| `0x31` | `0xd` | 0 | — | unresolved — needs runtime trace (does not set `bc90`; likely a non-gameplay item) | deferred — see plan M1 Task 5 |
+| `0x32` | `0xe` | 0 | — | unresolved — needs runtime trace (does not set `bc90`; likely a non-gameplay item) | deferred — see plan M1 Task 5 |
+| `3` | 6 | 0 | — | unresolved — needs runtime trace (does not set `bc90`; likely a non-gameplay item) | deferred — see plan M1 Task 5 |
+| `4` | 5 | 0 | — | unresolved — needs runtime trace (does not set `bc90`; likely a non-gameplay item) | deferred — see plan M1 Task 5 |
 | (any other value) | 2 | 0 | — | ("back" — not a menu item; returns to the earlier cursor screen) | n/a |
+
+**M1 finding, not the clean per-screen mapping this task set out to find:** item codes `0x10`–`0x22` (8 of the 13) don't each lead to a separate top-level screen (Character Select, Course Select, Equipment, Shop as distinct destinations). All eight route into the *same* OFFMN entry point, `FUN_00571b00` — the shared round-setup wizard — which picks one of exactly two sub-layouts (`0xc` or `0xd`, passed to `func_0x00540110`) based only on whether `bRam0051bc90 > 7`. Character/course/equipment/shop are very likely **pages or sub-states within that one wizard**, not independent menu items; which specific `bc90` value corresponds to which page is still open (see Review Focus item on not treating the `0xc`/`0xd` sub-layout split as the same thing as MENU state-3's `0xc`/`0xd`/`0xe` *states* for items `0x30`–`0x32` — they are not shown to be related, and are kept separate above). Items `0x30`–`0x32`, `3`, and `4` set no `bc90` value at all and don't reach `FUN_00571b00`, making them the better candidates for non-gameplay items (Options, Load, Save, Exit, Credits) rather than anything in scope for this milestone.
 
 **Every `Display name` is `unresolved — needs runtime trace`:** a `strings` search across all of `MENU.BIN` finds no plausible mode names ("tournament", "training", "vs", "practice", etc.). **Correction (found after merge, while preparing M1): the glyph/font-indexed theory this section originally proposed is wrong.** `port/work/clean/character-tick-replay/checkpoint.png` (a working replay against the same `build-slot-callback` executable, using `--input-ticks` rather than `--input-script`) shows a fully readable English "Character Select" screen — real text, not glyph codes. The `strings` search simply didn't find it because the text isn't stored as plain ASCII in `MENU.BIN` the way a C string would be (it may be packed, compressed, or texture/bitmap-rendered) — absence from a naive `strings` pass is not evidence either way about *how* it's encoded, only that it isn't inline 7-bit ASCII. A live replay (Task 3-equivalent in a later milestone) can read it directly regardless of the encoding; a static index-level trace of the `0x554E20`/`0x555EE0` text tables (Task 2's original Steps 1–2, never carried out) remains the other open path and may still work once the table format is understood, glyph-indexed or not.
 
