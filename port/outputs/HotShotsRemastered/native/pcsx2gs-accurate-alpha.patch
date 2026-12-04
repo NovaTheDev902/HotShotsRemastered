@@ -40,3 +40,45 @@ index 39270f4..e795101 100644
                       g_window.surface_width, g_window.surface_height, params->options ? params->options : "");
          return 1;
      }
+@@ -442,12 +446,18 @@ namespace
+     void Reset()
+     {
+         DoDHdCg::Clear();
+         DoDHdStatic::Clear();
+         if (g_open)
+         {
+             GSreset(false);
+             DoDHdStatic::Configure();
+         }
+     }
+ 
++    void PresentLatestFrame()
++    {
++        if (g_open && g_gs_renderer)
++            g_gs_renderer->PresentCurrentFrame();
++    }
++
+     void ReadFifo(uint8_t *dst, uint32_t qwc)
+@@ -559,5 +569,5 @@ namespace
+         return 1;
+     }
+ 
+-    const Pcsx2GsApi g_api = {PCSX2GS_API_VERSION, Open, Close, Gif, Vsync, Reset, ReadFifo, Resize, SetScale, LoadVram, SaveVram, ReadLocal, pcsx2gs::SetOsd, Snapshot, pcsx2gs::SetMenu, pcsx2gs::MenuInput};
++    const Pcsx2GsApi g_api = {PCSX2GS_API_VERSION, Open, Close, Gif, Vsync, Reset, ReadFifo, Resize, SetScale, LoadVram, SaveVram, ReadLocal, pcsx2gs::SetOsd, Snapshot, pcsx2gs::SetMenu, pcsx2gs::MenuInput, PresentLatestFrame};
+ }
+diff --git a/third_party/src/pcsx2gs/pcsx2-gs/include/pcsx2gs_api.h b/third_party/src/pcsx2gs/pcsx2-gs/include/pcsx2gs_api.h
+--- a/third_party/src/pcsx2gs/pcsx2-gs/include/pcsx2gs_api.h
++++ b/third_party/src/pcsx2gs/pcsx2-gs/include/pcsx2gs_api.h
+@@ -10,5 +10,5 @@
+ #endif
+ 
+-#define PCSX2GS_API_VERSION 4u
++#define PCSX2GS_API_VERSION 5u
+ 
+ typedef struct Pcsx2GsOpenParams
+@@ -158,3 +158,5 @@
+     void (*set_menu)(Pcsx2GsMenuFn draw, void *user);
+     void (*menu_input)(const Pcsx2GsMenuInput *input);
++    // Re-present the latest GS output without advancing the emulated field. The host may call this at display rate.
++    void (*present_current_frame)(void);
+ } Pcsx2GsApi;

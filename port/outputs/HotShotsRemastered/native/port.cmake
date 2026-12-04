@@ -33,9 +33,17 @@ if(WIN32 AND PS2X_ENABLE_OPENGL_GS AND HOTSHOTS_PCSX2GS_INCLUDE_DIR)
 endif()
 if(WIN32 AND HOTSHOTS_PCSX2GS_INCLUDE_DIR)
     set(dx11_source "${CMAKE_CURRENT_LIST_DIR}/dx11_live.cpp")
-    target_sources(ps2_runtime PRIVATE "${dx11_source}")
+    set(win32_frontend_source "${CMAKE_CURRENT_LIST_DIR}/win32_frontend.cpp")
+    target_sources(ps2_runtime PRIVATE "${dx11_source}" "${win32_frontend_source}")
     set_property(SOURCE "${dx11_source}" TARGET_DIRECTORY ps2_runtime APPEND PROPERTY
         INCLUDE_DIRECTORIES "${HOTSHOTS_PCSX2GS_INCLUDE_DIR}")
+    foreach(source ps2_runtime.cpp ps2_pad.cpp Kernel/Stubs/Pad.cpp)
+        set(path "${CMAKE_SOURCE_DIR}/ps2xRuntime/src/lib/${source}")
+        set_property(SOURCE "${path}" TARGET_DIRECTORY ps2_runtime APPEND PROPERTY
+            INCLUDE_DIRECTORIES "${CMAKE_CURRENT_LIST_DIR}")
+        set_property(SOURCE "${path}" TARGET_DIRECTORY ps2_runtime APPEND PROPERTY
+            COMPILE_DEFINITIONS HOTSHOTS_NATIVE_FRONTEND)
+    endforeach()
 endif()
 foreach(source ps2_runtime.cpp Kernel/EeScheduler.cpp gs/gs_frontend.cpp)
     set(path "${CMAKE_SOURCE_DIR}/ps2xRuntime/src/lib/${source}")

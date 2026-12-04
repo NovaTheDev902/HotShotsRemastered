@@ -1671,7 +1671,7 @@ index 8c1c7c5..64c400e 100644
              {
                  if (!m_elfParser->isValidAddress(address))
 diff --git a/ps2xRecomp/src/lib/vu_translation_helpers.cpp b/ps2xRecomp/src/lib/vu_translation_helpers.cpp
-index 509fd07..0c1313a 100644
+index 509fd07..31e6c66 100644
 --- a/ps2xRecomp/src/lib/vu_translation_helpers.cpp
 +++ b/ps2xRecomp/src/lib/vu_translation_helpers.cpp
 @@ -75,21 +75,33 @@ namespace ps2recomp
@@ -1711,12 +1711,13 @@ index 509fd07..0c1313a 100644
      }
  
      std::string CodeGenerator::translateVU_VMTIR(const Instruction &inst)
-@@ -162,19 +174,13 @@
+@@ -162,19 +174,13 @@ namespace ps2recomp
              target_byte_addr, target_byte_addr);
      }
  
 -    std::string CodeGenerator::translateVU_VCALLMSR(const Instruction &inst)
--    {
++    std::string CodeGenerator::translateVU_VCALLMSR(const Instruction &)
+     {
 -        // VCALLMSR calls a VU0 microprogram at address stored in integer register
 -        uint8_t vis_reg_idx = inst.rd; // Source integer register (vis)
 -
@@ -1728,8 +1729,6 @@ index 509fd07..0c1313a 100644
 -            "    runtime->vu0StartMicroProgram(rdram, ctx, target_byte_addr); "
 -            "}}",
 -            vis_reg_idx);
-+    std::string CodeGenerator::translateVU_VCALLMSR(const Instruction &)
-+    {
 +        // CMSAR0 holds the instruction index written by CTC2.
 +        return "{ uint16_t instr_index = ctx->vu0_cmsar0 & 0x1FF; "
 +               "uint32_t target_byte_addr = (uint32_t)instr_index << 3; "
@@ -1907,7 +1906,7 @@ index 0000000..ba62de5
 +    }
 +}
 diff --git a/ps2xRuntime/include/ps2_runtime.h b/ps2xRuntime/include/ps2_runtime.h
-index 4b9242c..3d8fe89 100644
+index 4b9242c..298a8a6 100644
 --- a/ps2xRuntime/include/ps2_runtime.h
 +++ b/ps2xRuntime/include/ps2_runtime.h
 @@ -20,6 +20,9 @@
@@ -2198,7 +2197,7 @@ index 0000000..4f28b05
 +};
 diff --git a/ps2xRuntime/include/runtime/gs/gs_shared_present.h b/ps2xRuntime/include/runtime/gs/gs_shared_present.h
 new file mode 100644
-index 0000000..12aba1d
+index 0000000..6d4925a
 --- /dev/null
 +++ b/ps2xRuntime/include/runtime/gs/gs_shared_present.h
 @@ -0,0 +1,33 @@
@@ -2219,13 +2218,13 @@ index 0000000..12aba1d
 +        uint64_t renderSequence = 0;
 +        uint64_t contentHash = 0;
 +        bool hashValid = false;
-+        // GOW-Port: conservar la selecciÃ³n CRTC sin descargar la imagen al host.
++        // GOW-Port: conservar la selecciÃƒÆ’Ã‚Â³n CRTC sin descargar la imagen al host.
 +        uint32_t displayFbp = 0;
 +        uint32_t sourceFbp = 0;
 +        bool usedPreferred = false;
-+        // GOW-Port: los diagnÃ³sticos usan el tick de esta imagen, no otro request posterior.
++        // GOW-Port: los diagnÃƒÆ’Ã‚Â³sticos usan el tick de esta imagen, no otro request posterior.
 +        uint64_t vsyncTick = 0;
-+        // GOW-Port: PMODE apagado equivale a PresentationFrame vacÃ­o para el host.
++        // GOW-Port: PMODE apagado equivale a PresentationFrame vacÃƒÆ’Ã‚Â­o para el host.
 +        bool blank = false;
 +    };
 +
@@ -2665,7 +2664,7 @@ index c784ff7..85f7f14 100644
  	u32 ReadZ32(u8* data, u32 bp, u32 bw, u32 x, u32 y);
  
 diff --git a/ps2xRuntime/include/runtime/ps2_memory.h b/ps2xRuntime/include/runtime/ps2_memory.h
-index ea86a9c..615732c 100644
+index ea86a9c..e37913a 100644
 --- a/ps2xRuntime/include/runtime/ps2_memory.h
 +++ b/ps2xRuntime/include/runtime/ps2_memory.h
 @@ -321,6 +321,18 @@ public:
@@ -2757,7 +2756,7 @@ index 7755fe6..ba80ade 100644
  
  #endif
 diff --git a/ps2xRuntime/src/lib/Kernel/EeScheduler.cpp b/ps2xRuntime/src/lib/Kernel/EeScheduler.cpp
-index c5e31c4..52d449f 100644
+index c5e31c4..2a8da97 100644
 --- a/ps2xRuntime/src/lib/Kernel/EeScheduler.cpp
 +++ b/ps2xRuntime/src/lib/Kernel/EeScheduler.cpp
 @@ -1,4 +1,11 @@
@@ -4950,7 +4949,7 @@ index 0000000..5b24b43
 +}
 diff --git a/ps2xRuntime/src/lib/gs/gpu/gs_hw_backend.cpp b/ps2xRuntime/src/lib/gs/gpu/gs_hw_backend.cpp
 new file mode 100644
-index 0000000..f310f6b
+index 0000000..6ce6564
 --- /dev/null
 +++ b/ps2xRuntime/src/lib/gs/gpu/gs_hw_backend.cpp
 @@ -0,0 +1,2889 @@
@@ -7845,7 +7844,7 @@ index 0000000..f310f6b
 +}
 diff --git a/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.cpp b/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.cpp
 new file mode 100644
-index 0000000..9d7d1e4
+index 0000000..4115df1
 --- /dev/null
 +++ b/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.cpp
 @@ -0,0 +1,351 @@
@@ -8202,7 +8201,7 @@ index 0000000..9d7d1e4
 +}
 diff --git a/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.h b/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.h
 new file mode 100644
-index 0000000..ed807df
+index 0000000..72ce538
 --- /dev/null
 +++ b/ps2xRuntime/src/lib/gs/gpu/gs_texture_store.h
 @@ -0,0 +1,60 @@
@@ -9535,7 +9534,7 @@ index 0000000..5b539c9
 +}
 diff --git a/ps2xRuntime/src/lib/gs/gs_threaded_backend.cpp b/ps2xRuntime/src/lib/gs/gs_threaded_backend.cpp
 new file mode 100644
-index 0000000..35ddc4f
+index 0000000..b943a7a
 --- /dev/null
 +++ b/ps2xRuntime/src/lib/gs/gs_threaded_backend.cpp
 @@ -0,0 +1,448 @@
@@ -9612,7 +9611,7 @@ index 0000000..35ddc4f
 +
 +GSThreadedBackend::~GSThreadedBackend()
 +{
-+    // GOW-Port: completar incluso el Ãºltimo bloque antes de cerrar el contexto GL.
++    // GOW-Port: completar incluso el ÃƒÆ’Ã‚Âºltimo bloque antes de cerrar el contexto GL.
 +    Drain();
 +    {
 +        std::lock_guard<std::mutex> lock(m_queueMutex);
@@ -9871,7 +9870,7 @@ index 0000000..35ddc4f
 +
 +void GSThreadedBackend::Flush()
 +{
-+    // GOW-Port: barrera para lectura/presentaciÃ³n y llamadas del frontend existente.
++    // GOW-Port: barrera para lectura/presentaciÃƒÆ’Ã‚Â³n y llamadas del frontend existente.
 +    RunOnWorker([&] { m_inner->Flush(); });
 +}
 +
@@ -10284,7 +10283,7 @@ index 8d46e03..f98b8d8 100644
  
  bool PS2IopHostAdapter::hasGuestFunction(uint32_t address) const
 diff --git a/ps2xRuntime/src/lib/ps2_memory.cpp b/ps2xRuntime/src/lib/ps2_memory.cpp
-index 37b6a4d..bc20b5e 100644
+index 37b6a4d..637ff1d 100644
 --- a/ps2xRuntime/src/lib/ps2_memory.cpp
 +++ b/ps2xRuntime/src/lib/ps2_memory.cpp
 @@ -1,4 +1,9 @@
@@ -10981,12 +10980,15 @@ index 37b6a4d..bc20b5e 100644
  
      if (address == 0x10003020u) // GIF_STAT
 diff --git a/ps2xRuntime/src/lib/ps2_pad.cpp b/ps2xRuntime/src/lib/ps2_pad.cpp
-index 8590f14..e0ec6ed 100644
+index 8590f14..9dffb58 100644
 --- a/ps2xRuntime/src/lib/ps2_pad.cpp
 +++ b/ps2xRuntime/src/lib/ps2_pad.cpp
-@@ -1,9 +1,13 @@
+@@ -1,9 +1,51 @@
  #include "runtime/ps2_pad.h"
  #include "ps2_host_backend.h"
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++#include "win32_frontend.h"
++#endif
 +#include <chrono>
 +#include <cstdlib>
  #include <cstring>
@@ -10994,11 +10996,46 @@ index 8590f14..e0ec6ed 100644
  
  namespace
  {
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++    bool hostKeyDown(int key)
++    {
++        if (hotshots_win32_frontend::active())
++            return hotshots_win32_frontend::keyDown(key);
++        return IsKeyDown(key);
++    }
++
++    bool hostGamepadAvailable(int gamepad)
++    {
++        if (hotshots_win32_frontend::active())
++            return hotshots_win32_frontend::gamepadAvailable(gamepad);
++        return IsGamepadAvailable(gamepad);
++    }
++
++    bool hostGamepadButtonDown(int gamepad, int button)
++    {
++        if (hotshots_win32_frontend::active())
++            return hotshots_win32_frontend::gamepadButtonDown(gamepad, button);
++        return IsGamepadButtonDown(gamepad, button);
++    }
++
++    float hostGamepadAxisMovement(int gamepad, int axis)
++    {
++        if (hotshots_win32_frontend::active())
++            return hotshots_win32_frontend::gamepadAxisMovement(gamepad, axis);
++        return GetGamepadAxisMovement(gamepad, axis);
++    }
++#else
++    bool hostKeyDown(int key) { return IsKeyDown(key); }
++    bool hostGamepadAvailable(int gamepad) { return IsGamepadAvailable(gamepad); }
++    bool hostGamepadButtonDown(int gamepad, int button) { return IsGamepadButtonDown(gamepad, button); }
++    float hostGamepadAxisMovement(int gamepad, int axis) { return GetGamepadAxisMovement(gamepad, axis); }
++#endif
++
 +    // The game's pad manager validates ID 0x73; pressure bytes are still provided in data[8..19].
      constexpr uint8_t kPadAnalogMarker = 0x73;
      constexpr uint8_t kPadStickCenter = 0x80;
  
-@@ -23,103 +27,149 @@ namespace
+@@ -23,103 +65,149 @@ namespace
      constexpr uint16_t PAD_L1 = 0x0400u;
      constexpr uint16_t PAD_R2 = 0x0200u;
      constexpr uint16_t PAD_L2 = 0x0100u;
@@ -11182,44 +11219,44 @@ index 8590f14..e0ec6ed 100644
 +            return true;
 +        }
 +
-+        press(IsKeyDown(KEY_UP), PAD_UP);
-+        press(IsKeyDown(KEY_DOWN), PAD_DOWN);
-+        press(IsKeyDown(KEY_LEFT), PAD_LEFT);
-+        press(IsKeyDown(KEY_RIGHT), PAD_RIGHT);
-+        press((IsKeyDown(KEY_ENTER) && !IsKeyDown(KEY_LEFT_ALT) && !IsKeyDown(KEY_RIGHT_ALT)) || IsKeyDown(KEY_Z), PAD_CROSS); // Alt+Enter is fullscreen
-+        press(IsKeyDown(KEY_X) || IsKeyDown(KEY_BACKSPACE), PAD_CIRCLE);
-+        press(IsKeyDown(KEY_A), PAD_SQUARE);
-+        press(IsKeyDown(KEY_S), PAD_TRIANGLE);
-+        press(IsKeyDown(KEY_Q), PAD_L1);
-+        press(IsKeyDown(KEY_W), PAD_R1);
-+        press(IsKeyDown(KEY_E), PAD_L2);
-+        press(IsKeyDown(KEY_R), PAD_R2);
-+        press(IsKeyDown(KEY_SPACE), PAD_START);
-+        press(IsKeyDown(KEY_TAB), PAD_SELECT);
++        press(hostKeyDown(KEY_UP), PAD_UP);
++        press(hostKeyDown(KEY_DOWN), PAD_DOWN);
++        press(hostKeyDown(KEY_LEFT), PAD_LEFT);
++        press(hostKeyDown(KEY_RIGHT), PAD_RIGHT);
++        press((hostKeyDown(KEY_ENTER) && !hostKeyDown(KEY_LEFT_ALT) && !hostKeyDown(KEY_RIGHT_ALT)) || hostKeyDown(KEY_Z), PAD_CROSS); // Alt+Enter is fullscreen
++        press(hostKeyDown(KEY_X) || hostKeyDown(KEY_BACKSPACE), PAD_CIRCLE);
++        press(hostKeyDown(KEY_A), PAD_SQUARE);
++        press(hostKeyDown(KEY_S), PAD_TRIANGLE);
++        press(hostKeyDown(KEY_Q), PAD_L1);
++        press(hostKeyDown(KEY_W), PAD_R1);
++        press(hostKeyDown(KEY_E), PAD_L2);
++        press(hostKeyDown(KEY_R), PAD_R2);
++        press(hostKeyDown(KEY_SPACE), PAD_START);
++        press(hostKeyDown(KEY_TAB), PAD_SELECT);
 +
 +        constexpr int kGamepad = 0;
-+        if (IsGamepadAvailable(kGamepad))
++        if (hostGamepadAvailable(kGamepad))
 +        {
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_UP), PAD_UP);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_DOWN), PAD_DOWN);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_LEFT), PAD_LEFT);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_RIGHT), PAD_RIGHT);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_DOWN), PAD_CROSS);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_RIGHT), PAD_CIRCLE);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_LEFT), PAD_SQUARE);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_UP), PAD_TRIANGLE);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_1), PAD_L1);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_1), PAD_R1);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_2), PAD_L2);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_2), PAD_R2);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT), PAD_START);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_MIDDLE_LEFT), PAD_SELECT);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_THUMB), PAD_L3);
-+            press(IsGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_THUMB), PAD_R3);
-+            data[4] = axisByte(GetGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_RIGHT_X));
-+            data[5] = axisByte(GetGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_RIGHT_Y));
-+            data[6] = axisByte(GetGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_LEFT_X));
-+            data[7] = axisByte(GetGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_LEFT_Y));
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_UP), PAD_UP);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_DOWN), PAD_DOWN);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_LEFT), PAD_LEFT);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_FACE_RIGHT), PAD_RIGHT);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_DOWN), PAD_CROSS);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_RIGHT), PAD_CIRCLE);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_LEFT), PAD_SQUARE);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_FACE_UP), PAD_TRIANGLE);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_1), PAD_L1);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_1), PAD_R1);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_2), PAD_L2);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_2), PAD_R2);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT), PAD_START);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_MIDDLE_LEFT), PAD_SELECT);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_LEFT_THUMB), PAD_L3);
++            press(hostGamepadButtonDown(kGamepad, GAMEPAD_BUTTON_RIGHT_THUMB), PAD_R3);
++            data[4] = axisByte(hostGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_RIGHT_X));
++            data[5] = axisByte(hostGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_RIGHT_Y));
++            data[6] = axisByte(hostGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_LEFT_X));
++            data[7] = axisByte(hostGamepadAxisMovement(kGamepad, GAMEPAD_AXIS_LEFT_Y));
 +        }
      }
  
@@ -11230,13 +11267,17 @@ index 8590f14..e0ec6ed 100644
  }
 +
 diff --git a/ps2xRuntime/src/lib/ps2_runtime.cpp b/ps2xRuntime/src/lib/ps2_runtime.cpp
-index 45cb9d2..3f2acc4 100644
+index 45cb9d2..9819087 100644
 --- a/ps2xRuntime/src/lib/ps2_runtime.cpp
 +++ b/ps2xRuntime/src/lib/ps2_runtime.cpp
-@@ -1,20 +1,37 @@
+@@ -1,20 +1,41 @@
  #include "ps2_runtime.h"
 +#ifdef HOTSHOTS_DX11_LIVE
 +#include "dx11_live.h"
++#include "dx11_null_backend.h"
++#endif
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++#include "win32_frontend.h"
 +#endif
 +#ifdef HOTSHOTS_KZVU
 +#include "kzvu.h"
@@ -11271,7 +11312,7 @@ index 45cb9d2..3f2acc4 100644
  #include <stdexcept>
  #include <fstream>
  #include <algorithm>
-@@ -26,6 +43,7 @@
+@@ -26,6 +47,7 @@
  #include <thread>
  #include <unordered_map>
  #include <sstream>
@@ -11279,7 +11320,7 @@ index 45cb9d2..3f2acc4 100644
  
  namespace ps2_stubs
  {
-@@ -373,6 +391,10 @@ namespace
+@@ -373,6 +395,10 @@ namespace
      }
  }
  
@@ -11290,7 +11331,7 @@ index 45cb9d2..3f2acc4 100644
  static void UploadFrame(Texture2D &tex, PS2Runtime *rt, uint32_t &outWidth, uint32_t &outHeight)
  {
      static uint64_t s_lastPresentationTick = std::numeric_limits<uint64_t>::max();
-@@ -414,9 +436,13 @@ static void UploadFrame(Texture2D &tex, PS2Runtime *rt, uint32_t &outWidth, uint
+@@ -414,9 +440,13 @@ static void UploadFrame(Texture2D &tex, PS2Runtime *rt, uint32_t &outWidth, uint
                                                     &sourceFbp,
                                                     &usedPreferredDisplaySource))
      {
@@ -11307,7 +11348,7 @@ index 45cb9d2..3f2acc4 100644
          outWidth = FB_WIDTH;
          outHeight = DEFAULT_DISPLAY_HEIGHT;
          s_lastWidth = outWidth;
-@@ -450,28 +476,77 @@ static void UploadFrame(Texture2D &tex, PS2Runtime *rt, uint32_t &outWidth, uint
+@@ -450,28 +480,77 @@ static void UploadFrame(Texture2D &tex, PS2Runtime *rt, uint32_t &outWidth, uint
      s_lastWidth = width;
      s_lastHeight = height;
  
@@ -11327,7 +11368,13 @@ index 45cb9d2..3f2acc4 100644
 +    }
 +
 +    if (tex.id != 0 && !s_scratch.empty())
-+    {
+     {
+-        const uint32_t copyWidth = std::min<uint32_t>(width, FB_WIDTH);
+-        const uint32_t copyHeight = std::min<uint32_t>(height, FB_HEIGHT);
+-        const size_t srcRowBytes = static_cast<size_t>(width) * 4u;
+-        const size_t dstRowBytes = static_cast<size_t>(FB_WIDTH) * 4u;
+-        const size_t copyRowBytes = static_cast<size_t>(copyWidth) * 4u;
+-        for (uint32_t y = 0; y < copyHeight; ++y)
 +        UpdateTexture(tex, s_scratch.data());
 +    }
 +
@@ -11343,7 +11390,11 @@ index 45cb9d2..3f2acc4 100644
 +            hash = (hash ^ word) * 1099511628211ull;
 +        }
 +        if (hash != g_fpsLastFrameHash)
-+        {
+         {
+-            const size_t srcOffset = static_cast<size_t>(y) * srcRowBytes;
+-            const size_t dstOffset = static_cast<size_t>(y) * dstRowBytes;
+-            if (srcOffset + copyRowBytes > s_scratch.size() ||
+-                dstOffset + copyRowBytes > s_uploadBuffer.size())
 +            g_fpsLastFrameHash = hash;
 +            ++g_fpsDistinctFrames;
 +        }
@@ -11356,20 +11407,10 @@ index 45cb9d2..3f2acc4 100644
 +    static uint32_t lastUploadedDisplayFbp = UINT32_MAX;
 +    static uint32_t lastUploadedSourceFbp = UINT32_MAX;
 +    if (frameUploadDiagnostics && !s_scratch.empty())
-     {
--        const uint32_t copyWidth = std::min<uint32_t>(width, FB_WIDTH);
--        const uint32_t copyHeight = std::min<uint32_t>(height, FB_HEIGHT);
--        const size_t srcRowBytes = static_cast<size_t>(width) * 4u;
--        const size_t dstRowBytes = static_cast<size_t>(FB_WIDTH) * 4u;
--        const size_t copyRowBytes = static_cast<size_t>(copyWidth) * 4u;
--        for (uint32_t y = 0; y < copyHeight; ++y)
++    {
 +        uint64_t nonBlackPixels = 0u;
 +        for (uint32_t y = 0u; y < height; ++y)
-         {
--            const size_t srcOffset = static_cast<size_t>(y) * srcRowBytes;
--            const size_t dstOffset = static_cast<size_t>(y) * dstRowBytes;
--            if (srcOffset + copyRowBytes > s_scratch.size() ||
--                dstOffset + copyRowBytes > s_uploadBuffer.size())
++        {
 +            for (uint32_t x = 0u; x < width; ++x)
              {
 -                break;
@@ -11400,7 +11441,7 @@ index 45cb9d2..3f2acc4 100644
      outWidth = width;
      outHeight = height;
      s_hasUploadedFrame = true;
-@@ -497,7 +572,8 @@ PS2Runtime::PS2Runtime()
+@@ -497,7 +576,8 @@ PS2Runtime::PS2Runtime()
      // Stack pointer (SP) and global pointer (GP) will be set by the loaded ELF
  
      m_loadedModules.clear();
@@ -11410,16 +11451,36 @@ index 45cb9d2..3f2acc4 100644
      m_guestHeapBase = kGuestHeapDefaultBase;
      m_guestHeapEnd = kGuestHeapDefaultBase;
      m_guestHeapLimit = std::min(kGuestHeapHardLimit, PS2_RAM_SIZE);
-@@ -529,6 +605,8 @@ PS2Runtime::~PS2Runtime()
+@@ -529,6 +609,11 @@ PS2Runtime::~PS2Runtime()
      try
      {
          requestStop();
++#ifdef HOTSHOTS_DX11_LIVE
++        hotshots_dx11::shutdown();
++#endif
 +        stopVu1Thread();
 +        ps2_stubs::resetLibcRandomState(this);
          m_iopSubsystem.reset();
          m_iopHost.reset();
  #if defined(PLATFORM_VITA)
-@@ -564,6 +642,12 @@ PS2Runtime::~PS2Runtime()
+@@ -547,6 +632,16 @@ PS2Runtime::~PS2Runtime()
+             m_debugUiInitialized = false;
+         }
+ 
++#ifdef HOTSHOTS_DX11_LIVE
++        hotshots_dx11::shutdown();
++#endif
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (hotshots_win32_frontend::active())
++        {
++            hotshots_win32_frontend::shutdown();
++        }
++        else
++#endif
+         if (IsWindowReady())
+         {
+             CloseWindow();
+@@ -564,6 +659,12 @@ PS2Runtime::~PS2Runtime()
      }
  }
  
@@ -11432,7 +11493,7 @@ index 45cb9d2..3f2acc4 100644
  ps2x::iop::ModuleLoadResult PS2Runtime::loadIopModule(std::string_view path, const void *arguments, uint32_t argumentSize)
  {
      auto scope = m_iopHost->enterCall(nullptr, m_memory.getRDRAM());
-@@ -665,45 +749,79 @@ bool PS2Runtime::syncCoreSubsystems()
+@@ -665,45 +766,79 @@ bool PS2Runtime::syncCoreSubsystems()
      }
  
      m_gs.init(gsVram, static_cast<uint32_t>(PS2_GS_VRAM_SIZE), &m_memory.gs());
@@ -11546,7 +11607,13 @@ index 45cb9d2..3f2acc4 100644
      resetIop();
      m_vu0.reset();
      m_vu1.reset();
-@@ -731,12 +849,54 @@ bool PS2Runtime::initialize(const char *title)
+@@ -728,16 +863,89 @@ bool PS2Runtime::initialize(const char *title)
+             std::cerr << "Failed to bind runtime core subsystems" << std::endl;
+             return false;
+         }
++        int windowWidth = HOST_WINDOW_WIDTH;
++        int windowHeight = HOST_WINDOW_HEIGHT;
++        bool useNativeFrontend = false;
  #if defined(PLATFORM_VITA)
          InitWindow(HOST_WINDOW_WIDTH, HOST_WINDOW_HEIGHT, title); // raylib vita does not support audio
  #else
@@ -11554,9 +11621,8 @@ index 45cb9d2..3f2acc4 100644
 -        InitWindow(HOST_WINDOW_WIDTH, HOST_WINDOW_HEIGHT, title);
 +        // HOTSHOTS_HIDDEN_WINDOW=1: automated probes render and capture without opening a visible window.
 +        const char *hiddenWindow = std::getenv("HOTSHOTS_HIDDEN_WINDOW");
-+        SetConfigFlags(FLAG_WINDOW_RESIZABLE | ((hiddenWindow && hiddenWindow[0] == '1') ? FLAG_WINDOW_HIDDEN : 0));
-+        int windowWidth = 1920;
-+        int windowHeight = 1080;
++        windowWidth = 1920;
++        windowHeight = 1080;
 +        if (const char *w = std::getenv("HOTSHOTS_WINDOW_WIDTH"))
 +        {
 +            int val = std::atoi(w);
@@ -11567,23 +11633,52 @@ index 45cb9d2..3f2acc4 100644
 +            int val = std::atoi(h);
 +            if (val > 0) windowHeight = val;
 +        }
-+        InitWindow(windowWidth, windowHeight, title);
-+        // HOTSHOTS_FULLSCREEN=1 starts in borderless fullscreen; Alt+Enter toggles it.
-+        if (const char *fullscreen = std::getenv("HOTSHOTS_FULLSCREEN"); fullscreen && std::strcmp(fullscreen, "1") == 0)
-+            ToggleBorderlessWindowed();
++        #ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (hotshots_dx11::only())
++        {
++            const bool hidden = hiddenWindow && hiddenWindow[0] == '1';
++            const char *fullscreenValue = std::getenv("HOTSHOTS_FULLSCREEN");
++            const bool fullscreen = fullscreenValue && std::strcmp(fullscreenValue, "1") == 0;
++            if (!hotshots_win32_frontend::initialize(title, static_cast<uint32_t>(windowWidth),
++                                                      static_cast<uint32_t>(windowHeight), hidden, fullscreen))
++                throw std::runtime_error("Failed to initialize the native Win32 host frontend");
++            useNativeFrontend = true;
++            std::cerr << "[hotshots:frontend] native Win32 host; Raylib/OpenGL window disabled" << std::endl;
++        }
++        else
++        #endif
++        {
++            SetConfigFlags(FLAG_WINDOW_RESIZABLE | ((hiddenWindow && hiddenWindow[0] == '1') ? FLAG_WINDOW_HIDDEN : 0));
++            InitWindow(windowWidth, windowHeight, title);
++            // HOTSHOTS_FULLSCREEN=1 starts in borderless fullscreen; Alt+Enter toggles it.
++            if (const char *fullscreen = std::getenv("HOTSHOTS_FULLSCREEN"); fullscreen && std::strcmp(fullscreen, "1") == 0)
++                ToggleBorderlessWindowed();
++        }
          InitAudioDevice();
          m_audioBackend.setAudioReady(IsAudioDeviceReady());
  #endif
 -        SetTargetFPS(60);
+-        if (m_debugUiInitCallback)
 +        int targetFps = 120;
 +        if (const char *fps = std::getenv("HOTSHOTS_TARGET_FPS"))
 +        {
 +            int val = std::atoi(fps);
 +            if (val > 0) targetFps = val;
 +        }
-+        SetTargetFPS(targetFps);
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (useNativeFrontend)
++            hotshots_win32_frontend::setTargetFps(static_cast<uint32_t>(targetFps));
++        else
++#endif
++            SetTargetFPS(targetFps);
 +        std::cerr << "[hotshots:presentation] target resolution " << windowWidth << "x" << windowHeight
 +                  << " @ " << targetFps << " FPS" << std::endl;
++#ifdef HOTSHOTS_DX11_LIVE
++        // Start the GS owner before run() launches the guest execution thread.
++        hotshots_dx11::initialize(useNativeFrontend ? hotshots_win32_frontend::windowHandle() : GetWindowHandle(),
++                                  useNativeFrontend ? hotshots_win32_frontend::width() : static_cast<uint32_t>(GetScreenWidth()),
++                                  useNativeFrontend ? hotshots_win32_frontend::height() : static_cast<uint32_t>(GetScreenHeight()));
++#endif
 +#if defined(PS2X_HAS_OPENGL_GS)
 +        const char *backend = std::getenv("HOTSHOTS_GS_BACKEND");
 +#ifdef HOTSHOTS_DX11_LIVE
@@ -11591,7 +11686,8 @@ index 45cb9d2..3f2acc4 100644
 +        {
 +            if (!std::getenv("HOTSHOTS_DX11_DLL"))
 +                throw std::runtime_error("HOTSHOTS_DX11_ONLY requires HOTSHOTS_DX11_DLL");
-+            std::cerr << "[hotshots:renderer] DX11 only, host window used for input and timing" << std::endl;
++            m_gs.setRasterBackend(std::make_unique<hotshots_dx11::NullRasterBackend>());
++            std::cerr << "[hotshots:renderer] DX11 GS with CPU rasterization disabled" << std::endl;
 +        }
 +        else
 +#endif
@@ -11601,10 +11697,11 @@ index 45cb9d2..3f2acc4 100644
 +            std::cerr << "[hotshots:renderer] native OpenGL GS with worker queue and pixel readback" << std::endl;
 +        }
 +#endif
-         if (m_debugUiInitCallback)
++        if (m_debugUiInitCallback && !useNativeFrontend)
          {
              m_debugUiInitCallback(*this, m_debugUiUserData);
-@@ -1065,6 +1225,14 @@ void PS2Runtime::configureIoPathsFromElf(const std::string &elfPath)
+             m_debugUiInitialized = true;
+@@ -1065,6 +1273,14 @@ void PS2Runtime::configureIoPathsFromElf(const std::string &elfPath)
          paths.mcRoot = paths.elfDirectory / "mc0";
      }
  
@@ -11619,7 +11716,7 @@ index 45cb9d2..3f2acc4 100644
      setIoPaths(paths);
  }
  
-@@ -1273,6 +1441,42 @@ void PS2Runtime::reportMissingFunction(uint8_t *rdram,
+@@ -1273,6 +1489,42 @@ void PS2Runtime::reportMissingFunction(uint8_t *rdram,
          readGuestU32Offset(a0Word0, 0x08u, vtableSlot8) &&
          readGuestU32Offset(a0Word0, 0x0cu, vtableSlotC);
  
@@ -11662,7 +11759,7 @@ index 45cb9d2..3f2acc4 100644
      if (firstReport)
      {
          std::ostringstream oss;
-@@ -1307,6 +1511,25 @@ void PS2Runtime::reportMissingFunction(uint8_t *rdram,
+@@ -1307,6 +1559,25 @@ void PS2Runtime::reportMissingFunction(uint8_t *rdram,
              << " record[4]=0x" << recordWord4
              << " record[8]=0x" << recordWord8
              << " record[c]=0x" << recordWordC
@@ -11688,7 +11785,7 @@ index 45cb9d2..3f2acc4 100644
              << " vtableReadable=" << (vtableReadable ? "yes" : "no")
              << " vtbl[0]=0x" << vtableSlot0
              << " vtbl[4]=0x" << vtableSlot4
-@@ -1396,7 +1619,111 @@ bool PS2Runtime::dispatchGuestBranch(uint8_t *rdram,
+@@ -1396,7 +1667,111 @@ bool PS2Runtime::dispatchGuestBranch(uint8_t *rdram,
  
      RecompiledFunction targetFn = lookupFunction(targetPc);
      const uint32_t entryPc = ctx->pc;
@@ -11801,7 +11898,7 @@ index 45cb9d2..3f2acc4 100644
  
      if (isStopRequested() || ctx->pc == 0u)
      {
-@@ -1437,6 +1764,42 @@ void PS2Runtime::executeVU0Microprogram(uint8_t *rdram, R5900Context *ctx, uint3
+@@ -1437,6 +1812,42 @@ void PS2Runtime::executeVU0Microprogram(uint8_t *rdram, R5900Context *ctx, uint3
          return;
      }
  
@@ -11844,7 +11941,7 @@ index 45cb9d2..3f2acc4 100644
      m_vu0.reset();
      copyVu0ContextToState(ctx, m_vu0.state());
      m_vu0.execute(vu0Code, PS2_VU0_CODE_SIZE,
-@@ -1485,8 +1848,18 @@ void PS2Runtime::handleBreak(uint8_t *rdram, R5900Context *ctx)
+@@ -1485,8 +1896,18 @@ void PS2Runtime::handleBreak(uint8_t *rdram, R5900Context *ctx)
  
  void PS2Runtime::drainCompletedDmacHandlers(uint8_t *rdram)
  {
@@ -11863,7 +11960,7 @@ index 45cb9d2..3f2acc4 100644
          ps2_syscalls::dispatchDmacHandlersForCause(rdram, this, cause);
      }
  }
-@@ -1658,10 +2031,11 @@ void PS2Runtime::resetGuestHeapLocked(uint32_t guestBase, uint32_t guestLimit)
+@@ -1658,10 +2079,11 @@ void PS2Runtime::resetGuestHeapLocked(uint32_t guestBase, uint32_t guestLimit)
          limit = 0u;
      }
  
@@ -11877,7 +11974,7 @@ index 45cb9d2..3f2acc4 100644
      }
  
      m_guestHeapBase = base;
-@@ -1681,20 +2055,6 @@ void PS2Runtime::ensureGuestHeapInitializedLocked()
+@@ -1681,20 +2103,6 @@ void PS2Runtime::ensureGuestHeapInitializedLocked()
      resetGuestHeapLocked(suggested, clampGuestHeapLimit(0u));
  }
  
@@ -11898,7 +11995,7 @@ index 45cb9d2..3f2acc4 100644
  uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
  {
      if (size == 0u)
-@@ -1714,53 +2074,43 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
+@@ -1714,53 +2122,43 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
          return 0u;
      }
  
@@ -11969,7 +12066,7 @@ index 45cb9d2..3f2acc4 100644
  
          m_guestHeapEnd = std::max(m_guestHeapEnd, static_cast<uint32_t>(allocEnd));
          return alignedAddr;
-@@ -1769,39 +2119,249 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
+@@ -1769,39 +2167,250 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
      return 0u;
  }
  
@@ -12023,9 +12120,9 @@ index 45cb9d2..3f2acc4 100644
 -    if (index < 0)
 +    const auto used = m_guestHeapUsed.find(guestAddr & PS2_RAM_MASK);
 +    if (used == m_guestHeapUsed.end())
-+    {
-+        return;
-+    }
+     {
+         return;
+     }
 +    const uint32_t addr = used->first;
 +    const uint32_t size = used->second;
 +    m_guestHeapUsed.erase(used);
@@ -12051,7 +12148,9 @@ index 45cb9d2..3f2acc4 100644
 +    m_vu1ResultContext = job.context;
 +    m_vu1HasResult = true;
 +}
-+
+ 
+-    m_guestHeapBlocks[static_cast<size_t>(index)].free = true;
+-    coalesceGuestHeapLocked();
 +bool PS2Runtime::batchVu1Work()
 +{
 +    static const char *const mode = std::getenv("HOTSHOTS_VU1_THREAD");
@@ -12080,6 +12179,7 @@ index 45cb9d2..3f2acc4 100644
 +#ifdef HOTSHOTS_KZVU
 +    if (kzvuIsInit() && m_memory.getVU1Code() == kzvuCodeMem())
 +    {
++        guest_call_profile::Scope profile(0x10007510u, 0x10007510u);
 +        static thread_local uint64_t generation = ~0ull;
 +        if (generation == ~0ull)
 +            std::fprintf(stderr, "[hotshots:vu1] executed with microvu start_pc=0x%x\n", job.startPC);
@@ -12121,11 +12221,11 @@ index 45cb9d2..3f2acc4 100644
 +    }
 +    syncVu1();
 +    if (!threaded)
-     {
++    {
 +        runVu1Job(job);
 +        syncVu1(); // applies the stop bits
-         return;
-     }
++        return;
++    }
 +    Vu1Work work;
 +    work.job = job;
 +    enqueueVu1Work(std::move(work));
@@ -12208,9 +12308,7 @@ index 45cb9d2..3f2acc4 100644
 +    }
 +    return false;
 +}
- 
--    m_guestHeapBlocks[static_cast<size_t>(index)].free = true;
--    coalesceGuestHeapLocked();
++
 +void PS2Runtime::applyDisplayPatches()
 +{
 +    uint8_t *rdram = m_memory.getRDRAM();
@@ -12236,7 +12334,7 @@ index 45cb9d2..3f2acc4 100644
  }
  
  void PS2Runtime::configureGuestHeap(uint32_t guestBase, uint32_t guestLimit)
-@@ -1873,55 +2433,40 @@ uint32_t PS2Runtime::guestRealloc(uint32_t guestAddr, uint32_t newSize, uint32_t
+@@ -1873,55 +2482,40 @@ uint32_t PS2Runtime::guestRealloc(uint32_t guestAddr, uint32_t newSize, uint32_t
      std::lock_guard<std::mutex> lock(m_guestHeapMutex);
      ensureGuestHeapInitializedLocked();
  
@@ -12309,7 +12407,7 @@ index 45cb9d2..3f2acc4 100644
          }
      }
  
-@@ -2165,12 +2710,18 @@ void PS2Runtime::kickGifDmaChainFromMMIO(uint8_t *rdram,
+@@ -2165,12 +2759,18 @@ void PS2Runtime::kickGifDmaChainFromMMIO(uint8_t *rdram,
      ps2TraceGuestWrite(rdram, GIF_TADR, 4u, tadr, 0u, "WRITE32", ctx);
      m_memory.writeIORegister(GIF_TADR, tadr);
      ps2TraceGuestWrite(rdram, GIF_CHCR, 4u, chcr, 0u, "WRITE32", ctx);
@@ -12334,7 +12432,7 @@ index 45cb9d2..3f2acc4 100644
      {
          drainCompletedDmacHandlers(rdram);
          return;
-@@ -2346,6 +2897,7 @@ void PS2Runtime::run()
+@@ -2346,6 +2946,7 @@ void PS2Runtime::run()
      resetIop();
      ps2_stubs::resetAudioStubState();
      ps2_stubs::resetMpegStubState();
@@ -12342,7 +12440,31 @@ index 45cb9d2..3f2acc4 100644
      initializeEeKernelState(m_memory.getRDRAM());
      m_cpuContext.r[4] = _mm_setzero_si128();
      m_cpuContext.r[5] = _mm_setzero_si128();
-@@ -2386,8 +2938,330 @@ void PS2Runtime::run()
+@@ -2357,10 +2958,19 @@ void PS2Runtime::run()
+ 
+     RUNTIME_LOG("Starting execution at address 0x" << std::hex << m_cpuContext.pc << std::dec);
+ 
+-    // A blank image to use as a framebuffer
+-    Image blank = GenImageColor(FB_WIDTH, FB_HEIGHT, BLANK);
+-    Texture2D frameTex = LoadTextureFromImage(blank);
+-    UnloadImage(blank);
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++    const bool nativeFrontendActive = hotshots_win32_frontend::active();
++#else
++    const bool nativeFrontendActive = false;
++#endif
++    Texture2D frameTex{};
++    if (!nativeFrontendActive)
++    {
++        // The Raylib frontend needs a fallback texture; the native DX11 frontend owns its display.
++        Image blank = GenImageColor(FB_WIDTH, FB_HEIGHT, BLANK);
++        frameTex = LoadTextureFromImage(blank);
++        UnloadImage(blank);
++    }
+ 
+     std::atomic<bool> gameThreadFinished{false};
+ 
+@@ -2386,8 +2996,334 @@ void PS2Runtime::run()
          gameThreadFinished.store(true, std::memory_order_release); });
  
      uint64_t tick = 0;
@@ -12368,6 +12490,10 @@ index 45cb9d2..3f2acc4 100644
 +    auto nextDiagnostics = std::chrono::steady_clock::now();
      while (!isStopRequested() && !gameThreadFinished.load(std::memory_order_acquire))
      {
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (nativeFrontendActive)
++            hotshots_win32_frontend::pollEvents();
++#endif
 +        if (startupDiagnostics && std::chrono::steady_clock::now() >= nextDiagnostics)
 +        {
 +            nextDiagnostics = std::chrono::steady_clock::now() + std::chrono::seconds(1);
@@ -12673,10 +12799,38 @@ index 45cb9d2..3f2acc4 100644
          PS2_IF_AGRESSIVE_LOGS({
              tick++;
              if ((tick % 120) == 0)
-@@ -2424,15 +3298,126 @@ void PS2Runtime::run()
+@@ -2422,36 +3358,252 @@ void PS2Runtime::run()
+         });
+         uint32_t presentWidth = FB_WIDTH;
          uint32_t presentHeight = DEFAULT_DISPLAY_HEIGHT;
-         UploadFrame(frameTex, this, presentWidth, presentHeight);
- 
+-        UploadFrame(frameTex, this, presentWidth, presentHeight);
+-
+-        BeginDrawing();
+-        ClearBackground(BLACK);
+-        const float srcWidth = static_cast<float>(std::max<uint32_t>(1u, presentWidth));
+-        const float srcHeight = static_cast<float>(std::max<uint32_t>(1u, presentHeight));
+-        const float screenWidth = static_cast<float>(GetScreenWidth());
+-        const float screenHeight = static_cast<float>(GetScreenHeight());
+-        const float scale = std::min(screenWidth / srcWidth, screenHeight / srcHeight);
+-        const float dstWidth = srcWidth * scale;
+-        const float dstHeight = srcHeight * scale;
+-        const Rectangle srcRect{0.0f, 0.0f, srcWidth, srcHeight};
+-        const Rectangle dstRect{
+-            (screenWidth - dstWidth) * 0.5f,
+-            (screenHeight - dstHeight) * 0.5f,
+-            dstWidth,
+-            dstHeight};
+-        DrawTexturePro(frameTex, srcRect, dstRect, Vector2{0.0f, 0.0f}, 0.0f, WHITE);
+-        if (m_debugUiInitialized && m_debugUiDrawCallback)
+-        {
+-            m_debugUiDrawCallback(*this, m_debugUiUserData);
+-        }
+-        EndDrawing();
+-
+-        if (WindowShouldClose())
++        if (!nativeFrontendActive)
++            UploadFrame(frameTex, this, presentWidth, presentHeight);
++
 +        static const bool fpsTrace = std::getenv("HOTSHOTS_FPS_TRACE") != nullptr;
 +        static const bool eeThreadTrace = std::getenv("HOTSHOTS_TRACE_EE_THREADS") != nullptr;
 +        if (fpsTrace)
@@ -12711,7 +12865,10 @@ index 45cb9d2..3f2acc4 100644
 +            if (seconds >= 1.0)
 +            {
 +                std::ostringstream sample;
-+                sample << "[hotshots:fps] seconds=" << seconds << " hostPresents=" << presents
++        sample << "[hotshots:fps] seconds=" << seconds << " hostIterations=" << presents;
++        if (!nativeFrontendActive)
++            sample << " raylibPresents=" << presents;
++        sample
 +                          << " distinctFrames=" << (g_fpsDistinctFrames - startDistinct)
 +                          << " vsyncTicks=" << (tick - startTick);
 +                const auto appendGuestDelta = [&](const char *name, uint32_t address, uint32_t previous)
@@ -12774,39 +12931,64 @@ index 45cb9d2..3f2acc4 100644
 +        }
 +
 +#if !defined(PLATFORM_VITA)
-+        if ((IsKeyDown(KEY_LEFT_ALT) || IsKeyDown(KEY_RIGHT_ALT)) && IsKeyPressed(KEY_ENTER))
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (!nativeFrontendActive &&
++            (IsKeyDown(KEY_LEFT_ALT) || IsKeyDown(KEY_RIGHT_ALT)) && IsKeyPressed(KEY_ENTER))
 +            ToggleBorderlessWindowed();
++#else
++        if ((IsKeyDown(KEY_LEFT_ALT) || IsKeyDown(KEY_RIGHT_ALT)) && IsKeyPressed(KEY_ENTER))
++                ToggleBorderlessWindowed();
 +#endif
-         BeginDrawing();
-         ClearBackground(BLACK);
-         const float srcWidth = static_cast<float>(std::max<uint32_t>(1u, presentWidth));
-         const float srcHeight = static_cast<float>(std::max<uint32_t>(1u, presentHeight));
-         const float screenWidth = static_cast<float>(GetScreenWidth());
-         const float screenHeight = static_cast<float>(GetScreenHeight());
--        const float scale = std::min(screenWidth / srcWidth, screenHeight / srcHeight);
--        const float dstWidth = srcWidth * scale;
--        const float dstHeight = srcHeight * scale;
-+        // Fit to the TV display aspect, not the pixel grid: a 640x224 frame-mode picture fills a 4:3 screen.
-+        static const float displayAspect = []
++#endif
++#ifdef HOTSHOTS_DX11_LIVE
++        if (hotshots_dx11::only())
 +        {
-+            float aspect = PS2Runtime::displayPatch(PS2Runtime::DisplayPatch::Widescreen) ? 16.0f / 9.0f : 4.0f / 3.0f;
-+            if (const char *text = std::getenv("HOTSHOTS_ASPECT"))
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++            if (nativeFrontendActive)
++                hotshots_dx11::resize(hotshots_win32_frontend::width(), hotshots_win32_frontend::height());
++            else
++#endif
++                hotshots_dx11::resize(static_cast<uint32_t>(GetScreenWidth()),
++                                      static_cast<uint32_t>(GetScreenHeight()));
++            hotshots_dx11::requestPresent();
++        }
++#endif
++        if (!nativeFrontendActive)
++        {
++            BeginDrawing();
++            ClearBackground(BLACK);
++            const float srcWidth = static_cast<float>(std::max<uint32_t>(1u, presentWidth));
++            const float srcHeight = static_cast<float>(std::max<uint32_t>(1u, presentHeight));
++            const float screenWidth = static_cast<float>(GetScreenWidth());
++            const float screenHeight = static_cast<float>(GetScreenHeight());
++            // Fit to the TV display aspect, not the pixel grid: a 640x224 frame-mode picture fills a 4:3 screen.
++            static const float displayAspect = []
 +            {
-+                float w = 0.0f, h = 0.0f;
-+                if (std::sscanf(text, "%f:%f", &w, &h) == 2 && w > 0.0f && h > 0.0f)
-+                    aspect = w / h;
++                float aspect = PS2Runtime::displayPatch(PS2Runtime::DisplayPatch::Widescreen) ? 16.0f / 9.0f : 4.0f / 3.0f;
++                if (const char *text = std::getenv("HOTSHOTS_ASPECT"))
++                {
++                    float w = 0.0f, h = 0.0f;
++                    if (std::sscanf(text, "%f:%f", &w, &h) == 2 && w > 0.0f && h > 0.0f)
++                        aspect = w / h;
++                }
++                return aspect;
++            }();
++            const float dstWidth = std::min(screenWidth, screenHeight * displayAspect);
++            const float dstHeight = dstWidth / displayAspect;
++            const Rectangle srcRect{0.0f, 0.0f, srcWidth, srcHeight};
++            const Rectangle dstRect{
++                (screenWidth - dstWidth) * 0.5f,
++                (screenHeight - dstHeight) * 0.5f,
++                dstWidth,
++                dstHeight};
++            DrawTexturePro(frameTex, srcRect, dstRect, Vector2{0.0f, 0.0f}, 0.0f, WHITE);
++            if (m_debugUiInitialized && m_debugUiDrawCallback)
++            {
++                m_debugUiDrawCallback(*this, m_debugUiUserData);
 +            }
-+            return aspect;
-+        }();
-+        const float dstWidth = std::min(screenWidth, screenHeight * displayAspect);
-+        const float dstHeight = dstWidth / displayAspect;
-         const Rectangle srcRect{0.0f, 0.0f, srcWidth, srcHeight};
-         const Rectangle dstRect{
-             (screenWidth - dstWidth) * 0.5f,
-@@ -2446,6 +3431,64 @@ void PS2Runtime::run()
-         }
-         EndDrawing();
- 
++            EndDrawing();
++        }
++
 +        if (!diagnosticMemorySaved && diagnosticMemoryPath && *diagnosticMemoryPath &&
 +            std::chrono::steady_clock::now() >= diagnosticScreenshotAt)
 +        {
@@ -12825,6 +13007,15 @@ index 45cb9d2..3f2acc4 100644
 +        if (!diagnosticScreenshotSaved && diagnosticScreenshotPath && *diagnosticScreenshotPath &&
 +            std::chrono::steady_clock::now() >= diagnosticScreenshotAt)
 +        {
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++            if (nativeFrontendActive)
++            {
++                std::cerr << "[hotshots:diagnostic] Raylib screenshot is unavailable in the native DX11 frontend; use HOTSHOTS_DX11_SNAPSHOT" << std::endl;
++                diagnosticScreenshotSaved = true;
++            }
++            else
++#endif
++            {
 +            // Read back the uploaded game texture directly. TakeScreenshot reads the
 +            // window's screen buffer here, after EndDrawing has swapped buffers, so
 +            // it can capture the cleared backbuffer instead of the frame just drawn.
@@ -12863,13 +13054,59 @@ index 45cb9d2..3f2acc4 100644
 +                          << diagnosticScreenshotPath << std::endl;
 +            }
 +            diagnosticScreenshotSaved = true;
++            }
 +        }
 +
-         if (WindowShouldClose())
++        bool closeRequested = false;
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (nativeFrontendActive)
++            closeRequested = hotshots_win32_frontend::shouldClose();
++        else
++#endif
++            closeRequested = WindowShouldClose();
++        if (closeRequested)
          {
              RUNTIME_LOG("[run] window close requested, breaking out of loop");
+             requestStop();
+             break;
+         }
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        if (nativeFrontendActive)
++            hotshots_win32_frontend::waitUntilNextFrame();
++#endif
+     }
+ 
+     requestStop();
+@@ -2460,13 +3612,25 @@ void PS2Runtime::run()
+         gameThread.join();
+     }
+ 
++#ifdef HOTSHOTS_DX11_LIVE
++    hotshots_dx11::shutdown();
++#endif
+     if (m_debugUiInitialized && m_debugUiShutdownCallback)
+     {
+         m_debugUiShutdownCallback(*this, m_debugUiUserData);
+         m_debugUiInitialized = false;
+     }
+-    UnloadTexture(frameTex);
+-    CloseWindow();
++    if (!nativeFrontendActive)
++    {
++        UnloadTexture(frameTex);
++        CloseWindow();
++    }
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++    else
++    {
++        hotshots_win32_frontend::shutdown();
++    }
++#endif
+ 
+     RUNTIME_LOG("[run] exiting loop");
+ }
 diff --git a/ps2xRuntime/src/lib/ps2_vif1_interpreter.cpp b/ps2xRuntime/src/lib/ps2_vif1_interpreter.cpp
-index b02c7ca..02d9f56 100644
+index b02c7ca..d47c8df 100644
 --- a/ps2xRuntime/src/lib/ps2_vif1_interpreter.cpp
 +++ b/ps2xRuntime/src/lib/ps2_vif1_interpreter.cpp
 @@ -1,5 +1,6 @@
@@ -12939,7 +13176,7 @@ index b02c7ca..02d9f56 100644
              const bool dbf = (vif1_regs.stat & (1u << 7)) != 0u;
              if (dbf)
                  vif1_regs.tops = vif1_regs.base & 0x3FFu;
-@@ -469,14 +490,19 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
+@@ -469,12 +490,17 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
              uint32_t destAddr = (uint32_t)imm * 8u;
              const uint32_t instructionCount = (num == 0u) ? 256u : static_cast<uint32_t>(num);
              const uint32_t mpgBytes = instructionCount * 8u;
@@ -12958,8 +13195,6 @@ index b02c7ca..02d9f56 100644
                  {
                      std::memcpy(m_vu1Code + destAddr, data + pos, copyBytes);
                      markVU1CodeModified();
-                 }
-             }
 @@ -492,6 +518,17 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
                  qwCount = 65536;
              const uint32_t availableQw = (sizeBytes - pos) / 16u;
@@ -12978,7 +13213,7 @@ index b02c7ca..02d9f56 100644
              if (qwCount > availableQw)
                  qwCount = availableQw;
  
-@@ -548,7 +584,9 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
+@@ -548,7 +585,9 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
              // STCYCL controls write cycles for UNPACK.
              uint32_t cl = vif1_regs.cycle & 0xFFu;
              uint32_t wl = (vif1_regs.cycle >> 8) & 0xFFu;
@@ -12989,7 +13224,7 @@ index b02c7ca..02d9f56 100644
                  cl = 1u;
              if (wl == 0u)
                  wl = 1u;
-@@ -572,7 +610,28 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
+@@ -572,9 +611,30 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
  
              const bool zeroExtend = (imm & 0x4000u) != 0u;
  
@@ -13019,7 +13254,9 @@ index b02c7ca..02d9f56 100644
 +                    continue;
 +                }
                  uint32_t srcIndex = 0u;
-@@ -700,10 +759,10 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
+                 for (uint32_t writeIndex = 0; writeIndex < writeVectorCount; ++writeIndex)
+                 {
+@@ -700,10 +760,10 @@ void PS2Memory::processVIF1Data(const uint8_t *data, uint32_t sizeBytes)
                          // V4-5: packed color-like format in a single 16-bit value.
                          uint16_t packed = 0;
                          std::memcpy(&packed, srcVec, sizeof(packed));
@@ -13035,7 +13272,7 @@ index b02c7ca..02d9f56 100644
                      else
                      {
 diff --git a/ps2xRuntime/src/lib/vu/ps2_vu1_core.cpp b/ps2xRuntime/src/lib/vu/ps2_vu1_core.cpp
-index bd75bba..0d56c67 100644
+index bd75bba..4a06ffb 100644
 --- a/ps2xRuntime/src/lib/vu/ps2_vu1_core.cpp
 +++ b/ps2xRuntime/src/lib/vu/ps2_vu1_core.cpp
 @@ -4,8 +4,10 @@
@@ -13359,13 +13596,13 @@ index bd75bba..0d56c67 100644
 -        for (uint32_t i = 0; i < 16u; ++i)
 +        const uint32_t first = (m_xgkick.sourceAddress + m_xgkick.copiedBytes) % m_activeVuDataSize;
 +        if (first + 16u <= m_activeVuDataSize)
-+        {
-+            std::memcpy(m_xgkick.packet.data() + m_xgkick.copiedBytes, m_activeVuData + first, 16u);
-+        }
-+        else
          {
 -            const uint32_t source = (m_xgkick.sourceAddress + m_xgkick.copiedBytes + i) % m_activeVuDataSize;
 -            m_xgkick.packet[m_xgkick.copiedBytes + i] = m_activeVuData[source];
++            std::memcpy(m_xgkick.packet.data() + m_xgkick.copiedBytes, m_activeVuData + first, 16u);
++        }
++        else
++        {
 +            for (uint32_t i = 0; i < 16u; ++i)
 +                m_xgkick.packet[m_xgkick.copiedBytes + i] = m_activeVuData[(first + i) % m_activeVuDataSize];
          }
@@ -14019,7 +14256,7 @@ index 2866d2b..46f5b31 100644
      });
  }
 diff --git a/ps2xTest/src/ps2_gs_tests.cpp b/ps2xTest/src/ps2_gs_tests.cpp
-index 0458a8c..71f7787 100644
+index 0458a8c..bbf5471 100644
 --- a/ps2xTest/src/ps2_gs_tests.cpp
 +++ b/ps2xTest/src/ps2_gs_tests.cpp
 @@ -518,6 +518,26 @@ void register_ps2_gs_tests()
@@ -14375,7 +14612,7 @@ index 0458a8c..71f7787 100644
      });
  }
 diff --git a/ps2xTest/src/ps2_memory_tests.cpp b/ps2xTest/src/ps2_memory_tests.cpp
-index 0b22fe0..7859b32 100644
+index 0b22fe0..db1c1c6 100644
 --- a/ps2xTest/src/ps2_memory_tests.cpp
 +++ b/ps2xTest/src/ps2_memory_tests.cpp
 @@ -159,6 +159,169 @@ void register_ps2_memory_tests()
@@ -15909,9 +16146,10 @@ index 5110ee2..ff97c88 100644
  
      void TerminateThread(uint8_t *rdram, R5900Context *ctx, PS2Runtime *runtime)
 diff --git a/ps2xTest/src/ps2_runtime_kernel_tests.cpp b/ps2xTest/src/ps2_runtime_kernel_tests.cpp
+index 63b12d9..80275f1 100644
 --- a/ps2xTest/src/ps2_runtime_kernel_tests.cpp
 +++ b/ps2xTest/src/ps2_runtime_kernel_tests.cpp
-@@ -1037,6 +1037,25 @@
+@@ -1037,6 +1037,25 @@ void register_ps2_runtime_kernel_tests()
                       "iFlushCache should succeed when guest and host memory are coherent");
          });
  
@@ -15938,9 +16176,10 @@ diff --git a/ps2xTest/src/ps2_runtime_kernel_tests.cpp b/ps2xTest/src/ps2_runtim
          {
              TestEnv env;
 diff --git a/ps2xRuntime/include/ps2_runtime_macros.h b/ps2xRuntime/include/ps2_runtime_macros.h
+index 0485d50..91cde91 100644
 --- a/ps2xRuntime/include/ps2_runtime_macros.h
 +++ b/ps2xRuntime/include/ps2_runtime_macros.h
-@@ -160,6 +160,15 @@
+@@ -160,6 +160,15 @@ constexpr uint32_t PS2_FLOAT_MAX_BITS = 0x7FFFFFFFu;
  constexpr uint32_t PS2_FLOAT_EXP_MASK = 0x7F800000u;
  constexpr uint32_t PS2_FLOAT_SIGN_MASK = 0x80000000u;
  
@@ -15956,7 +16195,7 @@ diff --git a/ps2xRuntime/include/ps2_runtime_macros.h b/ps2xRuntime/include/ps2_
  // True when a host float operation cannot be trusted with x: exponent 255, or exponent 0 with a mantissa.
  inline bool ps2_fspecial(float x)
  {
-@@ -853,7 +862,7 @@
+@@ -853,7 +862,7 @@ inline __m128i ps2_u64_to_epi64_pair(uint64_t value)
  #define FPU_FLOOR_W_S(a) ((int32_t)floorf((float)(a)))
  #define FPU_CVT_S_W(a) ((float)(int32_t)(a))
  #define FPU_CVT_S_L(a) ((float)(int64_t)(a))
@@ -16085,9 +16324,10 @@ index d467c4b..3e719fc 100644
      }
  
 diff --git a/ps2xRuntime/src/lib/Kernel/Stubs/LibC.h b/ps2xRuntime/src/lib/Kernel/Stubs/LibC.h
+index 1d376bb..1367a29 100644
 --- a/ps2xRuntime/src/lib/Kernel/Stubs/LibC.h
 +++ b/ps2xRuntime/src/lib/Kernel/Stubs/LibC.h
-@@ -54,6 +54,7 @@
+@@ -54,6 +54,7 @@ namespace ps2_stubs
      void abs(uint8_t *rdram, R5900Context *ctx, PS2Runtime *runtime);
      void atan(uint8_t *rdram, R5900Context *ctx, PS2Runtime *runtime);
      void memchr(uint8_t *rdram, R5900Context *ctx, PS2Runtime *runtime);
@@ -16991,7 +17231,7 @@ index 0000000..afb06bc
 +#endif
 diff --git a/ps2xRuntime/src/lib/vu/ps2_vu1_aot.cpp b/ps2xRuntime/src/lib/vu/ps2_vu1_aot.cpp
 new file mode 100644
-index 0000000..c1d01ff
+index 0000000..e093657
 --- /dev/null
 +++ b/ps2xRuntime/src/lib/vu/ps2_vu1_aot.cpp
 @@ -0,0 +1,1216 @@
@@ -21093,3 +21333,224 @@ index 0000000..6b5ad0e
 +    (void)large;
 +#endif
 +}
+diff --git a/ps2xRuntime/src/lib/Kernel/Stubs/Pad.cpp b/ps2xRuntime/src/lib/Kernel/Stubs/Pad.cpp
+index b50a4cf..5b6a2c6 100644
+--- a/ps2xRuntime/src/lib/Kernel/Stubs/Pad.cpp
++++ b/ps2xRuntime/src/lib/Kernel/Stubs/Pad.cpp
+@@ -1,5 +1,8 @@
+ #include "Common.h"
+ #include "Pad.h"
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++#include "win32_frontend.h"
++#endif
+ 
+ namespace ps2_stubs
+ {
+@@ -16,6 +19,47 @@ namespace ps2_stubs
+         constexpr size_t kPadPortCount = 2;
+         constexpr size_t kPadSlotCount = 1;
+ 
++#ifdef HOTSHOTS_NATIVE_FRONTEND
++        bool hostWindowReady()
++        {
++            return hotshots_win32_frontend::active() || IsWindowReady();
++        }
++
++        bool hostKeyDown(int key)
++        {
++            if (hotshots_win32_frontend::active())
++                return hotshots_win32_frontend::keyDown(key);
++            return IsKeyDown(key);
++        }
++
++        bool hostGamepadAvailable(int gamepad)
++        {
++            if (hotshots_win32_frontend::active())
++                return hotshots_win32_frontend::gamepadAvailable(gamepad);
++            return IsGamepadAvailable(gamepad);
++        }
++
++        bool hostGamepadButtonDown(int gamepad, int button)
++        {
++            if (hotshots_win32_frontend::active())
++                return hotshots_win32_frontend::gamepadButtonDown(gamepad, button);
++            return IsGamepadButtonDown(gamepad, button);
++        }
++
++        float hostGamepadAxisMovement(int gamepad, int axis)
++        {
++            if (hotshots_win32_frontend::active())
++                return hotshots_win32_frontend::gamepadAxisMovement(gamepad, axis);
++            return GetGamepadAxisMovement(gamepad, axis);
++        }
++#else
++        bool hostWindowReady() { return IsWindowReady(); }
++        bool hostKeyDown(int key) { return IsKeyDown(key); }
++        bool hostGamepadAvailable(int gamepad) { return IsGamepadAvailable(gamepad); }
++        bool hostGamepadButtonDown(int gamepad, int button) { return IsGamepadButtonDown(gamepad, button); }
++        float hostGamepadAxisMovement(int gamepad, int axis) { return GetGamepadAxisMovement(gamepad, axis); }
++#endif
++
+         constexpr uint16_t kPadBtnSelect = 1u << 0;
+         constexpr uint16_t kPadBtnL3 = 1u << 1;
+         constexpr uint16_t kPadBtnR3 = 1u << 2;
+@@ -86,7 +130,7 @@ namespace ps2_stubs
+         {
+             for (int i = 0; i < 4; ++i)
+             {
+-                if (IsGamepadAvailable(i))
++                if (hostGamepadAvailable(i))
+                 {
+                     return i;
+                 }
+@@ -96,7 +140,7 @@ namespace ps2_stubs
+ 
+         void applyGamepadState(PadInputState &state)
+         {
+-            if (!IsWindowReady())
++            if (!hostWindowReady())
+             {
+                 return;
+             }
+@@ -111,36 +155,36 @@ namespace ps2_stubs
+             // D-Pad -> LEFT_FACE_*, Cross/Circle/Square/Triangle -> RIGHT_FACE_*
+             // L1/R1 -> TRIGGER_1, L2/R2 -> TRIGGER_2, L3/R3 -> THUMB
+             // Select/Start -> MIDDLE_LEFT/MIDDLE_RIGHT
+-            state.lx = axisToByte(GetGamepadAxisMovement(gamepad, GAMEPAD_AXIS_LEFT_X));
+-            state.ly = axisToByte(GetGamepadAxisMovement(gamepad, GAMEPAD_AXIS_LEFT_Y));
+-            state.rx = axisToByte(GetGamepadAxisMovement(gamepad, GAMEPAD_AXIS_RIGHT_X));
+-            state.ry = axisToByte(GetGamepadAxisMovement(gamepad, GAMEPAD_AXIS_RIGHT_Y));
++            state.lx = axisToByte(hostGamepadAxisMovement(gamepad, GAMEPAD_AXIS_LEFT_X));
++            state.ly = axisToByte(hostGamepadAxisMovement(gamepad, GAMEPAD_AXIS_LEFT_Y));
++            state.rx = axisToByte(hostGamepadAxisMovement(gamepad, GAMEPAD_AXIS_RIGHT_X));
++            state.ry = axisToByte(hostGamepadAxisMovement(gamepad, GAMEPAD_AXIS_RIGHT_Y));
+ 
+-            setButton(state, kPadBtnUp, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_UP));
+-            setButton(state, kPadBtnDown, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_DOWN));
+-            setButton(state, kPadBtnLeft, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_LEFT));
+-            setButton(state, kPadBtnRight, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_RIGHT));
++            setButton(state, kPadBtnUp, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_UP));
++            setButton(state, kPadBtnDown, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_DOWN));
++            setButton(state, kPadBtnLeft, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_LEFT));
++            setButton(state, kPadBtnRight, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_FACE_RIGHT));
+ 
+-            setButton(state, kPadBtnCross, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_DOWN));
+-            setButton(state, kPadBtnCircle, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_RIGHT));
+-            setButton(state, kPadBtnSquare, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_LEFT));
+-            setButton(state, kPadBtnTriangle, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_UP));
++            setButton(state, kPadBtnCross, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_DOWN));
++            setButton(state, kPadBtnCircle, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_RIGHT));
++            setButton(state, kPadBtnSquare, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_LEFT));
++            setButton(state, kPadBtnTriangle, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_FACE_UP));
+ 
+-            setButton(state, kPadBtnL1, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_1));
+-            setButton(state, kPadBtnR1, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_1));
+-            setButton(state, kPadBtnL2, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_2));
+-            setButton(state, kPadBtnR2, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_2));
++            setButton(state, kPadBtnL1, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_1));
++            setButton(state, kPadBtnR1, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_1));
++            setButton(state, kPadBtnL2, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_TRIGGER_2));
++            setButton(state, kPadBtnR2, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_TRIGGER_2));
+ 
+-            setButton(state, kPadBtnL3, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_THUMB));
+-            setButton(state, kPadBtnR3, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_THUMB));
++            setButton(state, kPadBtnL3, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_LEFT_THUMB));
++            setButton(state, kPadBtnR3, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_RIGHT_THUMB));
+ 
+-            setButton(state, kPadBtnSelect, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_LEFT));
+-            setButton(state, kPadBtnStart, IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT));
++            setButton(state, kPadBtnSelect, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_LEFT));
++            setButton(state, kPadBtnStart, hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT));
+         }
+ 
+         void applyKeyboardState(PadInputState &state, bool allowAnalog)
+         {
+-            if (!IsWindowReady())
++            if (!hostWindowReady())
+             {
+                 return;
+             }
+@@ -149,25 +193,25 @@ namespace ps2_stubs
+             // D-Pad: arrows, Square/Cross/Circle/Triangle: Z/X/C/V
+             // L1/R1: Q/E, L2/R2: 1/3, Start/Select: Enter/RightShift
+             // L3/R3: LeftCtrl/RightCtrl, Analog left: WASD
+-            setButton(state, kPadBtnUp, IsKeyDown(KEY_UP));
+-            setButton(state, kPadBtnDown, IsKeyDown(KEY_DOWN));
+-            setButton(state, kPadBtnLeft, IsKeyDown(KEY_LEFT));
+-            setButton(state, kPadBtnRight, IsKeyDown(KEY_RIGHT));
+-
+-            setButton(state, kPadBtnSquare, IsKeyDown(KEY_Z));
+-            setButton(state, kPadBtnCross, IsKeyDown(KEY_X));
+-            setButton(state, kPadBtnCircle, IsKeyDown(KEY_C));
+-            setButton(state, kPadBtnTriangle, IsKeyDown(KEY_V));
+-
+-            setButton(state, kPadBtnL1, IsKeyDown(KEY_Q));
+-            setButton(state, kPadBtnR1, IsKeyDown(KEY_E));
+-            setButton(state, kPadBtnL2, IsKeyDown(KEY_ONE));
+-            setButton(state, kPadBtnR2, IsKeyDown(KEY_THREE));
+-
+-            setButton(state, kPadBtnStart, IsKeyDown(KEY_ENTER));
+-            setButton(state, kPadBtnSelect, IsKeyDown(KEY_RIGHT_SHIFT));
+-            setButton(state, kPadBtnL3, IsKeyDown(KEY_LEFT_CONTROL));
+-            setButton(state, kPadBtnR3, IsKeyDown(KEY_RIGHT_CONTROL));
++            setButton(state, kPadBtnUp, hostKeyDown(KEY_UP));
++            setButton(state, kPadBtnDown, hostKeyDown(KEY_DOWN));
++            setButton(state, kPadBtnLeft, hostKeyDown(KEY_LEFT));
++            setButton(state, kPadBtnRight, hostKeyDown(KEY_RIGHT));
++
++            setButton(state, kPadBtnSquare, hostKeyDown(KEY_Z));
++            setButton(state, kPadBtnCross, hostKeyDown(KEY_X));
++            setButton(state, kPadBtnCircle, hostKeyDown(KEY_C));
++            setButton(state, kPadBtnTriangle, hostKeyDown(KEY_V));
++
++            setButton(state, kPadBtnL1, hostKeyDown(KEY_Q));
++            setButton(state, kPadBtnR1, hostKeyDown(KEY_E));
++            setButton(state, kPadBtnL2, hostKeyDown(KEY_ONE));
++            setButton(state, kPadBtnR2, hostKeyDown(KEY_THREE));
++
++            setButton(state, kPadBtnStart, hostKeyDown(KEY_ENTER));
++            setButton(state, kPadBtnSelect, hostKeyDown(KEY_RIGHT_SHIFT));
++            setButton(state, kPadBtnL3, hostKeyDown(KEY_LEFT_CONTROL));
++            setButton(state, kPadBtnR3, hostKeyDown(KEY_RIGHT_CONTROL));
+ 
+             if (!allowAnalog)
+             {
+@@ -176,13 +220,13 @@ namespace ps2_stubs
+ 
+             float ax = 0.0f;
+             float ay = 0.0f;
+-            if (IsKeyDown(KEY_D))
++            if (hostKeyDown(KEY_D))
+                 ax += 1.0f;
+-            if (IsKeyDown(KEY_A))
++            if (hostKeyDown(KEY_A))
+                 ax -= 1.0f;
+-            if (IsKeyDown(KEY_S))
++            if (hostKeyDown(KEY_S))
+                 ay += 1.0f;
+-            if (IsKeyDown(KEY_W))
++            if (hostKeyDown(KEY_W))
+                 ay -= 1.0f;
+ 
+             if (ax != 0.0f || ay != 0.0f)
+@@ -648,9 +692,9 @@ namespace ps2_stubs
+             {
+                 const int gamepad = findFirstGamepad();
+                 const bool gamepadStartPressed =
+-                    (gamepad >= 0) && IsGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT);
++                    (gamepad >= 0) && hostGamepadButtonDown(gamepad, GAMEPAD_BUTTON_MIDDLE_RIGHT);
+                 const bool startPressed = (data[2] != 0xFFu || data[3] != 0xFFu ||
+-                                           IsKeyDown(KEY_ENTER) || gamepadStartPressed);
++                                           hostKeyDown(KEY_ENTER) || gamepadStartPressed);
+                 if (startPressed)
+                 {
+                     const uint32_t guestButtons =
+@@ -658,7 +702,7 @@ namespace ps2_stubs
+                         static_cast<uint32_t>(static_cast<uint8_t>(data[3] ^ 0xFFu));
+                     std::printf("[padread] port=%d slot=%d data2=0x%02x data3=0x%02x guestButtons=0x%04x enter=%d gamepadStart=%d\n",
+                                 port, slot, data[2], data[3], guestButtons,
+-                                IsKeyDown(KEY_ENTER) ? 1 : 0, gamepadStartPressed ? 1 : 0);
++                                hostKeyDown(KEY_ENTER) ? 1 : 0, gamepadStartPressed ? 1 : 0);
+                     ++g_padReadLogCount;
+                 }
+             }

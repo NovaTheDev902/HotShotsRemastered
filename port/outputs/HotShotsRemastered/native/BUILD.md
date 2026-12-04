@@ -4,7 +4,9 @@ The logs and run descriptions below are historical checkpoints from the local wo
 
 ## Measure gameplay frame rate
 
-Enable `HOTSHOTS_FPS_TRACE=1` for a local Release run. Compare a steady interval on the same hole, at the same internal scale and with the same runtime settings. Divide the counts on each trace line by its `seconds` field. `hostPresents` counts window presents, `distinctFrames` counts observed changes in sampled guest image content, and `vsyncTicks` counts guest vertical syncs. Record all three alongside the executable hash. A window present can repeat the previous image, and a static scene can legitimately produce identical content across guest frames.
+The current live DX11 probe and latest throughput measurements are documented in [the performance notes](PERFORMANCE.md).
+
+Enable `HOTSHOTS_FPS_TRACE=1` for a local Release run. Compare a steady interval on the same hole, at the same internal scale and with the same runtime settings. Divide the counts on each trace line by its `seconds` field. `hostIterations` counts main-loop iterations; `raylibPresents` appears only on the Raylib path. `vsyncTicks` counts guest vertical syncs. `distinctFrames` hashes the host-uploaded guest image, so it does not measure the DX11-only path, which disables that CPU raster/upload path. For DX11-only, use `[hotshots:dx11-present]` fields: `hostRequests`, `guestVsyncs`, `extraPresents`, `throttled`, and `queue`. `extraPresents` can repeat the latest GS image and does not mean interpolated motion. Record the executable hash and a moving-gameplay capture alongside these counters.
 
 The NTSC gameplay target is about 60 guest VSyncs per second before adding intermediate render frames. Verify 120 FPS on a moving gameplay sequence and check that the guest rate and shot timing match the original.
 

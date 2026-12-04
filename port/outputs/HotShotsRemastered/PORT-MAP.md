@@ -9,9 +9,17 @@ Which decompiled part of the disc becomes which part of the native build, and th
 3. **Seed & recover** — `tools/RecoverCallTargets.java`, `tools/SeedOverlayCodePointers.java`, `tools/SeedOverlayConstructors.java`, and `tools/CollectMissingOverlayTargets.java` find functions and call targets Ghidra's first pass missed; `tools/recover_overlay_gaps.py` (general) and `tools/recover_menu_gaps.py` (MENU-specific) translate what they find and fold it into a staged build.
 4. **Translate & stage** — `tools/recompile_overlay.py` and `tools/recompile_boot_callbacks.py` turn a function map into compilable C++; `tools/stage_recompiled.py` is the central driver that combines every translated unit into one generated-source tree and installs the overlay dispatch hooks.
 5. **Patch & fix-up** — `tools/apply_display_patches.py`, `tools/fix_fpu_sqrt.py`, `tools/upgrade_signed_branches.py`, `tools/install_native_movie.py`, `tools/merge_vu1_blocks.py`, `tools/split_iop_aot.py`, and `tools/prepare_embedded_code.py` correct the staged output before it compiles.
-6. **Native runtime** — `native/engine.patch` (applied to the pinned PS2Recomp checkout), `native/port.cmake`, `native/dx11_live.cpp`/`.h`, and `native/gs_trace.h` are the host the staged translations run inside.
+6. **Native runtime** — `native/engine.patch` (applied to the pinned PS2Recomp checkout), `native/port.cmake`, `native/win32_frontend.cpp`/`.h`, `native/dx11_live.cpp`/`.h`, `native/dx11_null_backend.h`, and `native/gs_trace.h` are the host the staged translations run inside.
 7. **Build** — `native/port.cmake` globs the staged tree, pulls named components into their own object libraries, and links everything into `HotShotsRemastered.exe` plus the optional diagnostic executables (`hotshots_gs_replay`, `hotshots_gs_gpu_probe`, `hotshots_vu_replay`).
 8. **Replay, probe & test** — `tools/smoke_native.py`, `tools/debug_native.py`, `tools/test_recompile_ranges.py`, and the native `gs_replay`/`gs_gpu_probe`/`vu_replay` executables exercise the built game or its subsystems directly.
+
+## What “rebuild” means here
+
+The original game's C/C++ source is not available. Ghidra recovers guest functions from the disc binaries, and PS2Recomp translates those guest instructions into native C++. The staged functions are the behavior reference for rebuilding; they are not clean original source that we can simply edit.
+
+Keep the recovered game behavior intact while replacing host subsystems behind explicit boundaries. The useful boundaries are guest scheduling and EE execution, VU1 microprogram execution, the ordered VIF/GIF-to-GS stream, GPU rendering and presentation, and host input/audio/window services. Build a full path through each boundary before tuning it. Compare guest-visible state, DMA/GIF ordering, readback bytes and captured frames with the current path; only keep a faster implementation when those checks pass and a matched moving-gameplay capture improves.
+
+In `HOTSHOTS_DX11_ONLY` mode, the runtime now uses a native Win32 window, input adapter, message pump, and frame pacer; it does not create a Raylib/OpenGL window. The PCSX2 DX11 GS window remains embedded and can present its latest image between guest fields. This rebuild replaces the host window/input boundary, while guest game code remains translated from the disc. It does not yet interpolate game state or prove 120 distinct moving frames per second. See [the performance notes](native/PERFORMANCE.md) for evidence and acceptance criteria.
 
 ## Per-binary map
 

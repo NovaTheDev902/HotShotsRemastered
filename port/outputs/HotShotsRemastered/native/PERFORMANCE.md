@@ -24,7 +24,7 @@ The first diagnostic pass uses `HOTSHOTS_PROFILE_GUEST=1` with a delay to exclud
 - `0x10007200` measures the host's presentation request through completion or queue publication.
 - `0x10007300` measures blocking display pixel readback on the rendering thread.
 - `0x10007400` measures VU translation lookup and binding on a code-generation cache miss.
-- `0x10007500` measures the bound VU1 runner, excluding nested fallback and GIF scopes. This includes dispatch and translated execution. `0x10007700` measures the same work for VU0. Scopes in earlier profiles used `0x10007500` for both units.
+- `0x10007500` measures the bound AOT VU1 runner, excluding nested fallback and GIF scopes. `0x10007510` measures the VU1 microVU dispatch separately. `0x10007700` measures the AOT VU0 runner. Earlier microVU profiles reused `0x10007500`, so their totals cannot isolate microVU from the AOT scope.
 - `0x10007600` measures the single-pair fallback in translated execution. The timer runs per fallback pair when profiling is enabled, so use this run to identify the path and compare with an uninstrumented run for throughput.
 - `0x10007800` measures GS hardware draw execution, including state setup and GL submission. This separates the draw path from the rest of the GS worker scope.
 
@@ -162,10 +162,22 @@ Completion requires sustained 120 Hz rendering through moving gameplay, approxim
 
 ### Live DX11 probe
 
-A Windows build configured with `HOTSHOTS_PCSX2GS_INCLUDE_DIR` can mirror GS commands to the PCSX2 DX11 renderer. Set `HOTSHOTS_DX11_DLL` and `HOTSHOTS_DX11_RESOURCES` to the matching DLL and resources directory. Use synchronous VU1 execution. Set `HOTSHOTS_DX11_SNAPSHOT` to a BMP path and `HOTSHOTS_DX11_SNAPSHOT_TICK` to the guest field to capture. DX11 supplies guest FIFO reads, and the ordinary host window still presents through OpenGL. The dual-render probe measures compatibility.
+A Windows build configured with `HOTSHOTS_PCSX2GS_INCLUDE_DIR` can send GS commands to the PCSX2 DX11 renderer. Set `HOTSHOTS_DX11_DLL` and `HOTSHOTS_DX11_RESOURCES` to the matching DLL and resources directory. `HOTSHOTS_DX11_SNAPSHOT` and `HOTSHOTS_DX11_SNAPSHOT_TICK` save a BMP at the requested guest field.
 
-The first live build reached field 4000 and saved a DX11 frame with missing textures. It remained in the menu overlay while the OpenGL baseline loaded the course. The debug stop option halted a separate run at an unresolved menu callback, so the full probe was run without that option. Generated and HLE GS paths were then audited. The packet hook now sits at the GS frontend, HLE register writes are forwarded as GIF A+D entries, and diagnostics route optimized DMA kicks through the regular GIF path so the mirror sees their original bytes. Captures collected before those changes may omit GS writes.
+The DX11 bridge keeps every PCSX2 GS API call on one owner thread. The game thread submits ordered GIF batches; field, reset, readback and snapshot commands cross the same queue. In `HOTSHOTS_DX11_ONLY` mode, a native Win32 frontend owns the host window, input, message pump and frame pacing; the PCSX2 DX11 window is embedded inside it. This mode does not create a Raylib/OpenGL context. Raylib remains linked for audio and the non-DX11 fallback. API v5 can present the most recently rendered GS image between guest fields, but those extra presents repeat the image and do not interpolate motion.
 
-The corrected capture restored the textured menu and profile icons. A repeat with `HOTSHOTS_SCRIPTED_INPUT_ONLY=1` accepted the same tick-driven inputs as the baseline, loaded the course overlay, and saved the textured course, golfer, and HUD at field 4000. The run receipt, log, and BMP are under `port/work/clean/fps-live-dx11-deterministic`.
+The corrected capture restored the textured menu and profile icons. A run with `HOTSHOTS_SCRIPTED_INPUT_ONLY` accepted the same tick-driven inputs as the baseline, loaded the course, and saved a textured course, golfer, and HUD at field 4000. Its capture is in port/work/clean/fps-live-dx11-deterministic.
 
-Set `HOTSHOTS_DX11_ONLY=1` to skip the OpenGL GS backend and measure DX11 drawing. This configuration is a hidden gameplay benchmark. The host window still supplies input, audio, and timing. Use guest VSync and simulation counters to measure game speed. The ordinary host present counter does not measure DX11 frames.
+`HOTSHOTS_DX11_ONLY` selects a null raster backend for the port's GS frontend while keeping register and transfer parsing active. The live DX11 bridge receives the merged GIF stream and supplies guest FIFO readbacks. The 130-second gameplay run used the same card and button schedule, executed VU1 with the verified microVU library, reached the course, and saved a full DX11 image at field 4000. Its Release executable SHA-256 is c0d72adc9e6e5ef0cec7d5e3942d524b041f36882746d060516b507d4f7512c7. The last 30 FPS-trace samples averaged 31.2 guest VSync ticks per second. The earlier OpenGL/microVU swing run averaged 24.85 distinct host frames per second over its final 30 samples. These runs establish that bypassing duplicate CPU rasterization improved throughput. The different renderer capture is not an image-equivalence comparison.
+
+The earlier DX11 gameplay capture proves that the renderer can display the course, golfer and HUD, but it used the previous Raylib host. The native frontend smoke below confirms the DX11-only path initializes without a Raylib/OpenGL context and runs the host loop near 120 iterations per second. Bridge counters can also show roughly 60 guest fields plus 60 extra image presents per second. Those counts establish output cadence, not 120 distinct moving frames; the bridge repeats the latest GS image and still has no game-state interpolation.
+
+#### December 4 native Win32 frontend smoke
+
+The Release build initialized the DX11 GS on the NVIDIA GeForce RTX 5070, logged `output=embedded size=1920x1080`, and saved the requested field-20 snapshot. It ran for 35 seconds with `--require-no-input-script`; both input schedule fields in the receipt are null. The log has no OpenGL/GLFW context initialization. The native loop ran at 120–121 iterations per second. DX11 bridge samples reported about 120 guest fields and 120 extra presents per two seconds (roughly 60 + 60 per second). The capture is black because this run did not reach rendered gameplay. `distinctFrames=0` is not a DX11 image metric: it counts changes in the disabled host-upload path. Treat this as a native-window, GPU initialization and pacing check only, not a gameplay or 120 FPS result.
+
+- Executable SHA-256: `ecbab0bb4c5921f22685775e7222526225c5d99485879eb30959ea08812831f3`
+- PCSX2 GS DLL SHA-256: `36ac371ff059e0ddea16c56ce3cfe1ba68d657215fea2007d1e1c7c117fb9af6`
+- Receipt, log and snapshot: `port/work/clean/dx11-native-frontend-noinput-20261204`
+
+The next acceptance run still needs Pinch-Hit self-play to reach moving gameplay without a scheduled button script. The next renderer measurement should count DX11 output image changes or capture a moving sequence, then compare guest state and GS output before evaluating 120 Hz interpolation.
