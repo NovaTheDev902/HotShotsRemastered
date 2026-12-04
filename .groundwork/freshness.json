@@ -1,0 +1,43 @@
+{
+  "AGENTS.md": {
+    "at": "2026-12-04T13:33:42-0400",
+    "by": "NovaTheDev902@users.noreply.github.com",
+    "epoch": 1796405622,
+    "hash": "14a1c542961bed99",
+    "snapshot": {
+      "signals": {}
+    }
+  },
+  "ARCHITECTURE.md": {
+    "at": "2026-12-04T13:33:42-0400",
+    "by": "NovaTheDev902@users.noreply.github.com",
+    "epoch": 1796405622,
+    "hash": "be675f39bafe0500",
+    "snapshot": {
+      "layout": {
+        "mode": "\"keep\""
+      },
+      "rfcs": [],
+      "signals": {},
+      "toplevel": [
+        "Full Disassembley",
+        "docs",
+        "port"
+      ]
+    }
+  },
+  "CONSTITUTION.md": {
+    "at": "2026-12-04T13:33:42-0400",
+    "by": "NovaTheDev902@users.noreply.github.com",
+    "epoch": 1796405622,
+    "hash": "76d7c93101afede0",
+    "snapshot": {}
+  },
+  "PROJECT.md": {
+    "at": "2026-12-04T13:33:41-0400",
+    "by": "NovaTheDev902@users.noreply.github.com",
+    "epoch": 1796405621,
+    "hash": "0e414989722f7cd7",
+    "snapshot": {}
+  }
+}

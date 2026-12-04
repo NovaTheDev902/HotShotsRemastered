@@ -49,3 +49,8 @@ __pycache__/
 *.irx
 *.IRX
 *.ghidra
+
+# Local secrets (GroundWork): never commit them; list the names in .env.example
+.env
+.env.*
+!.env.example
