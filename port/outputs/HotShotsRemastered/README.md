@@ -14,3 +14,5 @@ The documented checkpoints used a locally prepared staging tree. A clean-clone, 
 Use `tools/smoke_native.py --require-no-input-script` when checking an autonomous guest path. The runner rejects scheduled controller input from command-line options, inherited environment variables, or a `HotShotsRemastered.ini` next to the executable or in the game directory. The receipt records that this check was requested.
 
 The [Pinch-Hit verification map](PINCH-HIT.md) indexes the menu, round setup, gameplay state, and test evidence for autonomous play.
+
+The [tracked-file audit](AUDIT.md) records what's pushed to GitHub versus local-only, and why.
