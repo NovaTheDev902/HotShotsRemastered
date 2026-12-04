@@ -10,3 +10,7 @@ The [root README](../../../README.md) summarizes the latest verified milestones.
 4. Configure the game build with `HOTSHOTS_GENERATED_DIR` and `HOTSHOTS_PORT_CMAKE` as shown in the build guide. For a replay, use `tools/smoke_native.py --help` to configure an isolated game directory and guest-tick input.
 
 The documented checkpoints used a locally prepared staging tree. A clean-clone, disc-to-executable build still needs verification. The [example settings file](native/HotShotsRemastered.ini.example) documents optional runtime settings.
+
+Use `tools/smoke_native.py --require-no-input-script` when checking an autonomous guest path. The runner rejects scheduled controller input from command-line options, inherited environment variables, or a `HotShotsRemastered.ini` next to the executable or in the game directory. The receipt records that this check was requested.
+
+The [Pinch-Hit verification map](PINCH-HIT.md) indexes the menu, round setup, gameplay state, and test evidence for autonomous play.

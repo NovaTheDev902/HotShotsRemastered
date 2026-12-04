@@ -1,0 +1,42 @@
+diff --git a/third_party/src/pcsx2gs/pcsx2-gs/compat/Bridge.cpp b/third_party/src/pcsx2gs/pcsx2-gs/compat/Bridge.cpp
+index 39270f4..e795101 100644
+--- a/third_party/src/pcsx2gs/pcsx2-gs/compat/Bridge.cpp
++++ b/third_party/src/pcsx2gs/pcsx2-gs/compat/Bridge.cpp
+@@ -175,6 +175,8 @@ namespace
+                 texKeepMb = value;
+             else if (key == "texture_prefetch")
+                 texPrefetch = text;
++            else if (key == "accurate_alpha_test")
++                options.HWAccurateAlphaTest = value != 0;
+             else if (key == "blending")
+                 options.AccurateBlendingUnit = static_cast<AccBlendLevel>(std::clamp(value, 0, 5));
+             // [DoD] PCSX2's upscaling fixes, to override ApplyGameFixes (A/B tests and per-setting choices):
+@@ -264,7 +266,9 @@ namespace
+         pcsx2gs::SetFolders(params->resources ? params->resources : "", params->cache ? params->cache : "");
+ 
+         Pcsx2Config::GSOptions options;
+-        options.Renderer = GSRendererType::DX11;
++        const bool useDx12 = std::getenv("HOTSHOTS_GS_REPLAY_DX12") != nullptr;
++        const auto renderer = useDx12 ? GSRendererType::DX12 : GSRendererType::DX11;
++        options.Renderer = renderer;
+         options.UpscaleMultiplier = std::max(1.0f, params->scale);
+         options.AspectRatio = params->stretch ? AspectRatioType::Stretch : AspectRatioType::R4_3;
+         ApplyGameFixes(options);
+@@ -280,7 +284,7 @@ namespace
+         const GSVSyncMode vsync = params->vsync == 1u ? GSVSyncMode::FIFO
+                                   : params->vsync == 2u ? GSVSyncMode::Mailbox
+                                                         : GSVSyncMode::Disabled;
+-        if (!GSopen(options, GSRendererType::DX11, g_regs, vsync, false))
++        if (!GSopen(options, renderer, g_regs, vsync, false))
+         {
+             std::fprintf(stderr, "[pcsx2-gs] GSopen failed\n");
+             return 0;
+@@ -304,7 +308,7 @@ namespace
+         }
+         int w = 0, h = 0;
+         GSgetInternalResolution(&w, &h);
+-        std::fprintf(stderr, "[pcsx2-gs] DX11, scale %.0f (%dx%d), window %ux%u, options: %s\n", options.UpscaleMultiplier, w, h,
++        std::fprintf(stderr, "[pcsx2-gs] %s, scale %.0f (%dx%d), window %ux%u, options: %s\n", useDx12 ? "DX12" : "DX11", options.UpscaleMultiplier, w, h,
+                      g_window.surface_width, g_window.surface_height, params->options ? params->options : "");
+         return 1;
+     }

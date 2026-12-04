@@ -2,6 +2,22 @@
 
 The logs and run descriptions below are historical checkpoints from the local workbench. For the latest gameplay status, see the [project README](../../../../README.md).
 
+## Measure gameplay frame rate
+
+Enable `HOTSHOTS_FPS_TRACE=1` for a local Release run. Compare a steady interval on the same hole, at the same internal scale and with the same runtime settings. Divide the counts on each trace line by its `seconds` field. `hostPresents` counts window presents, `distinctFrames` counts observed changes in sampled guest image content, and `vsyncTicks` counts guest vertical syncs. Record all three alongside the executable hash. A window present can repeat the previous image, and a static scene can legitimately produce identical content across guest frames.
+
+The NTSC gameplay target is about 60 guest VSyncs per second before adding intermediate render frames. Verify 120 FPS on a moving gameplay sequence and check that the guest rate and shot timing match the original.
+
+Start matching Tournament replays with separate copies of the same test memory card. A blank card opens Create Data and consumes a different sequence of inputs. Confirm GAME overlay activation and a tee capture before using a sample as an on-course benchmark. The trace prints `reset` for guest counters that decrease during a sample.
+
+The December 2 Release replay (`acb99945`) reached the first Tournament tee with movies skipped and GS scale 1. Over its final 30 samples it averaged 119.52 host presents, 9.04 distinct guest frames, and 9.04 guest VSyncs per second. Local evidence is in `port/work/clean/fps-seeded-check`. The earlier 11.6 FPS sample used a different executable and is unsuitable for isolating the effect of the renderer change.
+
+The seeded replay with the VIF1 upload change (`c19bf13e`) reached the same tee and averaged 11.33 distinct frames and guest VSyncs per second across its final 30 samples. Identical MPG uploads now preserve the VU1 code generation, so they keep the cached decoder and translated blocks. Changed uploads still invalidate both. The patched build passed all 484 runtime tests. Local evidence is in `port/work/clean/fps-vif-cache`.
+
+The VU range-hash experiment (`3396d0d1`) averaged 10.43 distinct frames and 10.47 guest VSyncs per second under the same replay setup. It did not demonstrate a speedup in the matched run and was reverted. Local evidence is in `port/work/clean/fps-vu-range-hash`.
+
+Using the fast product flag path for translated MADD and MSUB (`1004e565`) passed 484 runtime tests and averaged 10.83 distinct frames and guest VSyncs per second at the tee. The experiment was reverted because it showed no improvement over the retained build. Local evidence is in `port/work/clean/fps-vu-product-flags`.
+
 The runtime is based on PS2Recomp commit `eb8688b2fd191129f103a39543002c005b33409c`. Use a separate checkout for the patched source and an out-of-source directory for the build. On Windows, use an x64 Visual Studio C++ toolchain, Git, and CMake. The local configuration was tested with Visual Studio 18 2026.
 
 | Layer | Source directory in the patched checkout | Verification |

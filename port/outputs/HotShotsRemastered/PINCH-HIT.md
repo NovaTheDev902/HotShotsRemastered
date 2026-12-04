@@ -1,0 +1,56 @@
+# Pinch-Hit verification map
+
+This map covers the NTSC SCUS-97401 disc. Addresses are guest virtual addresses. Keep the overlay name with each address because MENU and GAME both load at `0x53CD80`.
+
+## Verification order
+
+Verify the original flow first: obtain a coupon through Shop, select it during VS Mode or duel setup, and confirm the round. Use a disposable profile for the transaction. Treat Tournament autoplay as a separate test mod until the original game's mode restrictions are verified.
+
+The saved VS Mode probe under `port/work/clean/menu-tour/v-go` reached the final settings confirmation. Its log ends without GAME overlay activation or a coupon transaction. The existing Tournament tee and shot captures serve as gameplay reference points.
+
+## Menu text and confirmation
+
+- **MENU `0x544910`** indexes the text table at `0x554E20`. Entries `0x1AC` and `0x1CC` select coupon help. This is a display path.
+- **MENU `0x554D30`** indexes a second text table at `0x555EE0`. Entry `0x65` is the coupon prompt that includes the inventory count. The visible direct callers use other entries. The confirmation action and inventory write remain unresolved.
+- **OFFMN `0x576FA0`** handles character confirmation states in a saved trace. States 3 and 4 both dispatch to `0x5770C0` and write 120 to the menu object's `+0x118` field. The trace establishes the character-selection transition.
+
+## Coupon catalog
+
+- **SYSTEM `0x32BEA8`** holds the pointer to the coupon's display name at `0x365CE0`. It follows the menu-character names in a contiguous list that starts at `0x32BDC0`. Its zero-based position in that list is 58. The position alone does not establish an inventory item ID or save offset.
+- **SYSTEM `0x2F3CB0`** takes an 8-bit catalog ID and returns the name at index `ID % 59`. Coupon name ID `0x3A` follows from the lookup and the pointer table.
+- **OFFMN `0x58F090`** has an item path that feeds the same low-byte ID into SYSTEM `0x2E52A0` at `0x58F0E8` and the name resolver at `0x58F0FC`. The generic item byte for ID `0x3A` is `0x51BF0E`. The saved hub and Tournament dumps have value 2 there and zero in the spendable count.
+- **SYSTEM `0x2E4ED0`, `0x2E4EE0`, and `0x2E4F10`** read, increment, and spend the coupon count at `record + 0x3F` (`0x51BF0F` for the active record). The increment caps at 99. OFFMN `0x58F720` explicitly routes ID `0x3A` through the increment routine, separately from the generic item update.
+- **MENU `0x51BEA8`** is a separate halfword with a similar-looking address. MENU routines at `0x54F610`, `0x550344`, and `0x550EC4` copy it between records. There is currently no evidence tying this field to the coupon.
+
+## Round settings and launch
+
+- **OFFMN `0x57AF80` → `0x5816D0`** transfers menu state into shared settings starting at `0x51BC90`. GAME reads this block. Existing Tournament snapshots have `00 02 00 01` in its first four bytes at both the tee and after the first shot.
+- **OFFMN `0x59B34C`** spends the selected count through SYSTEM `0x2E4F10`. Immediately before the call, it copies the same selection into the shared byte `0x51BC98`. The selection comes from the menu object's virtual slot `0x60`. OFFMN `0x59AA68` checks the available count while constructing menu options.
+- **OFFMN `0x59B45C`–`0x59B490`** derives flags from the selected count. A positive count sets bits 0 and 3 of the halfword at `0x51BA50`. A zero count clears both.
+- **SYSTEM `0x2E1D34`–`0x2E1D4C`**, within `0x2E1BD0`, sign-extends each participant's menu flag halfword from `0x51BA50 + index * 0x12` into the descriptor word at `0x51BCE8 + index * 0x38`. GAME's constructor copies that word into the live participant.
+- **SYSTEM `0x22E380`** reads `0x004F9BA8` to select the overlay. Mode 0 loads MENU and calls `0x53CE00`. Mode 1 loads GAME and calls `0x559400`. This field selects the overlay.
+- **GAME `0x559400` → `0x56B3A0`** can override portions of the shared settings. For example, it writes `0x51BC91` if the override flag at `0x6CDCE0` is set.
+
+## Gameplay state
+
+- **GAME `0x58E1EC` → `0x577F80`** initializes participants using descriptors 0x38 bytes apart, starting at `0x51BCE8`. The constructor copies the first descriptor word into the participant at `+0x110C`.
+- **GAME `0x58E350` → `0x58E500` → `0x587F10`** computes participant results during setup. `0x587F10` reads `0x51BC98` if the participant's `+0x110C` word has bit 3 set. `0x548160` subtracts the count from an intermediate value and clamps it. The caller combines the generated per-hole values with course data and accumulates the total at `+0x1084`. This path calculates a full set of hole results during initialization. No link to live swing or putt input has been identified.
+
+- **GAME `0x6CDCD0`** holds a pointer to the active gameplay object. It is zero in the saved menu hub dump and points to `0x920210` in the saved Tournament tee and shot dumps.
+- **GAME `0x55DF50`** writes the object's byte at `+0x1CD`. It is 1 at the tee and 3 in the shot capture after the out-of-bounds penalty. This makes it a candidate for tracking stroke progression. The snapshots do not establish its exact meaning or identify the human/CPU control flag.
+
+## Live control candidates
+
+- **GAME `0x57FE94`** checks participant `+0x110C` bit 0. When clear, the following branch can query SYSTEM `0x29E230`. When set, it skips that query. **GAME `0x5625F4`** also branches on bit 0, bypassing a call to `0x55E2C0` that contains several calls into the same SYSTEM input routine. These branches distinguish input-related behavior. Their downstream swing and putt transitions still need verification.
+- **GAME `0x5881D0` and `0x588250`** can set or clear both low bits together during gameplay. Inspect the live flags when comparing control paths because the constructor value can change after initialization.
+- **GAME `0x56279C`–`0x5627F0`** also checks bit 0. With the bit set, this path decrements a counter and can call `0x64D7F0` after it expires. That setter writes 1 to a nested object's `+0x101` byte and clears `+0x102`.
+- **GAME `0x647180`** reads an object byte at `+0x101`. At `0x647F70`, the set branch skips the input query and clears `+0xE8`. At `0x648100`, the set branch copies the halfword at `+0x114` into `+0x68` and advances `+0x40` to state 6. The next check is to identify the producer of `+0x114` and confirm that these reads target the same object as the setter.
+- **GAME `0x59DF20` and `0x59FE10`** are candidate producers for `+0x114`. Both write a halfword at that offset on their first-argument object. `0x59DF20` can store a value obtained by float-to-integer conversion and copies it to `+0x116`. Match the object at the call sites before treating these as writes to the state handler's object.
+- **Saved human-round baseline.** The pointer at `0x6D0C48` and its nested pointer at `+0x44` resolve to `0xCDDC70` and `0xCDDCD0` respectively in the tee and shot snapshots. The nested `+0x101` flag and `+0x114` value are both zero in those captures.
+- The first four descriptors at `0x51BCE8` have zero flag words in the saved hub, Tournament tee, and scripted-shot snapshots. These captures provide a baseline for the human round. A VS opponent snapshot or verified opponent constructor is needed to establish its configuration.
+
+## Test harness and evidence
+
+- **`tools/smoke_native.py --require-no-input-script`** rejects scheduled input in the CLI, environment, or runtime settings and records the check in the receipt.
+- **Local evidence** is under `port/work/clean`. See `pinch-hitter/static-verification.md` for instruction-level notes, `character-preview-confirm/input.log` for the state transition, and `menu-tour/{mem-hub,p3-load,shot1}` for the comparison dumps.
+- **Before wiring autoplay**, trace the live opponent's shot and putt transitions. A passing gameplay test must show shots and putts from the guest with no button schedule.

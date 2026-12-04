@@ -19,6 +19,15 @@ int main(int argc, char **argv)
         std::vector<uint8_t> vram(4u * 1024u * 1024u);
         auto backend = GSThreadedBackend::MakeDefault();
         backend->Initialize(vram.data(), static_cast<uint32_t>(vram.size()));
+        GSPresentationRequest request{};
+        request.pmode = 1u | (1u << 5) | (128u << 8);
+        request.dispfb1 = 10u << 9;
+        request.display1 = (uint64_t(639) << 32) | (uint64_t(359) << 44);
+        if (std::getenv("HOTSHOTS_RENDERDOC_TICK"))
+        {
+            backend->Present(request);
+            request.vsyncTick = 1;
+        }
         GSContext context{};
         context.frame.fbw = 10;
         context.scissor = {0, 639, 0, 359};
@@ -73,10 +82,6 @@ int main(int argc, char **argv)
         point.vertices[0].a = 128;
         backend->Submit(point);
 
-        GSPresentationRequest request{};
-        request.pmode = 1u | (1u << 5) | (128u << 8);
-        request.dispfb1 = 10u << 9;
-        request.display1 = (uint64_t(639) << 32) | (uint64_t(359) << 44);
         backend->Sync(GSSyncReason::Presentation);
         PresentationFrame frame = backend->Present(request);
         require(frame.width == 1920 && frame.height == 1080, "GPU did not render at 1920x1080");

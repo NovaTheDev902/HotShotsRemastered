@@ -12,7 +12,7 @@ import re
 import struct
 
 from recompile_overlay import recompile
-from stage_recompiled import patch_vu0_q_semantics
+from stage_recompiled import patch_vu0_semantics
 from upgrade_signed_branches import upgrade
 
 JR_RA = 0x03E00008
@@ -259,7 +259,7 @@ def main():
     functions = sorted({function for function, _ in entries})
     for function in functions:
         text = (output / (function + '.cpp')).read_text(encoding='utf-8')
-        bodies.append(patch_vu0_q_semantics(upgrade(text[text.index('// Function: '):])))
+        bodies.append(patch_vu0_semantics(upgrade(text[text.index('// Function: '):])))
     sample = next(path for path in (a.staged / supplement).glob('*.cpp') if path.name != FILE_NAME)
     preamble = sample.read_text(encoding='utf-8').split('// Function: ')[0]
     prototypes = ''.join(f'void {f}(uint8_t* rdram, R5900Context* ctx, PS2Runtime *runtime);\n' for f in functions)

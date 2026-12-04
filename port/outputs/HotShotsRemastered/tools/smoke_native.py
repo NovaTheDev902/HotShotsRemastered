@@ -57,6 +57,8 @@ if __name__ == '__main__':
     inputs = p.add_mutually_exclusive_group()
     inputs.add_argument('--input-script', help='Wall-clock controller presses, e.g. "t=40:cross;t=45:start"')
     inputs.add_argument('--input-ticks', help='Guest VSync ticks, e.g. "t=600:cross;t=720:start". Each press lasts eight ticks.')
+    inputs.add_argument('--require-no-input-script', action='store_true',
+                        help='Reject controller schedules from the environment or runtime settings files')
     p.add_argument('--game-dir',type=Path,help='Working directory for the game and its relative memory-card paths')
     p.add_argument('--screenshot',type=Path,
                    help='Save the uploaded game-frame texture after the runtime capture delay')
@@ -79,6 +81,27 @@ if __name__ == '__main__':
     executable=a.executable.resolve()
     boot=a.boot.resolve()
     game_dir=(a.game_dir or Path.cwd()).resolve()
+    if a.require_no_input_script:
+        input_keys = ('HOTSHOTS_INPUT_SCRIPT', 'HOTSHOTS_INPUT_TICKS')
+        for key in input_keys:
+            if child_env.get(key):
+                p.error(f'--require-no-input-script conflicts with {key} in the environment')
+            child_env.pop(key, None)
+        for directory in dict.fromkeys((executable.parent, game_dir)):
+            settings = directory / 'HotShotsRemastered.ini'
+            if not settings.is_file():
+                continue
+            try:
+                lines = settings.read_bytes().splitlines()
+            except OSError as error:
+                p.error(f'Cannot verify controller input settings in {settings}: {error}')
+            for line in lines:
+                key, separator, value = line.partition(b'=')
+                key = key.strip().upper()
+                if separator and value.strip() and key in (b'HOTSHOTS_INPUT_SCRIPT', b'HOTSHOTS_INPUT_TICKS'):
+                    p.error(f'--require-no-input-script conflicts with {key.decode("ascii")} in {settings}')
+            # The runtime stops after reading the first settings file.
+            break
     game_dir.mkdir(parents=True,exist_ok=True)
     a.log.parent.mkdir(parents=True,exist_ok=True)
     result={'executable':str(executable),'boot':str(boot),
@@ -97,12 +120,22 @@ if __name__ == '__main__':
         result['screenshot_delay_seconds']=max(0,a.screenshot_delay)
     result['input_script']=child_env.get('HOTSHOTS_INPUT_SCRIPT')
     result['input_ticks']=child_env.get('HOTSHOTS_INPUT_TICKS')
+    if a.require_no_input_script:
+        result['require_no_input_script'] = True
     result['skip_movies']=child_env.get('HOTSHOTS_SKIP_MOVIES')
     result['runtime_settings']={
         name:child_env[name] for name in (
             'HOTSHOTS_ASPECT', 'HOTSHOTS_GS_BACKEND', 'HOTSHOTS_TARGET_FPS',
             'HOTSHOTS_FPS_TRACE', 'HOTSHOTS_PROFILE_GUEST', 'HOTSHOTS_TRACE_PAD',
             'HOTSHOTS_PROFILE_GUEST_DELAY',
+            'HOTSHOTS_GS_NO_UNIFORM_CACHE', 'HOTSHOTS_RENDERDOC_TICK',
+            'HOTSHOTS_GS_TRACE_FILE', 'HOTSHOTS_GS_TRACE_END_TICK',
+            'HOTSHOTS_DX11_DLL', 'HOTSHOTS_DX11_RESOURCES', 'HOTSHOTS_DX11_ONLY',
+            'HOTSHOTS_SCRIPTED_INPUT_ONLY',
+            'HOTSHOTS_DX11_SNAPSHOT', 'HOTSHOTS_DX11_SNAPSHOT_TICK',
+            'HOTSHOTS_VU_FALLBACK_DIR', 'HOTSHOTS_VU_FALLBACK_DELAY',
+            'HOTSHOTS_VU_CAPTURE_DIR', 'HOTSHOTS_VU_CAPTURE_AFTER_S', 'HOTSHOTS_VU_CAPTURE_TICK',
+            'HOTSHOTS_VU_AOT', 'HOTSHOTS_VU_AOT_CHECK_DELAY', 'HOTSHOTS_VU1_THREAD', 'HOTSHOTS_VU1_BACKEND',
             'HOTSHOTS_TRACE_MC_RPC', 'HOTSHOTS_TRACE_IOP_MEMCARD', 'HOTSHOTS_TRACE_MENU_TICK',
             'HOTSHOTS_TRACE_EE_THREADS',
             'HOTSHOTS_TRACE_MPEG_FRAMES', 'PS2X_GS_HW_SCALE',

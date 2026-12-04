@@ -48,10 +48,15 @@ _VU0_Q_PATCHES = (
 _VU0_Q_KNOWN = {'sqrtf(fabsf(ft))', 'q_'}
 
 
-def patch_vu0_q_semantics(text):
-    """Correct the VU0 macro-mode VSQRT/VDIV results emitted by the translator (matches the VU1 core)."""
+def patch_vu0_semantics(text):
+    """Correct VU0 macro instructions emitted by older translators."""
     for old, new in _VU0_Q_PATCHES:
         text = text.replace(old, new)
+    text = re.sub(
+        r'uint16_t instr_index = ctx->vi\[\d+\] & 0x1FF;(?=\s*uint32_t target_byte_addr = \(uint32_t\)instr_index << 3;\s*ctx->vu0_pc = target_byte_addr;\s*runtime->vu0StartMicroProgram)',
+        'uint16_t instr_index = ctx->vu0_cmsar0 & 0x1FF;',
+        text,
+    )
     # Anything else writing Q is a form this patch does not know (for example the
     # old VRSQRT, which ignored fs): retranslate with the patched recompiler.
     unknown = set(re.findall(r'ctx->vu0_q = ([^;]*);', text)) - _VU0_Q_KNOWN
@@ -2357,7 +2362,7 @@ def stage(boot, system, output, extra_overlays=None, *, original_frustum=False):
             if old.name not in owned_names: old.unlink()
         for path in source.glob('*.cpp'):
             if path.name in owned_names:
-                text = patch_vu0_q_semantics(upgrade_signed_branches(path.read_text(encoding='utf-8')))
+                text = patch_vu0_semantics(upgrade_signed_branches(path.read_text(encoding='utf-8')))
                 if tag == 'system' and path.name == MEMORY_CARD_TEXT_SOURCE:
                     text = patch_memory_card_text_scale(text)
                 if tag == 'system' and path.name == GEOMETRY_TRANSFORM_SOURCE:
