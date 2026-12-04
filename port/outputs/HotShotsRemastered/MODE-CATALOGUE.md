@@ -85,4 +85,4 @@ None of these five sites are catalogued by item code the way state 3's 13 are. C
 
 **The two OFFMN functions that also reference `0x51bc80`** (`FUN_005827e0`, `FUN_0058dd30`) were read and are a dead end for *that* field specifically: both are deep in-round hole-progression/camera state machines (per-participant stat tracking, hole-transition cutscenes), downstream of mode selection for `0x51bc80`'s purposes. `FUN_0058dd30`'s case `0xc` is the round-exit path (`uRam0051bc80 = 0`, back to MENU) — consistent with, not contradicting, everything found above. (`FUN_005816d0`, read separately above for `bRam0051bc90`, is a different OFFMN function from these two.)
 
-See `docs/superpowers/plans/2026-12-04-m0-mode-catalogue.md` and its linked ledger for the full investigation trail and the decision to defer Task 3 (live replay) rather than continue this trace further in-session.
+See `docs/superpowers/plans/2026-12-04-m0-mode-catalogue.md` and this branch's git history for the full investigation trail and the decision to defer Task 3 (live replay) rather than continue this trace further in-session.
