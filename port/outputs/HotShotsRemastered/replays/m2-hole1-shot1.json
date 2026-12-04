@@ -1,0 +1,20 @@
+{
+  "executable": "C:\\Users\\Brayd\\OneDrive\\Desktop\\HotShotsRemasterd\\port\\work\\clean\\build-slot-callback\\Release\\HotShotsRemastered.exe",
+  "boot": "C:\\Users\\Brayd\\AppData\\Local\\Temp\\claude\\8c1ca907710502ed\\63190866-1f41-46ea-ac19-6c796c7c9d1e\\scratchpad\\m2-replay\\game1\\SCUS_974.01",
+  "executable_sha256": "8bfd6fd21e408f62f58200008d02025476e3f44fe02e286766bceb4b6cae03f6",
+  "boot_sha256": "f6b95050d44626a5a2bbe1fb67f84201ed4304802abb150769b6974b332b66b9",
+  "cd_image": "C:\\Users\\Brayd\\OneDrive\\Desktop\\HotShotsRemasterd\\Hot Shots Golf Fore!.iso",
+  "cd_image_sha256": "dab7a9feb4cbd2521a3355a071759b473f4771a795120a36925479acbea667c5",
+  "cd_root": "C:\\Users\\Brayd\\Documents\\Codex\\2026-10-20\\i-w\\work\\hotshots-disc",
+  "timeout_seconds": 200,
+  "game_dir": "C:\\Users\\Brayd\\AppData\\Local\\Temp\\claude\\8c1ca907710502ed\\63190866-1f41-46ea-ac19-6c796c7c9d1e\\scratchpad\\m2-replay\\game1",
+  "screenshot": "C:\\Users\\Brayd\\AppData\\Local\\Temp\\claude\\8c1ca907710502ed\\63190866-1f41-46ea-ac19-6c796c7c9d1e\\scratchpad\\m2-replay\\probe1.png",
+  "screenshot_delay_seconds": 190,
+  "input_script": null,
+  "input_ticks": "t=739:cross;t=953:cross;t=1266:cross;t=1419:cross;t=1560:cross;t=1720:cross;t=1860:cross;t=2000:cross;t=2150:cross;t=2400:cross;t=3850:cross;t=3895:cross;t=3940:cross",
+  "skip_movies": "1",
+  "runtime_settings": {},
+  "pid": 20332,
+  "outcome": "timed_out",
+  "elapsed_seconds": 200.101
+}
