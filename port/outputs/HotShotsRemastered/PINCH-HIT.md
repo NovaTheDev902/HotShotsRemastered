@@ -49,6 +49,21 @@ The saved VS Mode probe under `port/work/clean/menu-tour/v-go` reached the final
 - **Saved human-round baseline.** The pointer at `0x6D0C48` and its nested pointer at `+0x44` resolve to `0xCDDC70` and `0xCDDCD0` respectively in the tee and shot snapshots. The nested `+0x101` flag and `+0x114` value are both zero in those captures.
 - The first four descriptors at `0x51BCE8` have zero flag words in the saved hub, Tournament tee, and scripted-shot snapshots. These captures provide a baseline for the human round. A VS opponent snapshot or verified opponent constructor is needed to establish its configuration.
 
+## M1 baseline (character/course/equipment select and the shop/coupon flow)
+
+What's already confirmed, before this milestone's own tracing starts:
+
+- The mode-select chain SYSTEM `0x22E380` → `DAT_0051bc80` → MENU `FUN_0053f7e0`'s 20-state machine, and state 3's 13 unnamed top-level item codes, including the `bRam0051bc90` field with writers outside state 3 in SYSTEM/ONMN/OFFMN. Source: `MODE-CATALOGUE.md` (M0).
+- The menu text tables (`0x554E20`/`0x555EE0`) and the coupon catalog chain (SYSTEM `0x32BEA8`/`0x2F3CB0`/`0x2E4ED0`-`0x2E4F10`, OFFMN `0x58F090`/`0x58F720`) above in this document.
+- A deeper prior trace of the same coupon/confirmation territory, including a "Required evidence before wiring autoplay" checklist this milestone's Tasks 2–3 pick up directly. Source: `port/work/clean/pinch-hitter/static-verification.md`.
+- A **proven working live-replay recipe**: `port/work/clean/character-tick-replay/input.json` (`--input-ticks`, not `--input-script`; schedule `t=739:cross;t=953:cross;t=1266:cross;t=1419:cross;t=1521:cross;t=1624:cross;t=1910:cross;t=2244:cross;t=2630:down;t=2893:cross;t=3188:cross;t=3477:start;t=3712:cross`, `HOTSHOTS_SKIP_MOVIES=1`) reaches a fully readable Character Select screen (`checkpoint.png`) on the same `build-slot-callback` executable M0's deferred live-replay task never got working. `port/work/clean/character-confirmation-trace` uses the same recipe further, with `HOTSHOTS_TRACE_MENU_TICK=2893` added.
+
+Exact open items this milestone resolves:
+
+1. **The coupon confirmation action and inventory write** (this document's "Menu text and confirmation" and "Coupon catalog" sections) — `static-verification.md`'s "Required evidence" items 1–2 cover this in more depth.
+2. **MENU `0x51BEA8`'s actual purpose** (this document's "Coupon catalog" section) — currently just "no evidence tying this field to the coupon," not yet resolved to what it actually is.
+3. **State-3 item code → screen mapping**: which of `MODE-CATALOGUE.md`'s 13 unnamed item codes are Character Select, Course Select, Equipment, and the Shop, and which of `bRam0051bc90`'s known values (the `0-10` set from state 3, the `0xd`/`0xe` family M0 found in SYSTEM/ONMN) correspond to which.
+
 ## Test harness and evidence
 
 - **`tools/smoke_native.py --require-no-input-script`** rejects scheduled input in the CLI, environment, or runtime settings and records the check in the receipt.
