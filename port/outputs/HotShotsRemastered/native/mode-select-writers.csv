@@ -1,0 +1,3 @@
+Overlay,WriterAddress,ContainingFunction,WrittenValue,Classification
+SYSTEM,0x0022d738,0x0022d730,0,reset-default
+SYSTEM,0x0022d758,0x0022d750,1,launch-trigger

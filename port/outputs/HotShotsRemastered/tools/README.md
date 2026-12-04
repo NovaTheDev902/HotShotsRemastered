@@ -5,6 +5,7 @@ Every tracked file in this directory, in the order `git ls-files` lists them, wi
 ## Ghidra scripts (Java)
 
 - **`CollectMissingOverlayTargets.java`** — Audits decoded control flow against one overlay's dispatcher table (call targets, shared-tail fallthroughs) to find addresses nothing registers. *Seed & recover.* General (takes an overlay's address range as an argument).
+- **`CollectModeSelectWriters.java`** — Lists every write to one address, with the containing function and, where resolvable, the literal value written. *Seed & recover.* General (takes the target address as an argument) — written for `MODE-CATALOGUE.md`'s mode-select-field tracing, reusable for any similar global.
 - **`DecompileAll.java`** — Decompiles every function Ghidra has found in the current program, one `.c` file per function. *Decompilation.* General — this is what produces each binary's bulk `decompiled-all/` output.
 - **`DecompileAtAddress.java`** — Decompiles a single address, creating the function first if Ghidra hasn't recognized it yet, and writes one annotated `.c` file. *Decompilation / Seed & recover.* General.
 - **`DecompileManyAddresses.java`** — Same as `DecompileAtAddress.java` but for a list of addresses in one run, and also emits a `Name,Start,End,Size` function-map CSV. *Decompilation / Seed & recover.* General.
