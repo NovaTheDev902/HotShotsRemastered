@@ -97,6 +97,8 @@ git commit -m "Name each discovered mode from the menu string tables"
 
 ## Task 3: Cross-check the catalogue against a live menu-sweep replay
 
+**Status: deferred, by explicit decision (not attempted to completion).** Every locally-available built executable reaches only a black screen after the title under `HOTSHOTS_SKIP_MOVIES=1`, regardless of `start`-press timing. The underlying cause is a known build/staging reproducibility gap (`BUILD.md`, `ADR-001`): no current, working staged translation + fresh build is available locally, and producing one requires building the `ps2xRecomp` tool and retranslating BOOT from scratch (no translated boot C++ exists locally at all) — a multi-hour effort in its own right. Decided to merge M0 with Tasks 1-2's structural catalogue as the deliverable and open a separate, dedicated follow-up plan for "produce a current, working staged build" rather than absorb that scope here. See the session ledger (`'.superpowers/sdd/2026-12-04-m0-mode-catalogue/progress.md'`) for the full investigation trail.
+
 **Files:**
 - Create: `port/outputs/HotShotsRemastered/replays/m0-menu-sweep.txt` (the `--input-script` schedule)
 - Modify: `port/outputs/HotShotsRemastered/MODE-CATALOGUE.md`
