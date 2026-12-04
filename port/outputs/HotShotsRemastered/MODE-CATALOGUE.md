@@ -37,40 +37,52 @@ SYSTEM's main loop (`entry_0022CD00`) calls `FUN_0022d750()` (enter GAME) only w
 
 | Mode value | Writer address | Loads | Display name | Confirmed in replay |
 |---|---|---|---|---|
-| 0 (`DAT_004f9ba8`) | `0022d738` | MENU, `0x53ce00` | — (not a golf mode; the title/menu UI itself) | not yet run |
-| 1 (`DAT_004f9ba8`) | `0022d758` | GAME, `0x559400` | — (not a golf mode; "a round is starting," mode TBD by a field GAME reads after load) | not yet run |
+| 0 (`DAT_004f9ba8`) | `0022d738` | MENU, `0x53ce00` | — (not a golf mode; the title/menu UI itself) | deferred — see plan Task 3 |
+| 1 (`DAT_004f9ba8`) | `0022d758` | GAME, `0x559400` | — (not a golf mode; "a round is starting," mode TBD by a field GAME reads after load) | deferred — see plan Task 3 |
 
-This table intentionally has no golf-mode rows yet (Tournament, VS Mode, etc.) — those live behind `DAT_0051bc80` and whatever GAME itself reads once loaded, not behind `DAT_004f9ba8`. Finding them is the next investigative step before Task 2's menu-string-table join can actually name anything.
+This table has no golf-mode rows (Tournament, VS Mode, etc.) because those live behind `DAT_0051bc80` and whatever GAME itself reads once loaded, not behind `DAT_004f9ba8`. The redirected trace below (Task 2) picks that up.
 
-## `DAT_0051bc80`'s real setter: MENU's top-level state machine (open — bigger than this plan scoped)
+## `DAT_0051bc80`'s real setter: MENU's top-level state machine
 
-`grep -rl 51bc80` across every overlay (not just the symbol name, which Ghidra doesn't resolve identically per-program) finds exactly one writer outside SYSTEM's own main loop: **MENU `FUN_0053f7e0`** (and two OFFMN functions, `FUN_005827e0`/`FUN_0058dd30`, not yet read). `FUN_0053f7e0(param_1, param_2)` is a `switch` on `*(param_1+0x74)` with **20 cases (`0`–`0x13`)** — this is MENU's top-level screen/flow state machine, not a single menu-option list. At least five of its states write `uRam0051bc80 = 1` (launch GAME) under different conditions (states `2`, `0xc`, `0x11`, plus others), each also setting a different value into `uRam0051bc78` (6, 4, 5, 10 — a secondary field SYSTEM's own loop also writes, per Task 1's finding, as a UI/error-code of some kind per `PINCH-HIT.md`'s `0x51bc78`? — unconfirmed, needs checking). A separate field, `bRam0051bc90`, is read and written across many of these same states and is the strongest remaining candidate for "which menu path got here," but its value space hasn't been mapped.
+`grep -rl 51bc80` across every overlay (not just the symbol name, which Ghidra doesn't resolve identically per-program) finds exactly one writer outside SYSTEM's own main loop: **MENU `FUN_0053f7e0`** (and two OFFMN functions, `FUN_005827e0`/`FUN_0058dd30`, read below). `FUN_0053f7e0(param_1, param_2)` is a `switch` on `*(param_1+0x74)` with **20 cases (`0`–`0x13`)** — this is MENU's top-level screen/flow state machine, not a single menu-option list. Three of its states contain write sites setting `uRam0051bc80 = 1` (launch GAME) — states `2`, `0xc`, and `0x11` (the last has two write sites, both writing 1) — each also setting its own value into `uRam0051bc78`; state `0x12` writes `uRam0051bc80 = 0` (back to MENU). A separate field, `bRam0051bc90`, is read and written across many of these same states and is the strongest candidate for "which menu path got here" — see "Other `bRam0051bc90` writers" below for why its value space is bigger than this state machine alone.
 
-**This is a materially larger task than Task 2's one-step "trace writers, join to text table" plan anticipated**: it requires mapping all 20 states' transition graph (which states are screens, which are confirmations, which five+ launch paths correspond to which visible menu choice), not a single lookup.
+This was a materially larger task than Task 2's one-step "trace writers, join to text table" plan anticipated: it required mapping this state machine's transition graph, not a single lookup.
 
 ## Every top-level menu item (structural identity, names unresolved)
 
 Continuing the trace: `FUN_0053f7e0`'s **state 3** is the root menu-item list — a plain `if`/`else` on the literal `param_2` value passed in, with 13 distinct codes, each a separate selectable item:
 
-| Item code (`param_2`) | Next state | Sub-code (`+0x84`) | `bRam0051bc90` set to | Display name |
-|---|---|---|---|---|
-| `0x10` | 9 | 0 | 0 | unresolved — needs runtime trace |
-| `0x11` | `0xb` | 0 | 2 | unresolved — needs runtime trace |
-| `0x12` | 9 | 0 | 3 | unresolved — needs runtime trace |
-| `0x13` | 9 | 0 | 4 | unresolved — needs runtime trace |
-| `0x14` | 4 | 0 | 7 | unresolved — needs runtime trace |
-| `0x20` | 7 | — | 8 | unresolved — needs runtime trace |
-| `0x21` | 7 | — | 9 | unresolved — needs runtime trace |
-| `0x22` | 7 | — | 10 | unresolved — needs runtime trace |
-| `0x30` | `0xc` | — | — | unresolved — needs runtime trace |
-| `0x31` | `0xd` | 0 | — | unresolved — needs runtime trace |
-| `0x32` | `0xe` | 0 | — | unresolved — needs runtime trace |
-| `3` | 5 | 0 | — | unresolved — needs runtime trace |
-| `4` | 6 | 0 | — | unresolved — needs runtime trace |
-| (any other value) | 2 | 0 | — | ("back" — not a menu item; returns to the 3-option cursor screen read earlier) |
+| Item code (`param_2`) | Next state | Sub-code (`+0x84`) | `bRam0051bc90` set to | Display name | Confirmed in replay |
+|---|---|---|---|---|---|
+| `0x10` | 9 | 0 | 0 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x11` | `0xb` | 0 | 2 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x12` | 9 | 0 | 3 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x13` | 9 | 0 | 4 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x14` | 4 | 0 | 7 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x20` | 7 | — | 8 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x21` | 7 | — | 9 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x22` | 7 | — | 10 | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x30` | `0xc` | — | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x31` | `0xd` | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `0x32` | `0xe` | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `3` | 6 | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| `4` | 5 | 0 | — | unresolved — needs runtime trace | deferred — see plan Task 3 |
+| (any other value) | 2 | 0 | — | ("back" — not a menu item; returns to the earlier cursor screen) | n/a |
 
-**Every `Display name` is `unresolved — needs runtime trace`, and that's the honest, plan-anticipated outcome, not a gap in this task:** `strings` across the entirety of `MENU.BIN` finds no plausible mode names ("tournament", "training", "vs", "practice", etc.) at all — this game's UI text almost certainly renders through a glyph/font-index table rather than stored ASCII, the same way `tools/decode_onmn.py`'s existence already tells us ONMN's code is non-trivially encoded. Static text search cannot recover these names; only watching the actual rendered screen (Task 3's live replay) can.
+**Every `Display name` is `unresolved — needs runtime trace`:** a `strings` search across all of `MENU.BIN` finds no plausible mode names ("tournament", "training", "vs", "practice", etc.). That rules out recovering them by scanning for inline ASCII; it does not by itself prove the text is glyph/font-indexed rather than reached by a static item-code → text-table-index mapping the way `PINCH-HIT.md`'s coupon text already is (indices `0x1AC`, `0x1CC`, `0x65`). Ruling (not yet done, open item): Task 2's Steps 1–2 — reading the `0x554E20`/`0x555EE0` text tables in full and tracing each item to its index — were not carried out; this table's names stay unresolved until either that index-level trace happens or a live replay reads the rendered text directly (Task 3).
 
-**The two OFFMN functions that also reference `0x51bc80`** (`FUN_005827e0`, `FUN_0058dd30`) were read and are a dead end for *this* purpose: both are deep in-round hole-progression/camera state machines (per-participant stat tracking, hole-transition cutscenes), downstream of mode selection, not a second mode-select entry point. `FUN_0058dd30`'s case `0xc` is the round-exit path (`uRam0051bc80 = 0`, back to MENU) — consistent with, not contradicting, everything found above.
+**This table is a structural identity list for state 3 only — it is *not* a complete list of every mode the game has.** Confirmed by reading further: `bRam0051bc90` (the field this table treats as the strongest mode candidate) has writers outside MENU's state 3 entirely:
 
-Stopping the structural trace here rather than continuing further downstream (into GAME's own per-mode behavior) — state 3's 13 items are the actual title-screen-level mode list M0 set out to catalogue. See the session's final report for the recommended next step (a live replay to read the real names off-screen).
+## Other `bRam0051bc90` writers / open items (not yet catalogued)
+
+- **SYSTEM `FUN_002e22e0`** writes `DAT_0051bc90 = 0xd` or `= 0xe` (along with `bc91`, `bc93`, `bc94`, `bc99` and other fields), gated on a flag at a resolved object's `+0x44` byte — a path with no connection shown to MENU's state 3.
+- **ONMN `FUN_00579b00`** also writes `0xd`/`0xe` into the same field, independently of MENU.
+- **OFFMN `FUN_005816d0`** *rewrites* `cRam0051bc90` after the fact, folding whatever value got in (via state 3 or otherwise) into one of three families: `0`/`1`, `4`/`5`/`6`, or `10`/`11`/`12`, chosen by its own object's `+0x74` field.
+- **MENU state 2's `param_2 == -1` path** (the launch read earlier in this document) clears `0x51bc90` entirely and sets `uRam0051bc80 = 1` directly — a launch path that never goes through state 3's 13 items at all.
+- MENU state `0x11` (one of the 13 items above) separately branches on whether `bc90 >= 0xd`, confirming the `0xd`/`0xe` family is a real, reachable value space MENU itself knows about even though nothing in state 3 writes it directly.
+
+None of these five sites are catalogued by item code the way state 3's 13 are. Closing this is necessary before this document can honestly claim "every mode" — it is the next open item, not state 3 alone.
+
+**The two OFFMN functions that also reference `0x51bc80`** (`FUN_005827e0`, `FUN_0058dd30`) were read and are a dead end for *that* field specifically: both are deep in-round hole-progression/camera state machines (per-participant stat tracking, hole-transition cutscenes), downstream of mode selection for `0x51bc80`'s purposes. `FUN_0058dd30`'s case `0xc` is the round-exit path (`uRam0051bc80 = 0`, back to MENU) — consistent with, not contradicting, everything found above. (`FUN_005816d0`, read separately above for `bRam0051bc90`, is a different OFFMN function from these two.)
+
+See `docs/superpowers/plans/2026-12-04-m0-mode-catalogue.md` and its linked ledger for the full investigation trail and the decision to defer Task 3 (live replay) rather than continue this trace further in-session.
