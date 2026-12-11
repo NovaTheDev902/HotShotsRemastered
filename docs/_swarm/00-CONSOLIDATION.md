@@ -19,6 +19,35 @@ losing unique work if traces/captures are archived first.
 - **Needs attention:** unpushed commits (9 on `main`, 13 on the m2 branch), stale doc numbers,
   duplicated milestone status, ~45 GB collector space with heavy per-run duplication.
 
+## Execution log (2026-12-10)
+
+Applied in the same session as this survey:
+
+- **Phase A:** all corrections in the table above applied (`INDEX.md`, `Full Disassembly/README.md`,
+  `RE-INDEX.md`, `verification.txt`, `00-index/README.md`, root `README.md`, `AUDIT.md`,
+  the m2-baseline note, the RE-wave status, the dispatch board, `canonical-data.md`,
+  "Gaps owned" cross-references in 19 domain READMEs, `Easter Eggs/tools/README.md` and a
+  FINDINGS wording fix).
+- **Phase E:** `Full Disassembley` renamed to `Full Disassembly` (86 text files updated; all RE
+  validators pass afterwards). Notes renamed to dated filenames. The executed port-organization
+  plan stayed in place because another document references it.
+- **Junk:** 13 `__pycache__` dirs, 56 `.pyc`, 22 Ghidra `~index.bak`, `.tmp-debug/`, the empty
+  `00-workflow/` and 2 superseded `.bak-m2task3` files (233 MB) removed.
+- **Phase B:** `.gitignore` now covers `.tmp-debug/` and `.claude/`; snapshot committed
+  (`4fc12d6`); `main` and `worktree-m2-tournament-full-round` pushed to origin; `git gc`
+  shrank the pack from 96.6 MiB to 2.35 MiB.
+- **Phase C:** 11.78 GB of build trees, 4.92 GB of uncited run payloads and 0.44 GB of duplicate
+  code copies deleted; 11.5 GB of trace logs archived to ~115 MB; `swing.hsgs` compressed
+  8.5 GB -> 3.1 GB. Workspace went from ~53 GB / 112,890 files to **18.32 GB / 83,326 files**
+  (`port/work` 46.5 -> 12.79 GB, of which 3.18 GB is `port/work/archive-20261210`).
+- **Phase D (partial):** 2 of the 4 redundant code generations removed. Promoting the newer
+  generation into `hotshots-generated` was deferred: it changes the build input and needs a
+  build test first.
+
+Still open: promoting the newer code generation, RAM dumps in the 72 cited run dirs,
+compressing `live-captures-20261208`, the detached external worktree, the `mc0/mc1` policy,
+and whether to track `Easter Eggs/` selectively.
+
 ## Cross-cutting findings
 
 1. **`port/work/clean` dominates everything** (report 08): 45.0 GB / 69,828 files /
