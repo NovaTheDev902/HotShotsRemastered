@@ -1,0 +1,201 @@
+=== SYSTEM.BIN load=0x22CC80 size=1308416 ===
+  file+0x104F30 addr=0x00331BB0: Can't unload module %d
+  file+0x105040 addr=0x00331CC0: Memory allocation failure
+  file+0x11C530 addr=0x003491B0: \MENU\M_CHAR\COL0\MC00.XB;1
+  file+0x11C550 addr=0x003491D0: \MENU\M_CHAR\COL0\MC01.XB;1
+  file+0x11C570 addr=0x003491F0: \MENU\M_CHAR\COL0\MC02.XB;1
+  file+0x11C590 addr=0x00349210: \MENU\M_CHAR\COL0\MC03.XB;1
+  file+0x11C5B0 addr=0x00349230: \MENU\M_CHAR\COL0\MC04.XB;1
+  file+0x11C5D0 addr=0x00349250: \MENU\M_CHAR\COL0\MC05.XB;1
+  file+0x11C5F0 addr=0x00349270: \MENU\M_CHAR\COL0\MC06.XB;1
+  file+0x11C610 addr=0x00349290: \MENU\M_CHAR\COL0\MC07.XB;1
+  file+0x11C630 addr=0x003492B0: \MENU\M_CHAR\COL0\MC08.XB;1
+  file+0x11C650 addr=0x003492D0: \MENU\M_CHAR\COL0\MC09.XB;1
+  file+0x11C670 addr=0x003492F0: \MENU\M_CHAR\COL0\MC10.XB;1
+  file+0x11C690 addr=0x00349310: \MENU\M_CHAR\COL0\MC11.XB;1
+  file+0x11C6B0 addr=0x00349330: \MENU\M_CHAR\COL0\MC12.XB;1
+  file+0x11C6D0 addr=0x00349350: \MENU\M_CHAR\COL0\MC13.XB;1
+  file+0x11C6F0 addr=0x00349370: \MENU\M_CHAR\COL0\MC14.XB;1
+  file+0x11C710 addr=0x00349390: \MENU\M_CHAR\COL0\MC15.XB;1
+  file+0x11C730 addr=0x003493B0: \MENU\M_CHAR\COL0\MC16.XB;1
+  file+0x11C750 addr=0x003493D0: \MENU\M_CHAR\COL0\MC17.XB;1
+  file+0x11C770 addr=0x003493F0: \MENU\M_CHAR\COL0\MC18.XB;1
+  file+0x11C790 addr=0x00349410: \MENU\M_CHAR\COL0\MC19.XB;1
+  file+0x11C970 addr=0x003495F0: \MENU\M_CHAR\COL4\MC00.XB;1
+  file+0x11C990 addr=0x00349610: \MENU\M_CHAR\COL4\MC01.XB;1
+  file+0x11C9B0 addr=0x00349630: \MENU\M_CHAR\COL4\MC02.XB;1
+  file+0x11C9D0 addr=0x00349650: \MENU\M_CHAR\COL4\MC03.XB;1
+  file+0x11C9F0 addr=0x00349670: \MENU\M_CHAR\COL4\MC04.XB;1
+  file+0x11CA10 addr=0x00349690: \MENU\M_CHAR\COL4\MC05.XB;1
+  file+0x11CA30 addr=0x003496B0: \MENU\M_CHAR\COL4\MC06.XB;1
+  file+0x11CA50 addr=0x003496D0: \MENU\M_CHAR\COL4\MC07.XB;1
+  file+0x11CA70 addr=0x003496F0: \MENU\M_CHAR\COL4\MC08.XB;1
+  file+0x11CA90 addr=0x00349710: \MENU\M_CHAR\COL4\MC09.XB;1
+  file+0x11CAB0 addr=0x00349730: \MENU\M_CHAR\COL4\MC10.XB;1
+  file+0x11CAD0 addr=0x00349750: \MENU\M_CHAR\COL4\MC11.XB;1
+  file+0x11CAF0 addr=0x00349770: \MENU\M_CHAR\COL4\MC12.XB;1
+  file+0x11CB10 addr=0x00349790: \MENU\M_CHAR\COL4\MC13.XB;1
+  file+0x11CB30 addr=0x003497B0: \MENU\M_CHAR\COL4\MC14.XB;1
+  file+0x11CB50 addr=0x003497D0: \MENU\M_CHAR\COL4\MC15.XB;1
+  file+0x11CB70 addr=0x003497F0: \MENU\M_CHAR\COL4\MC16.XB;1
+  file+0x11CB90 addr=0x00349810: \MENU\M_CHAR\COL4\MC17.XB;1
+  file+0x11CBB0 addr=0x00349830: \MENU\M_CHAR\COL4\MC18.XB;1
+  file+0x11CBD0 addr=0x00349850: \MENU\M_CHAR\COL4\MC19.XB;1
+  file+0x11CC30 addr=0x003498B0: \MENU\M_CHAR\MMCHAR\MC00.XB;1
+  file+0x11CC50 addr=0x003498D0: \MENU\M_CHAR\MMCHAR\MC01.XB;1
+  file+0x11CC70 addr=0x003498F0: \MENU\M_CHAR\MMCHAR\MC02.XB;1
+  file+0x11CC90 addr=0x00349910: \MENU\M_CHAR\MMCHAR\MC03.XB;1
+  file+0x11EA80 addr=0x0034B700: \MODULES\ICON.SYS;1
+  file+0x1349B0 addr=0x00361630: can not unload. modid %d result %d
+  file+0x134D10 addr=0x00361990: Memory allocation failure
+  file+0x134D40 addr=0x003619C0: Memory allocation failure
+  file+0x134DE0 addr=0x00361A60: Memory allocation failure
+  file+0x134E70 addr=0x00361AF0: Memory allocation failure
+  file+0x1352B0 addr=0x00361F30: can't load %s
+  file+0x135370 addr=0x00361FF0: Memory allocation failure
+  file+0x135590 addr=0x00362210: Memory allocation failure
+  file+0x135820 addr=0x003624A0: Memory allocation failure
+  file+0x137050 addr=0x00363CD0: Memory allocation failure
+  file+0x138740 addr=0x003653C0: Memory allocation failure
+  hits=58
+=== GAME.BIN load=0x53CD80 size=1636608 ===
+  file+0x17F2D0 addr=0x006BC050: Memory allocation failure
+  file+0x17F560 addr=0x006BC2E0: load hole start ----- mallinfo ------------------- %08x %08x
+  file+0x17F5A0 addr=0x006BC320: load hole end   ----- mallinfo ------------------- %08x %08x
+  file+0x17F600 addr=0x006BC380: load ground start ----- mallinfo ------------------- %08x %08x
+  file+0x17F640 addr=0x006BC3C0: load ground end   ----- mallinfo ------------------- %08x %08x
+  file+0x17FC40 addr=0x006BC9C0: Memory allocation failure
+  file+0x1806A0 addr=0x006BD420: input.Load()
+  file+0x180BB0 addr=0x006BD930: Memory allocation failure
+  file+0x180E70 addr=0x006BDBF0: Memory allocation failure
+  file+0x182B80 addr=0x006BF900: Memory allocation failure
+  file+0x1831F8 addr=0x006BFF78: LOAD
+  file+0x183200 addr=0x006BFF80: SAVE
+  file+0x183218 addr=0x006BFF98: CHECK MEMORY
+  file+0x1889B8 addr=0x006C5738: PUTTFORMATCH
+  file+0x188D50 addr=0x006C5AD0: PUTTFORMATCHFAIL
+  file+0x18E8E0 addr=0x006CB660: Memory allocation failure
+  hits=16
+=== MENU.BIN load=0x53CD80 size=140800 ===
+  file+0x0195B0 addr=0x00556330: Memory allocation failure
+  file+0x0195F0 addr=0x00556370: ./data/menu/icon_d.ico
+  file+0x019610 addr=0x00556390: ./data/menu/icon_e.ico
+  file+0x019648 addr=0x005563C8: /BASCUS-97401
+  file+0x019658 addr=0x005563D8: save%d
+  file+0x019660 addr=0x005563E0: BASCUS-97401
+  file+0x019688 addr=0x00556408: icon_d.ico
+  file+0x019698 addr=0x00556418: icon_e.ico
+  file+0x0196A8 addr=0x00556428: icon.sys
+  file+0x019A60 addr=0x005567E0: data/menu2/title_load.tm2
+  file+0x019A80 addr=0x00556800: data/menu2/title_save.tm2
+  file+0x019BE0 addr=0x00556960: save1
+  file+0x019BE8 addr=0x00556968: save2
+  file+0x019BF0 addr=0x00556970: save3
+  file+0x019BF8 addr=0x00556978: save4
+  file+0x019C00 addr=0x00556980: save5
+  file+0x019C08 addr=0x00556988: BASCUS-97401
+  file+0x019E88 addr=0x00556C08: [save
+  file+0x019E91 addr=0x00556C11: Yload
+  file+0x01CCF1 addr=0x00559A71: ZCharacter icons will change as the VS Mode progresses.
+  file+0x01D9D1 addr=0x0055A751: Zcouldn't produce decent spin to save his life.
+  file+0x01E311 addr=0x0055B091: ZLoading data...
+  file+0x01E331 addr=0x0055B0B1: ZDo not remove memory card (8MB) (for PlayStation
+  file+0x01E371 addr=0x0055B0F1: ZNo memory card (8MB) (for PlayStation
+  file+0x01E3B1 addr=0x0055B131: ZMEMORY CARD slot 1. Retry?
+  file+0x01E3D1 addr=0x0055B151: ZHSGF! play data not found. Insert memory card (8MB)
+  file+0x01E441 addr=0x0055B1C1: ZSelect play data to be loaded.
+  file+0x01E471 addr=0x0055B1F1: ZLoad this play data?
+  file+0x01E491 addr=0x0055B211: ZDo not extract or insert memory card (PS2).
+  file+0x01E4C1 addr=0x0055B241: ZPlay data loaded successfully.
+  file+0x01E4F1 addr=0x0055B271: ZFailed to load play data.
+  file+0x01E511 addr=0x0055B291: ZChecking data... Do not remove memory card (8MB)
+  file+0x01E571 addr=0x0055B2F1: ZNo memory card (8MB) (for PlayStation
+  file+0x01E5B1 addr=0x0055B331: ZMEMORY CARD slot 1. Continue without saving?
+  file+0x01E5E1 addr=0x0055B361: ZMemory card (8MB) (for PlayStation
+  file+0x01E611 addr=0x0055B391: Zunformatted. Do you want to format it?
+  file+0x01E6A1 addr=0x0055B421: ZThere is insufficient space on the memory card (PS2).
+  file+0x01E6E1 addr=0x0055B461: ZAt least 801KB is needed to save this game.
+  file+0x01E711 addr=0x0055B491: ZSelect location to which data should be saved.
+  file+0x01E771 addr=0x0055B4F1: ZOverwrite existing data?
+  file+0x01E791 addr=0x0055B511: ZFormatting.
+  file+0x01E7A1 addr=0x0055B521: ZPlease do not remove memory card (PS2).
+  file+0x01E7D1 addr=0x0055B551: \Creating Save File.
+  file+0x01E811 addr=0x0055B591: ZPlay data was saved successfully.
+  file+0x01E841 addr=0x0055B5C1: ZPlay data was unable to save.
+  file+0x01E881 addr=0x0055B601: ZOverwrite current play data?
+  file+0x01E8A1 addr=0x0055B621: ZMemory card (PS2) could not be formatted.
+  file+0x01E8D1 addr=0x0055B651: ZSave File could not be created.
+  file+0x01E901 addr=0x0055B681: ZData cannot be saved. Try again?
+  file+0x01F921 addr=0x0055C6A1: Zon memory card (PS2).
+  file+0x01F971 addr=0x0055C6F1: ZUser name and password will be autosaved.
+  file+0x01F9A1 addr=0x0055C721: ZChoose MEMORY CARD slot and
+  file+0x01F9F1 addr=0x0055C771: ZMemory card (PS2) may have been removed.
+  file+0x020210 addr=0x0055CF90: ./data/menu/bmp/load_01.tm2
+  file+0x020230 addr=0x0055CFB0: ./data/menu/bmp/load_02.tm2
+  file+0x020370 addr=0x0055D0F0: Memory allocation failure
+  file+0x0207A0 addr=0x0055D520: No memory card (PS2) found
+  file+0x0207BB addr=0x0055D53B: in the MEMORY CARD slot 1.
+  file+0x0207E0 addr=0x0055D560: No memory card (PS2) found
+  file+0x0207FB addr=0x0055D57B: in the MEMORY CARD slot 2.
+  file+0x020820 addr=0x0055D5A0: Memory card (PS2) not formatted.
+  file+0x0208E0 addr=0x0055D660: Could not load
+  file+0x020A36 addr=0x0055D7B6: Please do not remove the memory card (PS2),
+  file+0x020BA0 addr=0x0055D920: Failed to Autosave.
+  file+0x020BB4 addr=0x0055D934: Memory card (PS2) may have been removed.
+  file+0x020F80 addr=0x0055DD00: Unable to allocate memory.
+  file+0x0212BE addr=0x0055E03E: 2 hardware information error
+  file+0x02137E addr=0x0055E0FE: 2 disc information error has occurred.
+  file+0x021420 addr=0x0055E1A0: A upload error has occurred.
+  file+0x021440 addr=0x0055E1C0: A download error has occurred.
+  file+0x021730 addr=0x0055E4B0: Information
+  file+0x021758 addr=0x0055E4D8: Now Loading
+  file+0x0217E0 addr=0x0055E560: Checking memory card (8MB) (for PlayStation
+  file+0x021810 addr=0x0055E590: Please do not remove memory card (PS2).
+  file+0x021840 addr=0x0055E5C0: No memory card (8MB) (for PlayStation
+  file+0x021872 addr=0x0055E5F2: in MEMORY CARD slot 1. At least 801KB is required
+  file+0x0218A4 addr=0x0055E624: to save your game data. Continue without saving?
+  file+0x0218E0 addr=0x0055E660: Not enough memory. To save your game data, insert
+  file+0x021912 addr=0x0055E692: a memory card (8MB) (for PlayStation
+  file+0x021B50 addr=0x0055E8D0: loading messages.
+  file+0x021C30 addr=0x0055E9B0: Use to load Play
+  file+0x021C50 addr=0x0055E9D0: Data from a memory
+  file+0x021C80 addr=0x0055EA00: Use to save Play
+  file+0x021CA0 addr=0x0055EA20: Data to a memory
+  hits=84
+=== MOVIE.BIN load=0x53CD80 size=83968 ===
+  file+0x014150 addr=0x00550ED0: _chroma_format needs to be 1: 420
+  file+0x014198 addr=0x00550F18: load_chroma_intra_quantizer_matrix == 1
+  file+0x0141C0 addr=0x00550F40: load_chroma_non_intra_quantizer_matrix == 1
+  file+0x014560 addr=0x005512E0: Cannot allocate IOP memory. %s %d
+  file+0x0145F0 addr=0x00551370: Cannot allocate IOP memory. %s %d
+  hits=5
+=== OFFMN.BIN load=0x55FB80 size=401152 ===
+  file+0x0600F0 addr=0x005BFC70: Memory allocation failure
+  file+0x0607E0 addr=0x005C0360: Memory allocation failure
+  file+0x061380 addr=0x005C0F00: Memory allocation failure
+  file+0x061900 addr=0x005C1480: Memory allocation failure
+  hits=4
+=== ONMN.BIN load=0x55FB80 size=845312 ===
+  file+0x0C8940 addr=0x006284C0: Memory allocation failure
+  file+0x0C8B40 addr=0x006286C0: mc0:
+  file+0x0C8B48 addr=0x006286C8: mc1:
+  file+0x0C9F90 addr=0x00629B10: Load certs from files in a directory
+  file+0x0CA000 addr=0x00629B80: Load file into cache
+  hits=5
+=== SCUS_974.01 size=1020528 ===
+  file+0x0E4DA8: modload
+  file+0x0E5950: load overlay '%s' 0x%08x
+  file+0x0E59C0: icon=cdrom0:\MODULES\SYS_NET.ICO;1
+  file+0x0E59E3: iconsys=cdrom0:\MODULES\ICON.SYS;1
+  file+0x0E6358: SceStdioFormatSema
+  file+0x0E7CE0: Memory allocation statistics %s
+  file+0x0E8860: sceGsSetDefLoadImage: too big size
+  file+0x0E8980: sceGsExecLoadImage: DMA Ch.2 does not terminate
+  file+0x0E9610: rt_memory_allocate failed 
+  file+0x0ECA88: 0 != memory_ceiling
+  file+0x0ECAB8: RT_MEMORY_OK == memErr
+  file+0x0ECAD0: Couldn't allocate memory ceiling!
+  file+0x0ECAF8: !"Couldn't allocate memory ceiling!\n"
+  file+0x0EFCA0: Error DMAing data to IOP memory!!!
+  file+0x0F00C0: Memory allocation failure
+  file+0x0F0160: Memory allocation failure

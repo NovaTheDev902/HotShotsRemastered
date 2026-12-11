@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Never add to version control anything derived from the retail disc: the ISO, extracted filesystem contents, raw overlay `.BIN`s, or bulk `decompiled-all/*.c` output. `.gitignore` already excludes these (`*.iso`, `Full Disassembley/01-iso-extraction/`, `Full Disassembley/**/decompiled-all/`, `port/work/`, `Easter Eggs/`, `mc0/`, `mc1/`). Every new doc must say, wherever it names such a path, that the path is local-only and regenerable — never imply a fresh clone contains it.
+- Never add to version control anything derived from the retail disc: the ISO, extracted filesystem contents, raw overlay `.BIN`s, or bulk `decompiled-all/*.c` output. `.gitignore` already excludes these (`*.iso`, `Full Disassembly/01-iso-extraction/`, `Full Disassembly/**/decompiled-all/`, `port/work/`, `Easter Eggs/`, `mc0/`, `mc1/`). Every new doc must say, wherever it names such a path, that the path is local-only and regenerable — never imply a fresh clone contains it.
 - Every new Markdown file must be linked from at least one already-discoverable entry point (root `README.md` or `port/outputs/HotShotsRemastered/README.md`), in the same change that adds the file.
 - Use this exact canonical list of pipeline stages everywhere a task classifies a tool or a file by stage (do not invent synonyms in one doc and not another):
   1. **Extraction** — pulling files off the retail ISO.
@@ -121,7 +121,7 @@ For each tracked `.md` file (`git ls-files '*.md'`), extract every `](relative/p
 - [ ] **Step 3: Write `AUDIT.md`**
 
 Sections, in this order:
-1. **What's on GitHub** — one entry per top-level tracked directory from Step 1 (`Full Disassembley/`, `port/outputs/HotShotsRemastered/`, root files), one line each saying what it holds.
+1. **What's on GitHub** — one entry per top-level tracked directory from Step 1 (`Full Disassembly/`, `port/outputs/HotShotsRemastered/`, root files), one line each saying what it holds.
 2. **What's local-only and why** — one entry per `.gitignore` pattern group from Step 1 (disc image and derived extraction; bulk Ghidra decompiler output; the `port/work/` workbench; `Easter Eggs/`; memory-card folders; build/log output), citing the exact pattern and the reason (copyright, regenerable, or machine-specific).
 3. **Known gaps** — every broken or unlabeled link found in Step 2, plus anything else this task noticed that's inconsistent (e.g., a doc describing a tool that no longer exists, or vice versa).
 
@@ -201,7 +201,7 @@ At the top of `PORT-MAP.md`, write one short paragraph or ASCII flow walking the
 
 - [ ] **Step 3: Write one section per binary/overlay**
 
-For each of BOOT (`SCUS_974.01`), `NTGUI2.ELF`, SYSTEM, GAME, MENU, MOVIE, OFFMN, and ONMN: where its decompiled source lives (citing the local-only `Full Disassembley/0X-.../decompiled-all/` path and noting per Global Constraints that it's regenerable, not tracked), which generated-C++ directory it becomes (`port/work/hotshots-generated/<name>/` — also local-only), and which native build target ultimately consumes it (per `port.cmake`'s component wiring from Step 1).
+For each of BOOT (`SCUS_974.01`), `NTGUI2.ELF`, SYSTEM, GAME, MENU, MOVIE, OFFMN, and ONMN: where its decompiled source lives (citing the local-only `Full Disassembly/0X-.../decompiled-all/` path and noting per Global Constraints that it's regenerable, not tracked), which generated-C++ directory it becomes (`port/work/hotshots-generated/<name>/` — also local-only), and which native build target ultimately consumes it (per `port.cmake`'s component wiring from Step 1).
 
 - [ ] **Step 4: Link it**
 

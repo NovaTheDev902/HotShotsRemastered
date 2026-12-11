@@ -1,0 +1,49 @@
+{
+  "covered_recovered_entries": 42,
+  "game_entry_points": [
+    "0x00549440",
+    "0x005A2710",
+    "0x005ABAB0",
+    "0x005ADF40",
+    "0x005AFD50",
+    "0x005B18A0",
+    "0x005B4E90",
+    "0x005B78E0",
+    "0x005B7A30",
+    "0x005B9060",
+    "0x005B9DF0",
+    "0x005BA090",
+    "0x005BA840",
+    "0x005BC470",
+    "0x005BEDF0",
+    "0x005BF580",
+    "0x005BF680",
+    "0x005C04F0",
+    "0x005C8400",
+    "0x006079B0",
+    "0x00613C10",
+    "0x006193D0",
+    "0x0061ABA0",
+    "0x00628420",
+    "0x0063FB30"
+  ],
+  "pending": 26,
+  "special_game_switch": {
+    "body": "0x0061ABA0",
+    "entry_points": [
+      "0x0061ABD0",
+      "0x0061ABDC",
+      "0x0061ABEC",
+      "0x0061ABFC",
+      "0x0061AC4C",
+      "0x0061AC54"
+    ],
+    "evidence": "native/BUILD.md switch table at 0x006C7750"
+  },
+  "system_init_ranges": [
+    {
+      "end": "0x002AA204",
+      "start": "0x002AA1D0"
+    }
+  ]
+}

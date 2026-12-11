@@ -1,0 +1,13 @@
+unique slot contents: 3
+61572c0036f367c7 size=127380 count=856 first=port\work\clean\character-confirm\mc0\BASCUS-97401\save2
+cbdfdcc72e82a4e4 size=127380 count=207 first=port\work\clean\character-confirm\mc0\BASCUS-97401\save1
+044a0723e2304f58 size=127380 count=7 first=port\work\clean\pinch-hitter-profile-load-confirm-20261204\mc0\BASCUS-97401\save1
+
+baseline (most common non-empty) cbdfdcc72e82a4e4 from port\work\clean\character-confirm\mc0\BASCUS-97401\save1
+
+variant 61572c0036f367c7 size=127380 count=856 first=port\work\clean\character-confirm\mc0\BASCUS-97401\save2
+  empty slot (all zero)
+
+variant 044a0723e2304f58 size=127380 count=7 first=port\work\clean\pinch-hitter-profile-load-confirm-20261204\mc0\BASCUS-97401\save1
+  2 differing bytes, 1 ranges
+  +0x0007C..0x0007E (2) base=0000 var=e803

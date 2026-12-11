@@ -1,0 +1,123 @@
+table,index,name,entry_addr,text_addr,source,confidence
+characters,0,Phoebe,0x0032BC40,0x003653F8,SYSTEM 0x32BC40,Confirmed
+characters,1,Mike,0x0032BC44,0x00365400,SYSTEM 0x32BC40,Confirmed
+characters,2,Emma,0x0032BC48,0x00365408,SYSTEM 0x32BC40,Confirmed
+characters,3,Sam,0x0032BC4C,0x00365410,SYSTEM 0x32BC40,Confirmed
+characters,4,Misaki,0x0032BC50,0x00365418,SYSTEM 0x32BC40,Confirmed
+characters,5,Brad,0x0032BC54,0x00365420,SYSTEM 0x32BC40,Confirmed
+characters,6,Chaos,0x0032BC58,0x00365428,SYSTEM 0x32BC40,Confirmed
+characters,7,Regis,0x0032BC5C,0x00365430,SYSTEM 0x32BC40,Confirmed
+characters,8,Maya,0x0032BC60,0x00365438,SYSTEM 0x32BC40,Confirmed
+characters,9,Falcon,0x0032BC64,0x00365440,SYSTEM 0x32BC40,Confirmed
+characters,10,Renee,0x0032BC68,0x00365448,SYSTEM 0x32BC40,Confirmed
+characters,11,Z,0x0032BC6C,0x00365450,SYSTEM 0x32BC40,Confirmed
+characters,12,Mel,0x0032BC70,0x00365458,SYSTEM 0x32BC40,Confirmed
+characters,13,Allan,0x0032BC74,0x00365460,SYSTEM 0x32BC40,Confirmed
+characters,14,Tiffany,0x0032BC78,0x00365468,SYSTEM 0x32BC40,Confirmed
+characters,15,Kamala,0x0032BC7C,0x00365470,SYSTEM 0x32BC40,Confirmed
+characters,16,Toni,0x0032BC80,0x00365478,SYSTEM 0x32BC40,Confirmed
+characters,17,T-Bone,0x0032BC84,0x00365480,SYSTEM 0x32BC40,Confirmed
+characters,18,Lin,0x0032BC88,0x00365488,SYSTEM 0x32BC40,Confirmed
+characters,19,Louise,0x0032BC8C,0x00365490,SYSTEM 0x32BC40,Confirmed
+characters,20,Zeus,0x0032BC90,0x00365498,SYSTEM 0x32BC40,Confirmed
+characters,21,Hubert,0x0032BC94,0x003654A0,SYSTEM 0x32BC40,Confirmed
+characters,22,Ratchet,0x0032BC98,0x003654A8,SYSTEM 0x32BC40,Confirmed
+characters,23,Jak,0x0032BC9C,0x003654B0,SYSTEM 0x32BC40,Confirmed
+caddies,0,Amy,0x0032BCA0,0x003654B8,SYSTEM 0x32BCA0,Confirmed
+caddies,1,Bertha,0x0032BCA4,0x003654C0,SYSTEM 0x32BCA0,Confirmed
+caddies,2,Kayla,0x0032BCA8,0x003654C8,SYSTEM 0x32BCA0,Confirmed
+caddies,3,Greg,0x0032BCAC,0x003654D0,SYSTEM 0x32BCA0,Confirmed
+caddies,4,Simon,0x0032BCB0,0x003654D8,SYSTEM 0x32BCA0,Confirmed
+caddies,5,Sophie,0x0032BCB4,0x003654E0,SYSTEM 0x32BCA0,Confirmed
+caddies,6,Kaz,0x0032BCB8,0x003654E8,SYSTEM 0x32BCA0,Confirmed
+caddies,7,Mochi,0x0032BCBC,0x003654F0,SYSTEM 0x32BCA0,Confirmed
+caddies,8,Clank,0x0032BCC0,0x003654F8,SYSTEM 0x32BCA0,Confirmed
+caddies,9,Daxter,0x0032BCC4,0x00365500,SYSTEM 0x32BCA0,Confirmed
+password_courses,0,Mt. Sakura C.C.,0x0032BCD0,0x00365510,SYSTEM 0x32BCD0,Confirmed
+password_courses,1,Aloha Beach Resort,0x0032BCD4,0x00365520,SYSTEM 0x32BCD0,Confirmed
+password_courses,2,Western Valley C.C.,0x0032BCD8,0x00365540,SYSTEM 0x32BCD0,Confirmed
+password_courses,3,Bagpipe Classic,0x0032BCDC,0x00365560,SYSTEM 0x32BCD0,Confirmed
+password_courses,4,United Forest G.C.,0x0032BCE0,0x00365570,SYSTEM 0x32BCD0,Confirmed
+password_courses,5,Northern Fox C.C.,0x0032BCE4,0x00365590,SYSTEM 0x32BCD0,Confirmed
+password_courses,6,Day Dream G.C.,0x0032BCE8,0x003655A8,SYSTEM 0x32BCD0,Confirmed
+password_courses,7,Wild Green C.C.,0x0032BCEC,0x003655C0,SYSTEM 0x32BCD0,Confirmed
+password_courses,8,Silk Road Classic,0x0032BCF0,0x003655D0,SYSTEM 0x32BCD0,Confirmed
+password_courses,9,Blue Lagoon C.C.,0x0032BCF4,0x003655F0,SYSTEM 0x32BCD0,Confirmed
+password_courses,10,Fujizakura C.C.,0x0032BCF8,0x00365610,SYSTEM 0x32BCD0,Confirmed
+password_courses,11,Kawana Hotel G.C.,0x0032BCFC,0x00365620,SYSTEM 0x32BCD0,Confirmed
+password_courses,12,Samurai Golf Club,0x0032BD00,0x00365640,SYSTEM 0x32BCD0,Confirmed
+clubs,0,Standard,0x0032BD10,0x00365658,SYSTEM 0x32BD10,Confirmed
+clubs,1,Beginners,0x0032BD14,0x00365668,SYSTEM 0x32BD10,Confirmed
+clubs,2,Big Air,0x0032BD18,0x00365678,SYSTEM 0x32BD10,Confirmed
+clubs,3,Pin Hole,0x0032BD1C,0x00365680,SYSTEM 0x32BD10,Confirmed
+clubs,4,Turbo Spin,0x0032BD20,0x00365690,SYSTEM 0x32BD10,Confirmed
+clubs,5,Infinity,0x0032BD24,0x003656A0,SYSTEM 0x32BD10,Confirmed
+clubs,6,100t Hammer,0x0032BD28,0x003656B0,SYSTEM 0x32BD10,Confirmed
+clubs,7,Everybody's,0x0032BD2C,0x003656C0,SYSTEM 0x32BD10,Confirmed
+balls,0,Standard,0x0032BD30,0x00365658,SYSTEM 0x32BD30,Confirmed
+balls,1,Beginners,0x0032BD34,0x00365668,SYSTEM 0x32BD30,Confirmed
+balls,2,Big Air,0x0032BD38,0x00365678,SYSTEM 0x32BD30,Confirmed
+balls,3,Pin Hole,0x0032BD3C,0x00365680,SYSTEM 0x32BD30,Confirmed
+balls,4,Turbo Spin,0x0032BD40,0x00365690,SYSTEM 0x32BD30,Confirmed
+balls,5,Infinity,0x0032BD44,0x003656A0,SYSTEM 0x32BD30,Confirmed
+balls,6,Sidespin,0x0032BD48,0x003656D0,SYSTEM 0x32BD30,Confirmed
+balls,7,Straight,0x0032BD4C,0x003656E0,SYSTEM 0x32BD30,Confirmed
+shop_items,0,Mini-golf 2,0x0032BDC0,0x00365878,SYSTEM 0x32BDC0,Confirmed
+shop_items,1,Phoebe's costume,0x0032BDC4,0x00365890,SYSTEM 0x32BDC0,Confirmed
+shop_items,2,Mike's costume,0x0032BDC8,0x003658A8,SYSTEM 0x32BDC0,Confirmed
+shop_items,3,Emma's costume,0x0032BDCC,0x003658B8,SYSTEM 0x32BDC0,Confirmed
+shop_items,4,Sam's costume,0x0032BDD0,0x003658C8,SYSTEM 0x32BDC0,Confirmed
+shop_items,5,Misaki's costume,0x0032BDD4,0x003658E0,SYSTEM 0x32BDC0,Confirmed
+shop_items,6,Brad's costume,0x0032BDD8,0x003658F8,SYSTEM 0x32BDC0,Confirmed
+shop_items,7,Chaos' costume,0x0032BDDC,0x00365908,SYSTEM 0x32BDC0,Confirmed
+shop_items,8,Regis' costume,0x0032BDE0,0x00365918,SYSTEM 0x32BDC0,Confirmed
+shop_items,9,Maya's costume,0x0032BDE4,0x00365928,SYSTEM 0x32BDC0,Confirmed
+shop_items,10,Falcon's costume,0x0032BDE8,0x00365940,SYSTEM 0x32BDC0,Confirmed
+shop_items,11,Renee's costume,0x0032BDEC,0x00365960,SYSTEM 0x32BDC0,Confirmed
+shop_items,12,Z's costume,0x0032BDF0,0x00365970,SYSTEM 0x32BDC0,Confirmed
+shop_items,13,Mel's costume,0x0032BDF4,0x00365980,SYSTEM 0x32BDC0,Confirmed
+shop_items,14,Allan's costume,0x0032BDF8,0x00365990,SYSTEM 0x32BDC0,Confirmed
+shop_items,15,Tiffany's costume,0x0032BDFC,0x003659A0,SYSTEM 0x32BDC0,Confirmed
+shop_items,16,Kamala's costume,0x0032BE00,0x003659C0,SYSTEM 0x32BDC0,Confirmed
+shop_items,17,Toni's costume,0x0032BE04,0x003659D8,SYSTEM 0x32BDC0,Confirmed
+shop_items,18,T-Bone's costume,0x0032BE08,0x003659F0,SYSTEM 0x32BDC0,Confirmed
+shop_items,19,Lin's costume,0x0032BE0C,0x00365A08,SYSTEM 0x32BDC0,Confirmed
+shop_items,20,Louise's costume,0x0032BE10,0x00365A20,SYSTEM 0x32BDC0,Confirmed
+shop_items,21,Zeus' costume,0x0032BE14,0x00365A38,SYSTEM 0x32BDC0,Confirmed
+shop_items,22,Hubert's costume,0x0032BE18,0x00365A50,SYSTEM 0x32BDC0,Confirmed
+shop_items,23,Ratchet's costume,0x0032BE1C,0x00365A70,SYSTEM 0x32BDC0,Confirmed
+shop_items,24,Jak's costume,0x0032BE20,0x00365A88,SYSTEM 0x32BDC0,Confirmed
+shop_items,25,Capsule 01,0x0032BE24,0x00365A98,SYSTEM 0x32BDC0,Confirmed
+shop_items,26,Capsule 02,0x0032BE28,0x00365AA8,SYSTEM 0x32BDC0,Confirmed
+shop_items,27,Capsule 03,0x0032BE2C,0x00365AB8,SYSTEM 0x32BDC0,Confirmed
+shop_items,28,Capsule 04,0x0032BE30,0x00365AC8,SYSTEM 0x32BDC0,Confirmed
+shop_items,29,Capsule 05,0x0032BE34,0x00365AD8,SYSTEM 0x32BDC0,Confirmed
+shop_items,30,Capsule 06,0x0032BE38,0x00365AE8,SYSTEM 0x32BDC0,Confirmed
+shop_items,31,Capsule 07,0x0032BE3C,0x00365AF8,SYSTEM 0x32BDC0,Confirmed
+shop_items,32,Capsule 08,0x0032BE40,0x00365B08,SYSTEM 0x32BDC0,Confirmed
+shop_items,33,Capsule 09,0x0032BE44,0x00365B18,SYSTEM 0x32BDC0,Confirmed
+shop_items,34,Capsule 10,0x0032BE48,0x00365B28,SYSTEM 0x32BDC0,Confirmed
+shop_items,35,Capsule 11,0x0032BE4C,0x00365B38,SYSTEM 0x32BDC0,Confirmed
+shop_items,36,Wallpaper Set 1,0x0032BE50,0x00365B50,SYSTEM 0x32BDC0,Confirmed
+shop_items,37,Wallpaper Set 2,0x0032BE54,0x00365B60,SYSTEM 0x32BDC0,Confirmed
+shop_items,38,HSG CD/Music,0x0032BE58,0x00365B70,SYSTEM 0x32BDC0,Confirmed
+shop_items,39,HSG CD/Voice,0x0032BE5C,0x00365B80,SYSTEM 0x32BDC0,Confirmed
+shop_items,40,HSG Rules,0x0032BE60,0x00365B90,SYSTEM 0x32BDC0,Confirmed
+shop_items,41,Hecklets,0x0032BE64,0x00365BA0,SYSTEM 0x32BDC0,Confirmed
+shop_items,42,Voice Changer,0x0032BE68,0x00365BB0,SYSTEM 0x32BDC0,Confirmed
+shop_items,43,Landing Grid,0x0032BE6C,0x00365BC0,SYSTEM 0x32BDC0,Confirmed
+shop_items,44,Extra Video,0x0032BE70,0x00365BD0,SYSTEM 0x32BDC0,Confirmed
+shop_items,45,Replay Cam A,0x0032BE74,0x00365BE0,SYSTEM 0x32BDC0,Confirmed
+shop_items,46,Replay Cam B,0x0032BE78,0x00365BF0,SYSTEM 0x32BDC0,Confirmed
+shop_items,47,Replay Cam C,0x0032BE7C,0x00365C00,SYSTEM 0x32BDC0,Confirmed
+shop_items,48,Extra Pose Cam,0x0032BE80,0x00365C10,SYSTEM 0x32BDC0,Confirmed
+shop_items,49,Extra Swing Cam,0x0032BE84,0x00365C20,SYSTEM 0x32BDC0,Confirmed
+shop_items,50,Hot Tip 1,0x0032BE88,0x00365C30,SYSTEM 0x32BDC0,Confirmed
+shop_items,51,Hot Tip 2,0x0032BE8C,0x00365C40,SYSTEM 0x32BDC0,Confirmed
+shop_items,52,Hot Tip 3,0x0032BE90,0x00365C50,SYSTEM 0x32BDC0,Confirmed
+shop_items,53,Hot Tip 4,0x0032BE94,0x00365C60,SYSTEM 0x32BDC0,Confirmed
+shop_items,54,Hot Tip 5,0x0032BE98,0x00365C70,SYSTEM 0x32BDC0,Confirmed
+shop_items,55,Menu Character Phoebe,0x0032BE9C,0x00365C80,SYSTEM 0x32BDC0,Confirmed
+shop_items,56,Menu Character Brad,0x0032BEA0,0x00365CA0,SYSTEM 0x32BDC0,Confirmed
+shop_items,57,Menu Character Renee,0x0032BEA4,0x00365CC0,SYSTEM 0x32BDC0,Confirmed
+shop_items,58,Pinch-hit Coupon,0x0032BEA8,0x00365CE0,SYSTEM 0x32BDC0,Confirmed

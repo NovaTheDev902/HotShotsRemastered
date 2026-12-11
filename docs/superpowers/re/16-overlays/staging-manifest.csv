@@ -1,0 +1,27 @@
+kind,binary,address,end_address,size,name,reachability,target_component,entrypoint,entrypoints,action,evidence
+symbol-map-body,GAME,0x00549440,0x00549484,68,game_FUN_00549440,referenced-static,game,0x00549440,0x00549440,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005A2710,0x005A27F4,228,game_FUN_005a2710,symbol-map-only-unresolved,game,0x005A2710,0x005A2710,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005ABAB0,0x005ABB1C,108,game_FUN_005abab0,symbol-map-only-unresolved,game,0x005ABAB0,0x005ABAB0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005ADF40,0x005AE0A8,360,game_FUN_005adf40,symbol-map-only-unresolved,game,0x005ADF40,0x005ADF40,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005AFD50,0x005AFEC8,376,game_FUN_005afd50,symbol-map-only-unresolved,game,0x005AFD50,0x005AFD50,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B18A0,0x005B18FC,92,game_FUN_005b18a0,symbol-map-only-unresolved,game,0x005B18A0,0x005B18A0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B4E90,0x005B4ED4,68,game_FUN_005b4e90,symbol-map-only-unresolved,game,0x005B4E90,0x005B4E90,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B78E0,0x005B7A20,320,game_FUN_005b78e0,symbol-map-only-unresolved,game,0x005B78E0,0x005B78E0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B7A30,0x005B7AE8,184,game_FUN_005b7a30,symbol-map-only-unresolved,game,0x005B7A30,0x005B7A30,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B9060,0x005B9200,416,game_FUN_005b9060,symbol-map-only-unresolved,game,0x005B9060,0x005B9060,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005B9DF0,0x005B9E4C,92,game_FUN_005b9df0,symbol-map-only-unresolved,game,0x005B9DF0,0x005B9DF0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BA090,0x005BA0F4,100,game_FUN_005ba090,symbol-map-only-unresolved,game,0x005BA090,0x005BA090,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BA840,0x005BA890,80,game_FUN_005ba840,symbol-map-only-unresolved,game,0x005BA840,0x005BA840,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BC470,0x005BC4EC,124,game_FUN_005bc470,symbol-map-only-unresolved,game,0x005BC470,0x005BC470,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BEDF0,0x005BEE70,128,game_FUN_005bedf0,symbol-map-only-unresolved,game,0x005BEDF0,0x005BEDF0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BF580,0x005BF670,240,game_FUN_005bf580,symbol-map-only-unresolved,game,0x005BF580,0x005BF580,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005BF680,0x005BF700,128,game_FUN_005bf680,symbol-map-only-unresolved,game,0x005BF680,0x005BF680,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005C04F0,0x005C0570,128,game_FUN_005c04f0,symbol-map-only-unresolved,game,0x005C04F0,0x005C04F0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x005C8400,0x005C8460,96,game_FUN_005c8400,symbol-map-only-unresolved,game,0x005C8400,0x005C8400,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x006079B0,0x00607A20,112,game_FUN_006079b0,symbol-map-only-unresolved,game,0x006079B0,0x006079B0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x00613C10,0x00613C78,104,game_FUN_00613c10,symbol-map-only-unresolved,game,0x00613C10,0x00613C10,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x006193D0,0x00619430,96,game_FUN_006193d0,symbol-map-only-unresolved,game,0x006193D0,0x006193D0,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x0061ABA0,0x0061AC64,196,game_FUN_0061aba0,referenced-static,game,0x0061ABA0,0x0061ABA0;0x0061ABD0;0x0061ABDC;0x0061ABEC;0x0061ABFC;0x0061AC4C;0x0061AC54,add body and 0x61ABD0/0x61ABDC/0x61ABEC/0x61ABFC/0x61AC4C/0x61AC54,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x00628420,0x006284B0,144,game_FUN_00628420,referenced-static,game,0x00628420,0x00628420,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+symbol-map-body,GAME,0x0063FB30,0x0063FB90,96,game_FUN_0063fb30,symbol-map-only-unresolved,game,0x0063FB30,0x0063FB30,stage this address range; decompile or verify the body,symbol-bodies-disassembly.txt
+system-curated-body,SYSTEM,0x002AA1D0,0x002AA204,52,system_FUN_002aa1d0,referenced-static,system_init,0x002AA1D0,0x002AA1D0,stage this exact address range and re-run the set comparison,system-coverage.csv

@@ -1,0 +1,56 @@
+{
+  "inventory_entries": 6313,
+  "inventory_directories": 139,
+  "inventory_files": 6174,
+  "manifest_rows": 6176,
+  "manifest_generated_rows": 2,
+  "manifest_actual_files": 6174,
+  "manifest_xb_files": 6125,
+  "manifest_non_xb_files": 49,
+  "xb_entry_rows": 144138,
+  "xb_entry_paths": 6125,
+  "xb_entries_total": 144138,
+  "xb_decoded_bytes_total": 4312792376,
+  "inventory_file_bytes": 2499829475,
+  "manifest_file_bytes": 2499829475,
+  "xb_file_bytes": 2300637090,
+  "non_xb_file_bytes": 199192385,
+  "codec_entries": {
+    "0": 141795,
+    "1": 1174,
+    "2": 1167,
+    "3": 2
+  },
+  "directory_totals": {
+    "files": 6174,
+    "entries": 144138,
+    "decoded_bytes": 4312792376
+  },
+  "extension_totals": {
+    "entries": 144138,
+    "decoded_bytes": 4312792376
+  },
+  "codec_totals": {
+    "entries": 144138,
+    "decoded_bytes": 4312792376
+  },
+  "empty_inventory_dirs": [],
+  "inventory_files_absent_from_manifest": [],
+  "manifest_files_absent_from_inventory": [],
+  "xb_files_without_entries": [],
+  "entry_files_without_manifest": [],
+  "container_metadata_mismatches": [],
+  "checks": {
+    "inventory_totals": true,
+    "manifest_actual_plus_generated": true,
+    "actual_split_xb_nonxb": true,
+    "xb_files_match_entry_paths": true,
+    "entry_total_matches": true,
+    "decoded_total_matches": true,
+    "container_metadata_matches_manifest": true,
+    "no_inventory_manifest_gap": true,
+    "directory_totals_match": true,
+    "extension_totals_match": true,
+    "codec_totals_match": true
+  }
+}

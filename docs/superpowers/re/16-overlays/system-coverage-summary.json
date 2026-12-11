@@ -1,0 +1,40 @@
+{
+  "at_or_above_system_load": 1828,
+  "basis_counts": {
+    "boot-duplicate: BOOT decompile-index exact address/name/size": 2810,
+    "reachable: SYSTEM init supplement staged": 29,
+    "reachable: SYSTEM main staged; absent from decompile index": 14,
+    "reachable: function-pointer literal in decompiled C; curated row has no staged file": 1,
+    "reachable: staged SYSTEM extra absent from both maps": 1
+  },
+  "below_system_load": 2839,
+  "boot_duplicates": 2810,
+  "classification_counts": {
+    "boot-duplicate": 2810,
+    "reachable": 45
+  },
+  "classified_rows": 2855,
+  "conclusion": "The 2,824 figure is 2,839 decompile-only rows minus 15 curated-only rows, not a 2,824-function SYSTEM hole. All 2,839 rows are accounted for: 2,810 exact BOOT duplicates and 29 staged SYSTEM init functions. Of the 15 curated-only rows, 14 are staged and one (0x002AA1D0) is a real callback literal (GAME FUN_0053E780) with no staged file. The 1,843-file snapshot also contains one staged extra (0x0026F5A0), so equal counts do not prove equal sets.",
+  "curated_missing": [
+    "0x002AA1D0"
+  ],
+  "curated_staged": 1842,
+  "dead": 0,
+  "decompile_only": 2839,
+  "generated_from": [
+    "Full Disassembly/04-overlays/SYSTEM/decompile-index.csv",
+    "Full Disassembly/05-symbols-labels/system-functions.csv",
+    "Full Disassembly/02-boot-SCUS_974.01/decompile-index.csv",
+    "port/work/hotshots-generated/system",
+    "port/work/hotshots-generated/system_init"
+  ],
+  "net_difference": 2824,
+  "reachable": 45,
+  "staged_extra": [
+    "0x0026F5A0"
+  ],
+  "symbol_only": 15,
+  "system_curated_rows": 1843,
+  "system_decompile_rows": 4667,
+  "unexplained": 0
+}

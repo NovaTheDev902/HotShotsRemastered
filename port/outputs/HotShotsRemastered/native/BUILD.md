@@ -61,6 +61,28 @@ On November 21, 2026, all 467 tests in the runtime executable and all four IOP s
 
 After staging the read callback, the independent runtime suite passed all 469 tests and CTest passed all four IOP suites again. The runtime test log is `port/work/clean/post-stage-runtime-tests.log`.
 
+## Run the VU replay golden check
+
+`hotshots_vu_replay` is an `EXCLUDE_FROM_ALL` target in the game build. Build it once in the game build directory:
+
+```powershell
+cmake --build $gameBuild --config Release --target hotshots_vu_replay
+```
+
+The captures are local diagnostics under `port/work/clean/fps-vu1-bench/capture` (ignored because they contain disc-derived VU state). With those captures present, run every launch at the fixed 2,000 iterations from the repository root:
+
+```powershell
+$vuReplay = '<path-to-hotshots_vu_replay.exe>'
+$golden = 'port/outputs/HotShotsRemastered/native/vu_replay_golden.txt'
+Get-ChildItem 'port/work/clean/fps-vu1-bench/capture' -Filter 'vu1-*-code.bin' | ForEach-Object {
+  $prefix = $_.FullName -replace '-code\.bin$', ''
+  & $vuReplay $prefix 2000 $golden
+  if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+```
+
+The tool compares the FNV-1a state digest against `native/vu_replay_golden.txt` and exits nonzero on a digest mismatch, a missing capture, or a wrong iteration count. A clean checkout without the local captures must re-capture a gameplay launch with `HOTSHOTS_VU_CAPTURE_DIR` (see `PERFORMANCE.md`) before this check can run.
+
 ## Inputs to the game build
 
 The game target consumes staged translations through `HOTSHOTS_GENERATED_DIR`. The configure command selects `native/port.cmake` through `HOTSHOTS_PORT_CMAKE`. Record the staged inputs used for any game binary that will serve as a baseline.
@@ -76,6 +98,18 @@ cmake --build $gameBuild --config Release --target HotShotsRemastered
 ```
 
 Use a separate build directory for `$gameBuild` and an absolute path to the staging directory for `$stagedTranslations`. For startup probes, provide the launcher with an isolated working directory and a copy of the boot file in that directory. The runtime can resolve memory cards relative to the boot file, so changing the working directory alone does not cover every save path.
+
+## Native gameplay override iteration
+
+Keep algorithm work in a native source module and leave the generated guest translation as the reference path. The collision override shim is a small object target; its geometry cull kernel is `native/collision_rebuild_math.cpp`, built as `HotShotsCollisionRebuild.dll`. The DLL loads beside `HotShotsRemastered.exe`, or from the path in `HOTSHOTS_COLLISION_REBUILD_DLL`.
+
+After the executable and shim are built once, edits to the native cull kernel can be rebuilt without relinking the 9,754-file game executable:
+
+```powershell
+cmake --build $gameBuild --config Release --target hotshots_collision_rebuild_logic
+```
+
+Use `HOTSHOTS_COLLISION_REBUILD=audit` for the differential pass. It snapshots the candidate buffers, invokes the original guest solver for every candidate, and records any native reject that the guest reports as a hit. A rebuilt 210-second Pinch-Hitter route reproduced four guest-positive results outside the candidate AABB at return addresses `0x27b354` and `0x5529a8`; the pre-call snapshots confirm the guest did not mutate those inputs. The translated solver's `$v0` is a hit flag consumed by callers. `cull` therefore returns `Unsupported` for every candidate and skips no solver calls until the bounds and guest behavior are reconciled. See `PERFORMANCE.md#native-collision-rebuild` for the run receipt, counts, and analysis.
 
 The workspace and the older workbench each have 9,754 generated C++ files with identical relative names. Their dispatch sources differ. The workspace `hotshots_dispatch.cpp` has SHA-256 `a7d65242088987a4dc884c3f018c6845b7cb9a83fadb4480fc5bb6da0ea4b2f8`. The workbench file used for the current Release build has SHA-256 `762fd2a5df97027c7572ae17ff9acfef6b2479b1aa4dd79b20e3a606437dca8c`. A build using the workbench input verifies compilation and linking with that snapshot. Reproducing the staging step from the documented source inputs is a separate baseline requirement.
 
@@ -144,7 +178,13 @@ A 42-second follow-up in `port/work/clean/movie-vu-resume-profile` reached the m
 
 The compatibility baseline uses the original camera projection. Pass `--original-frustum` to `stage_recompiled.py` when regenerating it. The separate regeneration in `port/work/clean/plan-regenerated/generated` matched all 9,789 staged source and header paths. After line-ending normalization, 9,788 files matched exactly. The remaining SYSTEM header contained the same declarations in a different order. The local baseline manifest at `port/work/clean/native-baseline-inputs.json` records exact source hashes for the first guest-timed Release build and the staging comparison.
 
-The smoke harness accepts `--input-ticks` with the same syntax as `--input-script`. Times in the tick sequence are measured from the guest VSync counter and each press lasts eight ticks. With `HOTSHOTS_TRACE_PAD=1`, the adapter logs button transitions with both the VSync tick and the guest game frame. Use a copied profile and an isolated boot directory for each replay. The run receipt includes the disc and executable SHA-256 hashes, selected input clock, trace settings, paths, and timeout outcome.
+The smoke harness accepts `--input-script` for wall-clock presses and `--input-ticks` for guest VSync ticks. Both clocks can be combined: ticks keep ordinary menu steps aligned to the guest, while a wall-clock press can advance a slow transition screen. Tick presses last eight ticks; wall-clock presses last 0.25 seconds. With `HOTSHOTS_TRACE_PAD=1`, the adapter logs button transitions with both the VSync tick and the guest game frame. Use a copied profile and an isolated boot directory for each replay. The run receipt includes both schedules, the disc and executable SHA-256 hashes, trace settings, paths, and timeout outcome.
+
+For a purchase-flow probe with a valid profile that has no shop points, `smoke_native.py --test-wallet 1000 --test-wallet-tick 3050` can seed the live MENU points word once, at or after that guest tick. The adapter logs the old and seeded values as `[hotshots:test-wallet]`; the receipt marks the seed as nonpersistent. This does not change the memory-card file or coupon inventory.
+
+For an isolated VS self-play probe, `--test-coupons 1 --test-coupons-tick 1600` seeds the live Pinch-Hit count byte at `0x51BF0F` after the profile is active in MENU. The adapter logs the previous and seeded counts as `[hotshots:test-coupons]`; the receipt records this as nonpersistent. This fixture does not unlock the Shop catalog entry or prove the purchase flow. A new profile can show the game's “not yet in stock” message until progression unlocks that entry. Use a disposable profile and leave both test-seed options unset for normal replays.
+
+For a DX11 gameplay image, pass `--screenshot <path.bmp> --dx11-snapshot-tick <guest-field>`. DX11 snapshots are keyed to a guest field; the Raylib `--screenshot-delay` path is unavailable in DX11-only mode. On an RTX 50-series system, `--nvidia-smooth-motion` also suppresses the host's repeated-image presents. Enable NVIDIA Smooth Motion for `HotShotsRemastered.exe` in NVIDIA App under Graphics → Program settings → Driver Settings to generate intermediate display frames. The code flag prepares a 60-field input cadence; it does not change the driver profile.
 
 The first replay with `--input-ticks` matched the original 13 press events exactly by VSync tick, game frame, and active-low mask. Both runs stopped at Character Select with movie skipping enabled. Their evidence is in `port/work/clean/character-tick-baseline` and `port/work/clean/character-tick-replay`. The follow-up uses `HOTSHOTS_TRACE_MENU_TICK=2893` to record the overlay calls around character confirmation.
 

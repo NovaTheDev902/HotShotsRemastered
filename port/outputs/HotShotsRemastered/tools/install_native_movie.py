@@ -66,7 +66,8 @@ static void trace_menu_frame(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runt
                   << std::dec << std::endl;
     system_FUN_0022dc60_0x22dc60(rdram, ctx, runtime);
 }
-// libpad leaf entry points (SYSTEM 0x230938 scePadRead, 0x2309B0 scePadGetState, 0x230B18 scePadGetReqState).
+// SYSTEM pad manager entry points. 0x230938 is the game's packet-read wrapper, not the libpad
+// status struct API: its IOP packet stores the 16-bit active-low button word high byte first.
 // The host exposes one DualShock 2 at port 0, slot 0. Opening another slot
 // does not connect a controller there.
 static bool native_pad_open(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runtime, uint32_t port, uint32_t slot) {
@@ -84,6 +85,42 @@ static void native_pad_return(R5900Context* ctx, int32_t value) {
 static bool native_pad_connected(uint32_t port, uint32_t slot) {
     return port == 0u && slot == 0u;
 }
+static void seed_test_wallet_in_menu(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runtime, uint64_t tick) {
+    // Explicit test-fixture only: seed the live points word once, without editing save data.
+    static const char* walletText = std::getenv("HOTSHOTS_TEST_WALLET");
+    static const char* tickText = std::getenv("HOTSHOTS_TEST_WALLET_TICK");
+    static const bool configured = walletText && *walletText && tickText && *tickText;
+    static const uint64_t applyAt = tickText ? std::strtoull(tickText, nullptr, 0) : 0u;
+    static const uint32_t points = walletText
+        ? static_cast<uint32_t>(std::strtoul(walletText, nullptr, 0)) : 0u;
+    static bool applied = false;
+    if (!configured || applied || tick < applyAt || READ32(0x004F9BA8u) != 0u)
+        return;
+    const uint32_t previous = READ32(0x51BED0u);
+    WRITE32(0x51BED0u, points);
+    applied = true;
+    std::cerr << "[hotshots:test-wallet] tick=" << tick
+              << " overlay=MENU previous=" << previous
+              << " points=" << points << std::endl;
+}
+static void seed_test_coupons_in_menu(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runtime, uint64_t tick) {
+    // Explicit test-fixture only: seed the live Pinch-Hit count without editing save data.
+    static const char* countText = std::getenv("HOTSHOTS_TEST_COUPONS");
+    static const char* tickText = std::getenv("HOTSHOTS_TEST_COUPONS_TICK");
+    static const bool configured = countText && *countText && tickText && *tickText;
+    static const uint64_t applyAt = tickText ? std::strtoull(tickText, nullptr, 0) : 0u;
+    static const uint32_t count = countText
+        ? static_cast<uint32_t>(std::strtoul(countText, nullptr, 0)) : 0u;
+    static bool applied = false;
+    if (!configured || count > 99u || applied || tick < applyAt || READ32(0x004F9BA8u) != 0u)
+        return;
+    const uint8_t previous = READ8(0x51BF0Fu);
+    WRITE8(0x51BF0Fu, static_cast<uint8_t>(count));
+    applied = true;
+    std::cerr << "[hotshots:test-coupons] tick=" << tick
+              << " overlay=MENU previous=" << static_cast<unsigned>(previous)
+              << " count=" << count << std::endl;
+}
 static void native_pad_read(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runtime) {
     const uint32_t port = GPR_U32(ctx, 4), slot = GPR_U32(ctx, 5), data = GPR_U32(ctx, 6);
     uint8_t pad[32];
@@ -91,18 +128,36 @@ static void native_pad_read(uint8_t* rdram, R5900Context* ctx, PS2Runtime* runti
         !runtime->padBackend().readState(0, static_cast<int>(slot), pad, sizeof(pad)))
         return native_pad_return(ctx, 0);
     const uint64_t tick = ps2_syscalls::GetCurrentVSyncTick(runtime);
+    seed_test_wallet_in_menu(rdram, ctx, runtime, tick);
+    seed_test_coupons_in_menu(rdram, ctx, runtime, tick);
     static const char* tickScript = std::getenv("HOTSHOTS_INPUT_TICKS");
+    uint16_t scriptMask = 0xFFFFu;
     if (tickScript && *tickScript) {
-        const uint16_t mask = PSPadBackend::scriptedButtons(tickScript, static_cast<double>(tick), 8.0);
-        const uint16_t buttons = uint16_t(pad[2] | (uint16_t(pad[3]) << 8u)) & mask;
+        scriptMask = PSPadBackend::scriptedButtons(tickScript, static_cast<double>(tick), 8.0);
+        const uint16_t buttons = uint16_t(pad[2] | (uint16_t(pad[3]) << 8u)) & scriptMask;
         pad[2] = static_cast<uint8_t>(buttons);
         pad[3] = static_cast<uint8_t>(buttons >> 8u);
         PSPadBackend::fillPressure(pad, buttons);
     }
+    // PSPadBackend returns padButtonStatus layout (u16 btns, EE little-endian); the game's
+    // wrapper buffer mirrors the raw IOP packet, whose button word is high byte first.
+    const uint8_t buttonLowByte = pad[2];
+    pad[2] = pad[3];
+    pad[3] = buttonLowByte;
+    static const bool tracePadTicks = std::getenv("HOTSHOTS_TRACE_PAD_TICKS") != nullptr;
+    static uint64_t lastTracedPadTick = 0;
+    if (tracePadTicks && tick >= 4800u && tick <= 7000u && tick != lastTracedPadTick) {
+        const uint16_t activeLow = (uint16_t(pad[2]) << 8u) | uint16_t(pad[3]);
+        std::cerr << "[hotshots:pad-tick] tick=" << std::dec << tick
+                  << " frame=" << READ32(0x4F9B90u)
+                  << " scriptMask=0x" << std::hex << scriptMask
+                  << " activeLow=0x" << activeLow << std::dec << std::endl;
+        lastTracedPadTick = tick;
+    }
     static const bool trace = std::getenv("HOTSHOTS_TRACE_PAD") != nullptr;
     if (trace) {
         static uint32_t previousButtons = 0xFFFFu;
-        const uint32_t buttons = uint32_t(pad[2]) | (uint32_t(pad[3]) << 8u);
+        const uint32_t buttons = (uint32_t(pad[2]) << 8u) | uint32_t(pad[3]);
         if (buttons != previousButtons) {
             std::cerr << "[hotshots:pad-buttons] tick=" << std::dec << tick
                       << " frame=" << READ32(0x4F9B90u)

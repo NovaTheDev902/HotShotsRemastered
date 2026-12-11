@@ -1,0 +1,3594 @@
+{
+  "system_tables": {
+    "items_59": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BDC0",
+        "string_addr": "0x00365878",
+        "text": "Mini-golf 2"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BDC4",
+        "string_addr": "0x00365890",
+        "text": "Phoebe's costume"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BDC8",
+        "string_addr": "0x003658A8",
+        "text": "Mike's costume"
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BDCC",
+        "string_addr": "0x003658B8",
+        "text": "Emma's costume"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BDD0",
+        "string_addr": "0x003658C8",
+        "text": "Sam's costume"
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BDD4",
+        "string_addr": "0x003658E0",
+        "text": "Misaki's costume"
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BDD8",
+        "string_addr": "0x003658F8",
+        "text": "Brad's costume"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BDDC",
+        "string_addr": "0x00365908",
+        "text": "Chaos' costume"
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x0032BDE0",
+        "string_addr": "0x00365918",
+        "text": "Regis' costume"
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x0032BDE4",
+        "string_addr": "0x00365928",
+        "text": "Maya's costume"
+      },
+      {
+        "index": 10,
+        "entry_addr": "0x0032BDE8",
+        "string_addr": "0x00365940",
+        "text": "Falcon's costume"
+      },
+      {
+        "index": 11,
+        "entry_addr": "0x0032BDEC",
+        "string_addr": "0x00365960",
+        "text": "Renee's costume"
+      },
+      {
+        "index": 12,
+        "entry_addr": "0x0032BDF0",
+        "string_addr": "0x00365970",
+        "text": "Z's costume"
+      },
+      {
+        "index": 13,
+        "entry_addr": "0x0032BDF4",
+        "string_addr": "0x00365980",
+        "text": "Mel's costume"
+      },
+      {
+        "index": 14,
+        "entry_addr": "0x0032BDF8",
+        "string_addr": "0x00365990",
+        "text": "Allan's costume"
+      },
+      {
+        "index": 15,
+        "entry_addr": "0x0032BDFC",
+        "string_addr": "0x003659A0",
+        "text": "Tiffany's costume"
+      },
+      {
+        "index": 16,
+        "entry_addr": "0x0032BE00",
+        "string_addr": "0x003659C0",
+        "text": "Kamala's costume"
+      },
+      {
+        "index": 17,
+        "entry_addr": "0x0032BE04",
+        "string_addr": "0x003659D8",
+        "text": "Toni's costume"
+      },
+      {
+        "index": 18,
+        "entry_addr": "0x0032BE08",
+        "string_addr": "0x003659F0",
+        "text": "T-Bone's costume"
+      },
+      {
+        "index": 19,
+        "entry_addr": "0x0032BE0C",
+        "string_addr": "0x00365A08",
+        "text": "Lin's costume"
+      },
+      {
+        "index": 20,
+        "entry_addr": "0x0032BE10",
+        "string_addr": "0x00365A20",
+        "text": "Louise's costume"
+      },
+      {
+        "index": 21,
+        "entry_addr": "0x0032BE14",
+        "string_addr": "0x00365A38",
+        "text": "Zeus' costume"
+      },
+      {
+        "index": 22,
+        "entry_addr": "0x0032BE18",
+        "string_addr": "0x00365A50",
+        "text": "Hubert's costume"
+      },
+      {
+        "index": 23,
+        "entry_addr": "0x0032BE1C",
+        "string_addr": "0x00365A70",
+        "text": "Ratchet's costume"
+      },
+      {
+        "index": 24,
+        "entry_addr": "0x0032BE20",
+        "string_addr": "0x00365A88",
+        "text": "Jak's costume"
+      },
+      {
+        "index": 25,
+        "entry_addr": "0x0032BE24",
+        "string_addr": "0x00365A98",
+        "text": "Capsule 01"
+      },
+      {
+        "index": 26,
+        "entry_addr": "0x0032BE28",
+        "string_addr": "0x00365AA8",
+        "text": "Capsule 02"
+      },
+      {
+        "index": 27,
+        "entry_addr": "0x0032BE2C",
+        "string_addr": "0x00365AB8",
+        "text": "Capsule 03"
+      },
+      {
+        "index": 28,
+        "entry_addr": "0x0032BE30",
+        "string_addr": "0x00365AC8",
+        "text": "Capsule 04"
+      },
+      {
+        "index": 29,
+        "entry_addr": "0x0032BE34",
+        "string_addr": "0x00365AD8",
+        "text": "Capsule 05"
+      },
+      {
+        "index": 30,
+        "entry_addr": "0x0032BE38",
+        "string_addr": "0x00365AE8",
+        "text": "Capsule 06"
+      },
+      {
+        "index": 31,
+        "entry_addr": "0x0032BE3C",
+        "string_addr": "0x00365AF8",
+        "text": "Capsule 07"
+      },
+      {
+        "index": 32,
+        "entry_addr": "0x0032BE40",
+        "string_addr": "0x00365B08",
+        "text": "Capsule 08"
+      },
+      {
+        "index": 33,
+        "entry_addr": "0x0032BE44",
+        "string_addr": "0x00365B18",
+        "text": "Capsule 09"
+      },
+      {
+        "index": 34,
+        "entry_addr": "0x0032BE48",
+        "string_addr": "0x00365B28",
+        "text": "Capsule 10"
+      },
+      {
+        "index": 35,
+        "entry_addr": "0x0032BE4C",
+        "string_addr": "0x00365B38",
+        "text": "Capsule 11"
+      },
+      {
+        "index": 36,
+        "entry_addr": "0x0032BE50",
+        "string_addr": "0x00365B50",
+        "text": "Wallpaper Set 1"
+      },
+      {
+        "index": 37,
+        "entry_addr": "0x0032BE54",
+        "string_addr": "0x00365B60",
+        "text": "Wallpaper Set 2"
+      },
+      {
+        "index": 38,
+        "entry_addr": "0x0032BE58",
+        "string_addr": "0x00365B70",
+        "text": "HSG CD/Music"
+      },
+      {
+        "index": 39,
+        "entry_addr": "0x0032BE5C",
+        "string_addr": "0x00365B80",
+        "text": "HSG CD/Voice"
+      },
+      {
+        "index": 40,
+        "entry_addr": "0x0032BE60",
+        "string_addr": "0x00365B90",
+        "text": "HSG Rules"
+      },
+      {
+        "index": 41,
+        "entry_addr": "0x0032BE64",
+        "string_addr": "0x00365BA0",
+        "text": "Hecklets"
+      },
+      {
+        "index": 42,
+        "entry_addr": "0x0032BE68",
+        "string_addr": "0x00365BB0",
+        "text": "Voice Changer"
+      },
+      {
+        "index": 43,
+        "entry_addr": "0x0032BE6C",
+        "string_addr": "0x00365BC0",
+        "text": "Landing Grid"
+      },
+      {
+        "index": 44,
+        "entry_addr": "0x0032BE70",
+        "string_addr": "0x00365BD0",
+        "text": "Extra Video"
+      },
+      {
+        "index": 45,
+        "entry_addr": "0x0032BE74",
+        "string_addr": "0x00365BE0",
+        "text": "Replay Cam A"
+      },
+      {
+        "index": 46,
+        "entry_addr": "0x0032BE78",
+        "string_addr": "0x00365BF0",
+        "text": "Replay Cam B"
+      },
+      {
+        "index": 47,
+        "entry_addr": "0x0032BE7C",
+        "string_addr": "0x00365C00",
+        "text": "Replay Cam C"
+      },
+      {
+        "index": 48,
+        "entry_addr": "0x0032BE80",
+        "string_addr": "0x00365C10",
+        "text": "Extra Pose Cam"
+      },
+      {
+        "index": 49,
+        "entry_addr": "0x0032BE84",
+        "string_addr": "0x00365C20",
+        "text": "Extra Swing Cam"
+      },
+      {
+        "index": 50,
+        "entry_addr": "0x0032BE88",
+        "string_addr": "0x00365C30",
+        "text": "Hot Tip 1"
+      },
+      {
+        "index": 51,
+        "entry_addr": "0x0032BE8C",
+        "string_addr": "0x00365C40",
+        "text": "Hot Tip 2"
+      },
+      {
+        "index": 52,
+        "entry_addr": "0x0032BE90",
+        "string_addr": "0x00365C50",
+        "text": "Hot Tip 3"
+      },
+      {
+        "index": 53,
+        "entry_addr": "0x0032BE94",
+        "string_addr": "0x00365C60",
+        "text": "Hot Tip 4"
+      },
+      {
+        "index": 54,
+        "entry_addr": "0x0032BE98",
+        "string_addr": "0x00365C70",
+        "text": "Hot Tip 5"
+      },
+      {
+        "index": 55,
+        "entry_addr": "0x0032BE9C",
+        "string_addr": "0x00365C80",
+        "text": "Menu Character Phoebe"
+      },
+      {
+        "index": 56,
+        "entry_addr": "0x0032BEA0",
+        "string_addr": "0x00365CA0",
+        "text": "Menu Character Brad"
+      },
+      {
+        "index": 57,
+        "entry_addr": "0x0032BEA4",
+        "string_addr": "0x00365CC0",
+        "text": "Menu Character Renee"
+      },
+      {
+        "index": 58,
+        "entry_addr": "0x0032BEA8",
+        "string_addr": "0x00365CE0",
+        "text": "Pinch-hit Coupon"
+      }
+    ],
+    "clubs_8": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BD10",
+        "string_addr": "0x00365658",
+        "text": "Standard"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BD14",
+        "string_addr": "0x00365668",
+        "text": "Beginners"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BD18",
+        "string_addr": "0x00365678",
+        "text": "Big Air"
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BD1C",
+        "string_addr": "0x00365680",
+        "text": "Pin Hole"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BD20",
+        "string_addr": "0x00365690",
+        "text": "Turbo Spin"
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BD24",
+        "string_addr": "0x003656A0",
+        "text": "Infinity"
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BD28",
+        "string_addr": "0x003656B0",
+        "text": "100t Hammer"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BD2C",
+        "string_addr": "0x003656C0",
+        "text": "Everybody's"
+      }
+    ],
+    "balls_8": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BD30",
+        "string_addr": "0x00365658",
+        "text": "Standard"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BD34",
+        "string_addr": "0x00365668",
+        "text": "Beginners"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BD38",
+        "string_addr": "0x00365678",
+        "text": "Big Air"
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BD3C",
+        "string_addr": "0x00365680",
+        "text": "Pin Hole"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BD40",
+        "string_addr": "0x00365690",
+        "text": "Turbo Spin"
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BD44",
+        "string_addr": "0x003656A0",
+        "text": "Infinity"
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BD48",
+        "string_addr": "0x003656D0",
+        "text": "Sidespin"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BD4C",
+        "string_addr": "0x003656E0",
+        "text": "Straight"
+      }
+    ],
+    "courses_13": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BCD0",
+        "string_addr": "0x00365510",
+        "text": "Mt. Sakura C.C."
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BCD4",
+        "string_addr": "0x00365520",
+        "text": "Aloha Beach Resort"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BCD8",
+        "string_addr": "0x00365540",
+        "text": "Western Valley C.C."
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BCDC",
+        "string_addr": "0x00365560",
+        "text": "Bagpipe Classic"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BCE0",
+        "string_addr": "0x00365570",
+        "text": "United Forest G.C."
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BCE4",
+        "string_addr": "0x00365590",
+        "text": "Northern Fox C.C."
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BCE8",
+        "string_addr": "0x003655A8",
+        "text": "Day Dream G.C."
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BCEC",
+        "string_addr": "0x003655C0",
+        "text": "Wild Green C.C."
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x0032BCF0",
+        "string_addr": "0x003655D0",
+        "text": "Silk Road Classic"
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x0032BCF4",
+        "string_addr": "0x003655F0",
+        "text": "Blue Lagoon C.C."
+      },
+      {
+        "index": 10,
+        "entry_addr": "0x0032BCF8",
+        "string_addr": "0x00365610",
+        "text": "Fujizakura C.C."
+      },
+      {
+        "index": 11,
+        "entry_addr": "0x0032BCFC",
+        "string_addr": "0x00365620",
+        "text": "Kawana Hotel G.C."
+      },
+      {
+        "index": 12,
+        "entry_addr": "0x0032BD00",
+        "string_addr": "0x00365640",
+        "text": "Samurai Golf Club"
+      }
+    ],
+    "caddies_10": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BCA0",
+        "string_addr": "0x003654B8",
+        "text": "Amy"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BCA4",
+        "string_addr": "0x003654C0",
+        "text": "Bertha"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BCA8",
+        "string_addr": "0x003654C8",
+        "text": "Kayla"
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BCAC",
+        "string_addr": "0x003654D0",
+        "text": "Greg"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BCB0",
+        "string_addr": "0x003654D8",
+        "text": "Simon"
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BCB4",
+        "string_addr": "0x003654E0",
+        "text": "Sophie"
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BCB8",
+        "string_addr": "0x003654E8",
+        "text": "Kaz"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BCBC",
+        "string_addr": "0x003654F0",
+        "text": "Mochi"
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x0032BCC0",
+        "string_addr": "0x003654F8",
+        "text": "Clank"
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x0032BCC4",
+        "string_addr": "0x00365500",
+        "text": "Daxter"
+      }
+    ],
+    "characters_24": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BC40",
+        "string_addr": "0x003653F8",
+        "text": "Phoebe"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BC44",
+        "string_addr": "0x00365400",
+        "text": "Mike"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BC48",
+        "string_addr": "0x00365408",
+        "text": "Emma"
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x0032BC4C",
+        "string_addr": "0x00365410",
+        "text": "Sam"
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x0032BC50",
+        "string_addr": "0x00365418",
+        "text": "Misaki"
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x0032BC54",
+        "string_addr": "0x00365420",
+        "text": "Brad"
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x0032BC58",
+        "string_addr": "0x00365428",
+        "text": "Chaos"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x0032BC5C",
+        "string_addr": "0x00365430",
+        "text": "Regis"
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x0032BC60",
+        "string_addr": "0x00365438",
+        "text": "Maya"
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x0032BC64",
+        "string_addr": "0x00365440",
+        "text": "Falcon"
+      },
+      {
+        "index": 10,
+        "entry_addr": "0x0032BC68",
+        "string_addr": "0x00365448",
+        "text": "Renee"
+      },
+      {
+        "index": 11,
+        "entry_addr": "0x0032BC6C",
+        "string_addr": "0x00365450",
+        "text": "Z"
+      },
+      {
+        "index": 12,
+        "entry_addr": "0x0032BC70",
+        "string_addr": "0x00365458",
+        "text": "Mel"
+      },
+      {
+        "index": 13,
+        "entry_addr": "0x0032BC74",
+        "string_addr": "0x00365460",
+        "text": "Allan"
+      },
+      {
+        "index": 14,
+        "entry_addr": "0x0032BC78",
+        "string_addr": "0x00365468",
+        "text": "Tiffany"
+      },
+      {
+        "index": 15,
+        "entry_addr": "0x0032BC7C",
+        "string_addr": "0x00365470",
+        "text": "Kamala"
+      },
+      {
+        "index": 16,
+        "entry_addr": "0x0032BC80",
+        "string_addr": "0x00365478",
+        "text": "Toni"
+      },
+      {
+        "index": 17,
+        "entry_addr": "0x0032BC84",
+        "string_addr": "0x00365480",
+        "text": "T-Bone"
+      },
+      {
+        "index": 18,
+        "entry_addr": "0x0032BC88",
+        "string_addr": "0x00365488",
+        "text": "Lin"
+      },
+      {
+        "index": 19,
+        "entry_addr": "0x0032BC8C",
+        "string_addr": "0x00365490",
+        "text": "Louise"
+      },
+      {
+        "index": 20,
+        "entry_addr": "0x0032BC90",
+        "string_addr": "0x00365498",
+        "text": "Zeus"
+      },
+      {
+        "index": 21,
+        "entry_addr": "0x0032BC94",
+        "string_addr": "0x003654A0",
+        "text": "Hubert"
+      },
+      {
+        "index": 22,
+        "entry_addr": "0x0032BC98",
+        "string_addr": "0x003654A8",
+        "text": "Ratchet"
+      },
+      {
+        "index": 23,
+        "entry_addr": "0x0032BC9C",
+        "string_addr": "0x003654B0",
+        "text": "Jak"
+      }
+    ],
+    "classes_3": [
+      {
+        "index": 0,
+        "entry_addr": "0x0032BEB8",
+        "string_addr": "0x00365D00",
+        "text": "B-class"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x0032BEBC",
+        "string_addr": "0x00365D08",
+        "text": "A-class"
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x0032BEC0",
+        "string_addr": "0x00365D10",
+        "text": "Special"
+      }
+    ]
+  },
+  "menu_tables": {
+    "messages_0x555ee0": [
+      {
+        "index": 0,
+        "entry_addr": "0x00555EE0",
+        "string_addr": "0x0055D4A0",
+        "text": "Return to title screen without saving?"
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x00555EE4",
+        "string_addr": "0x0055D4D0",
+        "text": "No network adaptor (Ethernet/modem)\n(for PlayStation\u001e2) detected."
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x00555EE8",
+        "string_addr": "0x0055D520",
+        "text": "No memory card (PS2) found\nin the MEMORY CARD slot 1."
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x00555EEC",
+        "string_addr": "0x0055D560",
+        "text": "No memory card (PS2) found\nin the MEMORY CARD slot 2."
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x00555EF0",
+        "string_addr": "0x0055D5A0",
+        "text": "Memory card (PS2) not formatted."
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x00555EF4",
+        "string_addr": "0x0055D5D0",
+        "text": "Your Network Configuration file\nis from another PlayStation\u001e2\nconsole and cannot be used."
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x00555EF8",
+        "string_addr": "0x0055D630",
+        "text": "Your Network Configuration file\nis corrupted."
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x00555EFC",
+        "string_addr": "0x0055D660",
+        "text": "Could not load\nYour Network Configuration file."
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x00555F00",
+        "string_addr": "0x0055D690",
+        "text": "Authenticating DNAS data...\nPlease wait.\n\nDNAS logotype is a trademark of\nSony Computer Entertainment Inc."
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x00555F04",
+        "string_addr": "0x0055D700",
+        "text": "Connecting to internet..."
+      },
+      {
+        "index": 10,
+        "entry_addr": "0x00555F08",
+        "string_addr": "0x0055D720",
+        "text": "Connecting to universe server..."
+      },
+      {
+        "index": 11,
+        "entry_addr": "0x00555F0C",
+        "string_addr": "0x0055D750",
+        "text": "Logging in to game server..."
+      },
+      {
+        "index": 12,
+        "entry_addr": "0x00555F10",
+        "string_addr": "0x0055D770",
+        "text": "Connecting to game server..."
+      },
+      {
+        "index": 13,
+        "entry_addr": "0x00555F14",
+        "string_addr": "0x0055D790",
+        "text": "Auto saving user name and password...\nPlease do not remove the memory card (PS2),\nthe controller, or turn off/reset the console."
+      },
+      {
+        "index": 14,
+        "entry_addr": "0x00555F18",
+        "string_addr": "0x0055D820",
+        "text": "Obtaining server info..."
+      },
+      {
+        "index": 15,
+        "entry_addr": "0x00555F1C",
+        "string_addr": "0x0055D840",
+        "text": "Disconnecting..."
+      },
+      {
+        "index": 16,
+        "entry_addr": "0x00555F20",
+        "string_addr": "0x0055D860",
+        "text": "Failed to connect to game server.(%d,%d,%d)"
+      },
+      {
+        "index": 17,
+        "entry_addr": "0x00555F24",
+        "string_addr": "0x0055D890",
+        "text": "Failed to login to game server."
+      },
+      {
+        "index": 18,
+        "entry_addr": "0x00555F28",
+        "string_addr": "0x0055D8B0",
+        "text": "Failed to login to game server.(%d)"
+      },
+      {
+        "index": 19,
+        "entry_addr": "0x00555F2C",
+        "string_addr": "0x0055D8E0",
+        "text": "Account already exists."
+      },
+      {
+        "index": 20,
+        "entry_addr": "0x00555F30",
+        "string_addr": "0x0055D900",
+        "text": "Failed to create account.(%d)"
+      },
+      {
+        "index": 21,
+        "entry_addr": "0x00555F34",
+        "string_addr": "0x0055D920",
+        "text": "Failed to Autosave.\nMemory card (PS2) may have been removed."
+      },
+      {
+        "index": 22,
+        "entry_addr": "0x00555F38",
+        "string_addr": "0x0055D960",
+        "text": "Failed to connect to internet.(%d)\n(%s)"
+      },
+      {
+        "index": 23,
+        "entry_addr": "0x00555F3C",
+        "string_addr": "0x0055D990",
+        "text": "Failed to connect to universe."
+      },
+      {
+        "index": 24,
+        "entry_addr": "0x00555F40",
+        "string_addr": "0x0055D9B0",
+        "text": "Failed to connect to universe.(%d,%d,%d)"
+      },
+      {
+        "index": 25,
+        "entry_addr": "0x00555F44",
+        "string_addr": "0x0055D9E0",
+        "text": "Failed to obtain server info."
+      },
+      {
+        "index": 26,
+        "entry_addr": "0x00555F48",
+        "string_addr": "0x0055DA00",
+        "text": "Network error."
+      },
+      {
+        "index": 27,
+        "entry_addr": "0x00555F4C",
+        "string_addr": "0x0055DA10",
+        "text": "DNAS Error (%d)\n"
+      },
+      {
+        "index": 28,
+        "entry_addr": "0x00555F50",
+        "string_addr": "0x0055DA30",
+        "text": "Network Error (%d)\n"
+      },
+      {
+        "index": 29,
+        "entry_addr": "0x00555F54",
+        "string_addr": "0x0055DA50",
+        "text": "Localization Error (%d,%d)"
+      },
+      {
+        "index": 30,
+        "entry_addr": "0x00555F58",
+        "string_addr": "0x0055DA70",
+        "text": "Disconnect from internet?"
+      },
+      {
+        "index": 31,
+        "entry_addr": "0x00555F5C",
+        "string_addr": "0x0055DA90",
+        "text": "View Rankings?"
+      },
+      {
+        "index": 32,
+        "entry_addr": "0x00555F60",
+        "string_addr": "0x0055DAA0",
+        "text": "Log off?"
+      },
+      {
+        "index": 33,
+        "entry_addr": "0x00555F64",
+        "string_addr": "0x0055DAB0",
+        "text": "No lobby found."
+      },
+      {
+        "index": 34,
+        "entry_addr": "0x00555F68",
+        "string_addr": "0x0055D840",
+        "text": "Disconnecting..."
+      },
+      {
+        "index": 35,
+        "entry_addr": "0x00555F6C",
+        "string_addr": "0x0055DAC0",
+        "text": "Network error. Disconnecting...\nPlease wait."
+      },
+      {
+        "index": 36,
+        "entry_addr": "0x00555F70",
+        "string_addr": "0x0055DAF0",
+        "text": "Cannot enter lobby.(%d)"
+      },
+      {
+        "index": 37,
+        "entry_addr": "0x00555F74",
+        "string_addr": "0x0055DB10",
+        "text": "Cannot enter lobby.(%d)\n(%d,%d,%d)"
+      },
+      {
+        "index": 38,
+        "entry_addr": "0x00555F78",
+        "string_addr": "0x0055DB40",
+        "text": "No games found."
+      },
+      {
+        "index": 39,
+        "entry_addr": "0x00555F7C",
+        "string_addr": "0x0055DB50",
+        "text": "Please wait."
+      },
+      {
+        "index": 40,
+        "entry_addr": "0x00555F80",
+        "string_addr": "0x0055DB60",
+        "text": "Leave lobby?"
+      },
+      {
+        "index": 41,
+        "entry_addr": "0x00555F84",
+        "string_addr": "0x0055DB70",
+        "text": "Create new game?"
+      },
+      {
+        "index": 42,
+        "entry_addr": "0x00555F88",
+        "string_addr": "0x0055DB90",
+        "text": "ERROR(Wrong password.)"
+      },
+      {
+        "index": 43,
+        "entry_addr": "0x00555F8C",
+        "string_addr": "0x0055DBB0",
+        "text": "ERROR(Game is full.)"
+      },
+      {
+        "index": 44,
+        "entry_addr": "0x00555F90",
+        "string_addr": "0x0055DBD0",
+        "text": "ERROR(Cannot enter game.)"
+      },
+      {
+        "index": 45,
+        "entry_addr": "0x00555F94",
+        "string_addr": "0x0055DBF0",
+        "text": "ERROR(Same name already exists.)"
+      },
+      {
+        "index": 46,
+        "entry_addr": "0x00555F98",
+        "string_addr": "0x0055DC20",
+        "text": "ERROR(%d,%d,%d)"
+      },
+      {
+        "index": 47,
+        "entry_addr": "0x00555F9C",
+        "string_addr": "0x0055DAC0",
+        "text": "Network error. Disconnecting...\nPlease wait."
+      },
+      {
+        "index": 48,
+        "entry_addr": "0x00555FA0",
+        "string_addr": "0x0055DC30",
+        "text": "Choose command."
+      },
+      {
+        "index": 49,
+        "entry_addr": "0x00555FA4",
+        "string_addr": "0x0055DC40",
+        "text": "Go to character select?"
+      },
+      {
+        "index": 50,
+        "entry_addr": "0x00555FA8",
+        "string_addr": "0x0055DC58",
+        "text": "Exit game?"
+      },
+      {
+        "index": 51,
+        "entry_addr": "0x00555FAC",
+        "string_addr": "0x0055DC70",
+        "text": "Not enough participants."
+      },
+      {
+        "index": 52,
+        "entry_addr": "0x00555FB0",
+        "string_addr": "0x0055DC90",
+        "text": "Host has left."
+      },
+      {
+        "index": 53,
+        "entry_addr": "0x00555FB4",
+        "string_addr": "0x0055DCA0",
+        "text": "Rules cannot be viewed due to error."
+      },
+      {
+        "index": 54,
+        "entry_addr": "0x00555FB8",
+        "string_addr": "0x0055DA00",
+        "text": "Network error."
+      },
+      {
+        "index": 55,
+        "entry_addr": "0x00555FBC",
+        "string_addr": "0x0055DCC8",
+        "text": "Error."
+      },
+      {
+        "index": 56,
+        "entry_addr": "0x00555FC0",
+        "string_addr": "0x0055DCA0",
+        "text": "Rules cannot be viewed due to error."
+      },
+      {
+        "index": 57,
+        "entry_addr": "0x00555FC4",
+        "string_addr": "0x0055DCD0",
+        "text": "An unexpected error has occurred."
+      },
+      {
+        "index": 58,
+        "entry_addr": "0x00555FC8",
+        "string_addr": "0x0055DD00",
+        "text": "Unable to allocate memory."
+      },
+      {
+        "index": 59,
+        "entry_addr": "0x00555FCC",
+        "string_addr": "0x0055DD20",
+        "text": "Disconnecting from the Internet..."
+      },
+      {
+        "index": 60,
+        "entry_addr": "0x00555FD0",
+        "string_addr": "0x0055DD50",
+        "text": "An authentication error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 61,
+        "entry_addr": "0x00555FD4",
+        "string_addr": "0x0055DE00",
+        "text": "A unique ID error has been detected."
+      },
+      {
+        "index": 62,
+        "entry_addr": "0x00555FD8",
+        "string_addr": "0x0055DE30",
+        "text": "Network connection has been aborted."
+      },
+      {
+        "index": 63,
+        "entry_addr": "0x00555FDC",
+        "string_addr": "0x0055DE60",
+        "text": "Error in proxy setting."
+      },
+      {
+        "index": 64,
+        "entry_addr": "0x00555FE0",
+        "string_addr": "0x0055DE80",
+        "text": "Connection timed out.\nPlease try connecting again at a later time."
+      },
+      {
+        "index": 65,
+        "entry_addr": "0x00555FE4",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 66,
+        "entry_addr": "0x00555FE8",
+        "string_addr": "0x0055DF00",
+        "text": "There was an error in the response\nfrom the DNS server.\nPlease check your network configuration."
+      },
+      {
+        "index": 67,
+        "entry_addr": "0x00555FEC",
+        "string_addr": "0x0055DF70",
+        "text": "There was no response from the DNS server.\nPlease check your network configuration."
+      },
+      {
+        "index": 68,
+        "entry_addr": "0x00555FF0",
+        "string_addr": "0x0055DF00",
+        "text": "There was an error in the response\nfrom the DNS server.\nPlease check your network configuration."
+      },
+      {
+        "index": 69,
+        "entry_addr": "0x00555FF4",
+        "string_addr": "0x0055DF00",
+        "text": "There was an error in the response\nfrom the DNS server.\nPlease check your network configuration."
+      },
+      {
+        "index": 70,
+        "entry_addr": "0x00555FF8",
+        "string_addr": "0x0055DFD0",
+        "text": "There was a DNS error.\nPlease check your network configuration."
+      },
+      {
+        "index": 71,
+        "entry_addr": "0x00555FFC",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 72,
+        "entry_addr": "0x00556000",
+        "string_addr": "0x0055DE80",
+        "text": "Connection timed out.\nPlease try connecting again at a later time."
+      },
+      {
+        "index": 73,
+        "entry_addr": "0x00556004",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 74,
+        "entry_addr": "0x00556008",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 75,
+        "entry_addr": "0x0055600C",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 76,
+        "entry_addr": "0x00556010",
+        "string_addr": "0x0055E010",
+        "text": "There was a connection error."
+      },
+      {
+        "index": 77,
+        "entry_addr": "0x00556014",
+        "string_addr": "0x0055E010",
+        "text": "There was a connection error."
+      },
+      {
+        "index": 78,
+        "entry_addr": "0x00556018",
+        "string_addr": "0x0055E010",
+        "text": "There was a connection error."
+      },
+      {
+        "index": 79,
+        "entry_addr": "0x0055601C",
+        "string_addr": "0x0055E010",
+        "text": "There was a connection error."
+      },
+      {
+        "index": 80,
+        "entry_addr": "0x00556020",
+        "string_addr": "0x0055E010",
+        "text": "There was a connection error."
+      },
+      {
+        "index": 81,
+        "entry_addr": "0x00556024",
+        "string_addr": "0x0055DED0",
+        "text": "Connection to the DNAS server failed."
+      },
+      {
+        "index": 82,
+        "entry_addr": "0x00556028",
+        "string_addr": "0x0055E030",
+        "text": "A PlayStation\u001e2 hardware information error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 83,
+        "entry_addr": "0x0055602C",
+        "string_addr": "0x0055E0F0",
+        "text": "A PlayStation\u001e2 disc information error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 84,
+        "entry_addr": "0x00556030",
+        "string_addr": "0x0055E0F0",
+        "text": "A PlayStation\u001e2 disc information error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 85,
+        "entry_addr": "0x00556034",
+        "string_addr": "0x0055E030",
+        "text": "A PlayStation\u001e2 hardware information error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 86,
+        "entry_addr": "0x00556038",
+        "string_addr": "0x0055E1A0",
+        "text": "A upload error has occurred."
+      },
+      {
+        "index": 87,
+        "entry_addr": "0x0055603C",
+        "string_addr": "0x0055E1C0",
+        "text": "A download error has occurred."
+      },
+      {
+        "index": 88,
+        "entry_addr": "0x00556040",
+        "string_addr": "0x0055E1E0",
+        "text": "The network authentication server is busy.\nPlease try again later."
+      },
+      {
+        "index": 89,
+        "entry_addr": "0x00556044",
+        "string_addr": "0x0055E230",
+        "text": "The software title is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 90,
+        "entry_addr": "0x00556048",
+        "string_addr": "0x0055E230",
+        "text": "The software title is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 91,
+        "entry_addr": "0x0055604C",
+        "string_addr": "0x0055E2E0",
+        "text": "The network authentication server is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 92,
+        "entry_addr": "0x00556050",
+        "string_addr": "0x0055E390",
+        "text": "Connection to the network authentication server\nhas timed out.\nPlease try again later."
+      },
+      {
+        "index": 93,
+        "entry_addr": "0x00556054",
+        "string_addr": "0x0055E3F0",
+        "text": "A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 94,
+        "entry_addr": "0x00556058",
+        "string_addr": "0x0055E3F0",
+        "text": "A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 95,
+        "entry_addr": "0x0055605C",
+        "string_addr": "0x0055E3F0",
+        "text": "A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.com."
+      },
+      {
+        "index": 96,
+        "entry_addr": "0x00556060",
+        "string_addr": "0x0055E4A0",
+        "text": "Select Universe"
+      },
+      {
+        "index": 97,
+        "entry_addr": "0x00556064",
+        "string_addr": "0x0055E4B0",
+        "text": "Information"
+      },
+      {
+        "index": 98,
+        "entry_addr": "0x00556068",
+        "string_addr": "0x0055E4C0",
+        "text": "Policy"
+      },
+      {
+        "index": 99,
+        "entry_addr": "0x0055606C",
+        "string_addr": "0x0055E4C8",
+        "text": "System Message"
+      },
+      {
+        "index": 100,
+        "entry_addr": "0x00556070",
+        "string_addr": "0x0055E4D8",
+        "text": "Now Loading"
+      },
+      {
+        "index": 101,
+        "entry_addr": "0x00556074",
+        "string_addr": "0x0055E4F0",
+        "text": "\u0007ZUse Pinch-Hit Coupon.(You have %d of these.)"
+      },
+      {
+        "index": 102,
+        "entry_addr": "0x00556078",
+        "string_addr": "0x0055E520",
+        "text": "\u0007ZSelect using \u000bC   button."
+      },
+      {
+        "index": 103,
+        "entry_addr": "0x0055607C",
+        "string_addr": "0x0055E540",
+        "text": "Delete this Video data?"
+      },
+      {
+        "index": 104,
+        "entry_addr": "0x00556080",
+        "string_addr": "0x0055E560",
+        "text": "Checking memory card (8MB) (for PlayStation\u001e2).\nPlease do not remove memory card (PS2)."
+      },
+      {
+        "index": 105,
+        "entry_addr": "0x00556084",
+        "string_addr": "0x0055E5C0",
+        "text": "No memory card (8MB) (for PlayStation\u001e2) inserted\nin MEMORY CARD slot 1. At least 801KB is required\nto save your game data. Continue without saving?"
+      },
+      {
+        "index": 106,
+        "entry_addr": "0x00556088",
+        "string_addr": "0x0055E660",
+        "text": "Not enough memory. To save your game data, insert\na memory card (8MB) (for PlayStation\u001e2) with at\nleast 801KB of free space. Continue without saving?"
+      },
+      {
+        "index": 107,
+        "entry_addr": "0x0055608C",
+        "string_addr": "0x0055E700",
+        "text": "Switch in-game music"
+      },
+      {
+        "index": 108,
+        "entry_addr": "0x00556090",
+        "string_addr": "0x0055E718",
+        "text": "ON/OFF."
+      },
+      {
+        "index": 109,
+        "entry_addr": "0x00556094",
+        "string_addr": "0x0055E720",
+        "text": "Sound effects will"
+      },
+      {
+        "index": 110,
+        "entry_addr": "0x00556098",
+        "string_addr": "0x0055E738",
+        "text": "not change."
+      },
+      {
+        "index": 111,
+        "entry_addr": "0x0055609C",
+        "string_addr": "0x0055E750",
+        "text": "Activate Gimme putts"
+      },
+      {
+        "index": 112,
+        "entry_addr": "0x005560A0",
+        "string_addr": "0x0055E770",
+        "text": "for bogey or worse."
+      },
+      {
+        "index": 113,
+        "entry_addr": "0x005560A4",
+        "string_addr": "0x0055E790",
+        "text": "Cannot be used to"
+      },
+      {
+        "index": 114,
+        "entry_addr": "0x005560A8",
+        "string_addr": "0x0055E7B0",
+        "text": "improve status."
+      },
+      {
+        "index": 115,
+        "entry_addr": "0x005560AC",
+        "string_addr": "0x0055E7C0",
+        "text": "Use this feature to"
+      },
+      {
+        "index": 116,
+        "entry_addr": "0x005560B0",
+        "string_addr": "0x0055E7E0",
+        "text": "turn the gallery"
+      },
+      {
+        "index": 117,
+        "entry_addr": "0x005560B4",
+        "string_addr": "0x0055E7F8",
+        "text": "display ON/OFF"
+      },
+      {
+        "index": 118,
+        "entry_addr": "0x005560B8",
+        "string_addr": "0x0055E810",
+        "text": "during tournaments."
+      },
+      {
+        "index": 119,
+        "entry_addr": "0x005560BC",
+        "string_addr": "0x0055E830",
+        "text": "Change the guide"
+      },
+      {
+        "index": 120,
+        "entry_addr": "0x005560C0",
+        "string_addr": "0x0055E850",
+        "text": "character who appears"
+      },
+      {
+        "index": 121,
+        "entry_addr": "0x005560C4",
+        "string_addr": "0x0055E870",
+        "text": "on the menu screen."
+      },
+      {
+        "index": 122,
+        "entry_addr": "0x005560C8",
+        "string_addr": "0x0055E890",
+        "text": "Change the menu"
+      },
+      {
+        "index": 123,
+        "entry_addr": "0x005560CC",
+        "string_addr": "0x0055E8A0",
+        "text": "wallpapers."
+      },
+      {
+        "index": 124,
+        "entry_addr": "0x005560D0",
+        "string_addr": "0x0055E8B0",
+        "text": "View previously seen"
+      },
+      {
+        "index": 125,
+        "entry_addr": "0x005560D4",
+        "string_addr": "0x0055E8D0",
+        "text": "loading messages."
+      },
+      {
+        "index": 126,
+        "entry_addr": "0x005560D8",
+        "string_addr": "0x0055E8F0",
+        "text": "Listen to the in-"
+      },
+      {
+        "index": 127,
+        "entry_addr": "0x005560DC",
+        "string_addr": "0x0055E910",
+        "text": "game music tracks."
+      },
+      {
+        "index": 128,
+        "entry_addr": "0x005560E0",
+        "string_addr": "0x0055E928",
+        "text": "Open the voice"
+      },
+      {
+        "index": 129,
+        "entry_addr": "0x005560E4",
+        "string_addr": "0x0055E938",
+        "text": "section."
+      },
+      {
+        "index": 130,
+        "entry_addr": "0x005560E8",
+        "string_addr": "0x0055E948",
+        "text": "Press"
+      },
+      {
+        "index": 131,
+        "entry_addr": "0x005560EC",
+        "string_addr": "0x0055E950",
+        "text": "to stop"
+      },
+      {
+        "index": 132,
+        "entry_addr": "0x005560F0",
+        "string_addr": "0x0055E958",
+        "text": "to play"
+      },
+      {
+        "index": 133,
+        "entry_addr": "0x005560F4",
+        "string_addr": "0x0055E8B0",
+        "text": "View previously seen"
+      },
+      {
+        "index": 134,
+        "entry_addr": "0x005560F8",
+        "string_addr": "0x0055E960",
+        "text": "movies."
+      },
+      {
+        "index": 135,
+        "entry_addr": "0x005560FC",
+        "string_addr": "0x0055E970",
+        "text": "If you have a secret"
+      },
+      {
+        "index": 136,
+        "entry_addr": "0x00556100",
+        "string_addr": "0x0055E990",
+        "text": "password, enter it"
+      },
+      {
+        "index": 137,
+        "entry_addr": "0x00556104",
+        "string_addr": "0x0055E9A8",
+        "text": "here."
+      },
+      {
+        "index": 138,
+        "entry_addr": "0x00556108",
+        "string_addr": "0x0055E9B0",
+        "text": "Use to load Play"
+      },
+      {
+        "index": 139,
+        "entry_addr": "0x0055610C",
+        "string_addr": "0x0055E9D0",
+        "text": "Data from a memory"
+      },
+      {
+        "index": 140,
+        "entry_addr": "0x00556110",
+        "string_addr": "0x0055E9E8",
+        "text": "card (PS2)."
+      },
+      {
+        "index": 141,
+        "entry_addr": "0x00556114",
+        "string_addr": "0x0055EA00",
+        "text": "Use to save Play"
+      },
+      {
+        "index": 142,
+        "entry_addr": "0x00556118",
+        "string_addr": "0x0055EA20",
+        "text": "Data to a memory"
+      },
+      {
+        "index": 143,
+        "entry_addr": "0x0055611C",
+        "string_addr": "0x0055E9E8",
+        "text": "card (PS2)."
+      },
+      {
+        "index": 144,
+        "entry_addr": "0x00556120",
+        "string_addr": "0x0055EA40",
+        "text": "The password entered is incorrect."
+      },
+      {
+        "index": 145,
+        "entry_addr": "0x00556124",
+        "string_addr": "0x0055EA70",
+        "text": "Since conditions are not fulfilled,\na password is not received."
+      },
+      {
+        "index": 146,
+        "entry_addr": "0x00556128",
+        "string_addr": "0x0055EAB0",
+        "text": "%s was\ndisplayed in the store."
+      },
+      {
+        "index": 147,
+        "entry_addr": "0x0055612C",
+        "string_addr": "0x0055EAD0",
+        "text": "%s(%s) was\ndisplayed in the store."
+      },
+      {
+        "index": 148,
+        "entry_addr": "0x00556130",
+        "string_addr": "0x0055EB00",
+        "text": "Caddie\"%s\" was\ndisplayed in the store."
+      },
+      {
+        "index": 149,
+        "entry_addr": "0x00556134",
+        "string_addr": "0x0055EB30",
+        "text": "It became possible to confront\nall characters."
+      },
+      {
+        "index": 150,
+        "entry_addr": "0x00556138",
+        "string_addr": "0x0055EB60",
+        "text": "The Tourney Stage was downed."
+      },
+      {
+        "index": 151,
+        "entry_addr": "0x0055613C",
+        "string_addr": "0x0055EB80",
+        "text": "Price-reduction sale is\ncarried out in a store."
+      },
+      {
+        "index": 152,
+        "entry_addr": "0x00556140",
+        "string_addr": "0x0055EBB0",
+        "text": "The love to %s\nbecomes deep."
+      },
+      {
+        "index": 153,
+        "entry_addr": "0x00556144",
+        "string_addr": "0x0055EBD0",
+        "text": "\u0007CWelcome to the shop!\u0007C"
+      },
+      {
+        "index": 154,
+        "entry_addr": "0x00556148",
+        "string_addr": "0x0055EBF0",
+        "text": "\u0007CThank you!\u0007C"
+      },
+      {
+        "index": 155,
+        "entry_addr": "0x0055614C",
+        "string_addr": "0x0055EC00",
+        "text": "\u0007CI'm sorry\u007f\u007f\u007f\u0007C"
+      },
+      {
+        "index": 156,
+        "entry_addr": "0x00556150",
+        "string_addr": "0x0055EC20",
+        "text": "\u0007COut of stock.\u0007C"
+      },
+      {
+        "index": 157,
+        "entry_addr": "0x00556154",
+        "string_addr": "0x0055EC38",
+        "text": "\u0007CSold out.\u0007C"
+      },
+      {
+        "index": 158,
+        "entry_addr": "0x00556158",
+        "string_addr": "0x0055EC50",
+        "text": "\u0007CInterested?\u0007C"
+      },
+      {
+        "index": 159,
+        "entry_addr": "0x0055615C",
+        "string_addr": "0x0055EC60",
+        "text": "\u0007CSee you soon!\u0007C"
+      },
+      {
+        "index": 160,
+        "entry_addr": "0x00556160",
+        "string_addr": "0x0055EC78",
+        "text": "\u0007C\u007f\u007f\u007f\u007f\u007f\u007f\u007f\u007f\u0007C"
+      },
+      {
+        "index": 161,
+        "entry_addr": "0x00556164",
+        "string_addr": "0x0055EC88",
+        "text": "\u0007B%s\u0007C"
+      },
+      {
+        "index": 162,
+        "entry_addr": "0x00556168",
+        "string_addr": "0x0055EC90",
+        "text": "\u0007B%s\u0007C(You have %d)"
+      },
+      {
+        "index": 163,
+        "entry_addr": "0x0055616C",
+        "string_addr": "0x0055ECA8",
+        "text": "%s(%s)"
+      },
+      {
+        "index": 164,
+        "entry_addr": "0x00556170",
+        "string_addr": "0x0055ECB0",
+        "text": "%s Ball"
+      },
+      {
+        "index": 165,
+        "entry_addr": "0x00556174",
+        "string_addr": "0x0055ECB8",
+        "text": "%s(Caddie)"
+      },
+      {
+        "index": 166,
+        "entry_addr": "0x00556178",
+        "string_addr": "0x0055ECD0",
+        "text": "\u0007ZDefeated in Normal Mode."
+      },
+      {
+        "index": 167,
+        "entry_addr": "0x0055617C",
+        "string_addr": "0x0055ECF0",
+        "text": "\u0007ZYou can now use %s as your character."
+      },
+      {
+        "index": 168,
+        "entry_addr": "0x00556180",
+        "string_addr": "0x0055ED20",
+        "text": "\u0007ZYou have defeated this character in Hard Mode."
+      },
+      {
+        "index": 169,
+        "entry_addr": "0x00556184",
+        "string_addr": "0x0055ED60",
+        "text": "\u0007ZYou can now use %s in special outfit."
+      }
+    ],
+    "messages_0x554e20": [
+      {
+        "index": 0,
+        "entry_addr": "0x00554E20",
+        "string_addr": "0x00556A30",
+        "text": "\u0007ZThis mode is for \u0007]single player only\u0007Z."
+      },
+      {
+        "index": 1,
+        "entry_addr": "0x00554E24",
+        "string_addr": "0x00556A60",
+        "text": "\u0007ZGame results will \u0007\\update player status\u0007Z."
+      },
+      {
+        "index": 2,
+        "entry_addr": "0x00554E28",
+        "string_addr": "0x00556A90",
+        "text": "\u0007ZMultiplayer mode for \u0007]1-4 players\u0007Z."
+      },
+      {
+        "index": 3,
+        "entry_addr": "0x00554E2C",
+        "string_addr": "0x00556AC0",
+        "text": "\u0007ZGame results will \u0007\\not affect player status\u0007Z."
+      },
+      {
+        "index": 4,
+        "entry_addr": "0x00554E30",
+        "string_addr": "0x00556B00",
+        "text": "\u0007ZView player \u0007]status\u0007Z and good shot \u0007]videos\u0007Z."
+      },
+      {
+        "index": 5,
+        "entry_addr": "0x00554E34",
+        "string_addr": "0x00556B40",
+        "text": "\u0007ZAlso, see what \u0007]items\u0007Z you have in your inventory."
+      },
+      {
+        "index": 6,
+        "entry_addr": "0x00554E38",
+        "string_addr": "0x00556B80",
+        "text": "\u0007ZPurchase various items using \u0007]points\u0007Z obtained"
+      },
+      {
+        "index": 7,
+        "entry_addr": "0x00554E3C",
+        "string_addr": "0x00556BC0",
+        "text": "\u0007Zthrough gameplay."
+      },
+      {
+        "index": 8,
+        "entry_addr": "0x00554E40",
+        "string_addr": "0x00556BE0",
+        "text": "\u0007ZChange various game settings."
+      },
+      {
+        "index": 9,
+        "entry_addr": "0x00554E44",
+        "string_addr": "0x00556C00",
+        "text": "\u0007ZAlso \u0007[save\u0007Z/\u0007Yload\u0007Z data."
+      },
+      {
+        "index": 10,
+        "entry_addr": "0x00554E48",
+        "string_addr": "0x00556C20",
+        "text": "\u0007ZTournament mode. Play 18 holes in a stroke game."
+      },
+      {
+        "index": 11,
+        "entry_addr": "0x00554E4C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 12,
+        "entry_addr": "0x00554E50",
+        "string_addr": "0x00556C60",
+        "text": "\u0007ZBattle the top HSGF! characters in a 9-hole"
+      },
+      {
+        "index": 13,
+        "entry_addr": "0x00554E54",
+        "string_addr": "0x00556C90",
+        "text": "\u0007Zintensive match."
+      },
+      {
+        "index": 14,
+        "entry_addr": "0x00554E58",
+        "string_addr": "0x00556CB0",
+        "text": "\u0007ZPractice mode for overcoming your least favorite-"
+      },
+      {
+        "index": 15,
+        "entry_addr": "0x00554E5C",
+        "string_addr": "0x00556CF0",
+        "text": "\u0007Zcourses. Play in Normal Mode or Putter Mode."
+      },
+      {
+        "index": 16,
+        "entry_addr": "0x00554E60",
+        "string_addr": "0x00556D20",
+        "text": "\u0007ZIn the Mini Game mode, you can play either a par 3"
+      },
+      {
+        "index": 17,
+        "entry_addr": "0x00554E64",
+        "string_addr": "0x00556D60",
+        "text": "\u0007Zcourse or Mini-golf."
+      },
+      {
+        "index": 18,
+        "entry_addr": "0x00554E68",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 19,
+        "entry_addr": "0x00554E6C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 20,
+        "entry_addr": "0x00554E70",
+        "string_addr": "0x00556D80",
+        "text": "\u0007ZPlay for the lowest total strokes."
+      },
+      {
+        "index": 21,
+        "entry_addr": "0x00554E74",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 22,
+        "entry_addr": "0x00554E78",
+        "string_addr": "0x00556DB0",
+        "text": "\u0007ZA 2 player competition to win the most holes"
+      },
+      {
+        "index": 23,
+        "entry_addr": "0x00554E7C",
+        "string_addr": "0x00556DE0",
+        "text": "\u0007Zin a match."
+      },
+      {
+        "index": 24,
+        "entry_addr": "0x00554E80",
+        "string_addr": "0x00556D20",
+        "text": "\u0007ZIn the Mini Game mode, you can play either a par 3"
+      },
+      {
+        "index": 25,
+        "entry_addr": "0x00554E84",
+        "string_addr": "0x00556D60",
+        "text": "\u0007Zcourse or Mini-golf."
+      },
+      {
+        "index": 26,
+        "entry_addr": "0x00554E88",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 27,
+        "entry_addr": "0x00554E8C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 28,
+        "entry_addr": "0x00554E90",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 29,
+        "entry_addr": "0x00554E94",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 30,
+        "entry_addr": "0x00554E98",
+        "string_addr": "0x00556DF0",
+        "text": "\u0007ZView round results, character loyalty,"
+      },
+      {
+        "index": 31,
+        "entry_addr": "0x00554E9C",
+        "string_addr": "0x00556E20",
+        "text": "\u0007ZVS clear status, etc."
+      },
+      {
+        "index": 32,
+        "entry_addr": "0x00554EA0",
+        "string_addr": "0x00556E40",
+        "text": "\u0007ZUsing Replay, playback supershots taken in "
+      },
+      {
+        "index": 33,
+        "entry_addr": "0x00554EA4",
+        "string_addr": "0x00556E70",
+        "text": "\u0007ZAuto / Manual modes."
+      },
+      {
+        "index": 34,
+        "entry_addr": "0x00554EA8",
+        "string_addr": "0x00556E90",
+        "text": "\u0007ZSee what Items you have in your possession."
+      },
+      {
+        "index": 35,
+        "entry_addr": "0x00554EAC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 36,
+        "entry_addr": "0x00554EB0",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 37,
+        "entry_addr": "0x00554EB4",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 38,
+        "entry_addr": "0x00554EB8",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 39,
+        "entry_addr": "0x00554EBC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 40,
+        "entry_addr": "0x00554EC0",
+        "string_addr": "0x00556EC0",
+        "text": "\u0007ZBack to the title screen."
+      },
+      {
+        "index": 41,
+        "entry_addr": "0x00554EC4",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 42,
+        "entry_addr": "0x00554EC8",
+        "string_addr": "0x00556EE0",
+        "text": "\u0007ZSelect Item using \u000bF   directional buttons,"
+      },
+      {
+        "index": 43,
+        "entry_addr": "0x00554ECC",
+        "string_addr": "0x00556F10",
+        "text": "\u0007Zthen press \u000bC   to purchase."
+      },
+      {
+        "index": 44,
+        "entry_addr": "0x00554ED0",
+        "string_addr": "0x00556F30",
+        "text": "\u0007ZYou already own this Item."
+      },
+      {
+        "index": 45,
+        "entry_addr": "0x00554ED4",
+        "string_addr": "0x00556F50",
+        "text": "\u0007ZView Items to confirm."
+      },
+      {
+        "index": 46,
+        "entry_addr": "0x00554ED8",
+        "string_addr": "0x00556F70",
+        "text": "\u0007ZYou do not have enough points to make this purchase."
+      },
+      {
+        "index": 47,
+        "entry_addr": "0x00554EDC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 48,
+        "entry_addr": "0x00554EE0",
+        "string_addr": "0x00556FB0",
+        "text": "\u0007ZPurchase this Item?"
+      },
+      {
+        "index": 49,
+        "entry_addr": "0x00554EE4",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 50,
+        "entry_addr": "0x00554EE8",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 51,
+        "entry_addr": "0x00554EEC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 52,
+        "entry_addr": "0x00554EF0",
+        "string_addr": "0x00556FD0",
+        "text": "\u0007[This Item is not yet in stock."
+      },
+      {
+        "index": 53,
+        "entry_addr": "0x00554EF4",
+        "string_addr": "0x00557000",
+        "text": "\u0007ZIt will become available as the game progresses."
+      },
+      {
+        "index": 54,
+        "entry_addr": "0x00554EF8",
+        "string_addr": "0x00557040",
+        "text": "\u0007ZSelect Item using \u000bF   directional buttons, then press \u000bC   to purchase."
+      },
+      {
+        "index": 55,
+        "entry_addr": "0x00554EFC",
+        "string_addr": "0x00557090",
+        "text": "\u0007Z*In current debug version, press Start to increase money"
+      },
+      {
+        "index": 56,
+        "entry_addr": "0x00554F00",
+        "string_addr": "0x005570D0",
+        "text": "\u0007ZList of Clubs in your possession."
+      },
+      {
+        "index": 57,
+        "entry_addr": "0x00554F04",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 58,
+        "entry_addr": "0x00554F08",
+        "string_addr": "0x00557100",
+        "text": "\u0007ZList of Balls in your possession."
+      },
+      {
+        "index": 59,
+        "entry_addr": "0x00554F0C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 60,
+        "entry_addr": "0x00554F10",
+        "string_addr": "0x00557130",
+        "text": "\u0007ZList of Courses available for play."
+      },
+      {
+        "index": 61,
+        "entry_addr": "0x00554F14",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 62,
+        "entry_addr": "0x00554F18",
+        "string_addr": "0x00557160",
+        "text": "\u0007ZList of Caddies available for play."
+      },
+      {
+        "index": 63,
+        "entry_addr": "0x00554F1C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 64,
+        "entry_addr": "0x00554F20",
+        "string_addr": "0x00557190",
+        "text": "\u0007ZList of Costumes in your character's possession."
+      },
+      {
+        "index": 65,
+        "entry_addr": "0x00554F24",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 66,
+        "entry_addr": "0x00554F28",
+        "string_addr": "0x00557190",
+        "text": "\u0007ZList of Costumes in your character's possession."
+      },
+      {
+        "index": 67,
+        "entry_addr": "0x00554F2C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 68,
+        "entry_addr": "0x00554F30",
+        "string_addr": "0x005571D0",
+        "text": "\u0007ZList of Capsules in your possession"
+      },
+      {
+        "index": 69,
+        "entry_addr": "0x00554F34",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 70,
+        "entry_addr": "0x00554F38",
+        "string_addr": "0x00557200",
+        "text": "\u0007ZList of Other Items in your possession."
+      },
+      {
+        "index": 71,
+        "entry_addr": "0x00554F3C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 72,
+        "entry_addr": "0x00554F40",
+        "string_addr": "0x00557200",
+        "text": "\u0007ZList of Other Items in your possession."
+      },
+      {
+        "index": 73,
+        "entry_addr": "0x00554F44",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 74,
+        "entry_addr": "0x00554F48",
+        "string_addr": "0x00557230",
+        "text": "\u0007ZSatisfies a variety of needs regardless of skill."
+      },
+      {
+        "index": 75,
+        "entry_addr": "0x00554F4C",
+        "string_addr": "0x00557270",
+        "text": "\u0007ZA club with no weaknesses."
+      },
+      {
+        "index": 76,
+        "entry_addr": "0x00554F50",
+        "string_addr": "0x00557290",
+        "text": "\u0007ZGreat for beginners."
+      },
+      {
+        "index": 77,
+        "entry_addr": "0x00554F54",
+        "string_addr": "0x005572B0",
+        "text": "\u0007ZLacks distance, but has great impact."
+      },
+      {
+        "index": 78,
+        "entry_addr": "0x00554F58",
+        "string_addr": "0x005572E0",
+        "text": "\u0007ZPopular with long distance hitters."
+      },
+      {
+        "index": 79,
+        "entry_addr": "0x00554F5C",
+        "string_addr": "0x00557310",
+        "text": "\u0007ZThe resilient club material gives it great distance."
+      },
+      {
+        "index": 80,
+        "entry_addr": "0x00554F60",
+        "string_addr": "0x00557350",
+        "text": "\u0007ZEmphasizes great control."
+      },
+      {
+        "index": 81,
+        "entry_addr": "0x00554F64",
+        "string_addr": "0x00557370",
+        "text": "\u0007ZPerfect club for people with control problems."
+      },
+      {
+        "index": 82,
+        "entry_addr": "0x00554F68",
+        "string_addr": "0x005573B0",
+        "text": "\u0007ZImproves spin control."
+      },
+      {
+        "index": 83,
+        "entry_addr": "0x00554F6C",
+        "string_addr": "0x005573D0",
+        "text": "\u0007ZUse it correctly, and see some amazing spins."
+      },
+      {
+        "index": 84,
+        "entry_addr": "0x00554F70",
+        "string_addr": "0x00557400",
+        "text": "\u0007ZCustom club that all players dream of."
+      },
+      {
+        "index": 85,
+        "entry_addr": "0x00554F74",
+        "string_addr": "0x00557430",
+        "text": "\u0007ZIts delicate balance puts all other clubs to shame."
+      },
+      {
+        "index": 86,
+        "entry_addr": "0x00554F78",
+        "string_addr": "0x00557470",
+        "text": "\u0007ZA hammer with the impact power of a swinging pendulum."
+      },
+      {
+        "index": 87,
+        "entry_addr": "0x00554F7C",
+        "string_addr": "0x005574B0",
+        "text": "\u0007ZProvides great distance at the expense of precision."
+      },
+      {
+        "index": 88,
+        "entry_addr": "0x00554F80",
+        "string_addr": "0x005574F0",
+        "text": "\u0007ZFully automatic with the exception of power."
+      },
+      {
+        "index": 89,
+        "entry_addr": "0x00554F84",
+        "string_addr": "0x00557520",
+        "text": "\u0007ZEasy handling, great for beginners."
+      },
+      {
+        "index": 90,
+        "entry_addr": "0x00554F88",
+        "string_addr": "0x00557550",
+        "text": "\u0007ZAll-purpose ball with standard performance."
+      },
+      {
+        "index": 91,
+        "entry_addr": "0x00554F8C",
+        "string_addr": "0x00557580",
+        "text": "\u0007ZReliable in any situation."
+      },
+      {
+        "index": 92,
+        "entry_addr": "0x00554F90",
+        "string_addr": "0x005575A0",
+        "text": "\u0007ZBall designed specifically for beginners."
+      },
+      {
+        "index": 93,
+        "entry_addr": "0x00554F94",
+        "string_addr": "0x005575D0",
+        "text": "\u0007ZLight and easy impact makes for fewer missed shots."
+      },
+      {
+        "index": 94,
+        "entry_addr": "0x00554F98",
+        "string_addr": "0x00557610",
+        "text": "\u0007ZHigh elasticity material makes the drives long."
+      },
+      {
+        "index": 95,
+        "entry_addr": "0x00554F9C",
+        "string_addr": "0x00557650",
+        "text": "\u0007ZUse to get on the green in 2 strokes on Par 5 holes."
+      },
+      {
+        "index": 96,
+        "entry_addr": "0x00554FA0",
+        "string_addr": "0x00557690",
+        "text": "\u0007ZGreat for pinpointing your way on a narrow fairway."
+      },
+      {
+        "index": 97,
+        "entry_addr": "0x00554FA4",
+        "string_addr": "0x005576D0",
+        "text": "\u0007ZIts high precision lets you place it where you want."
+      },
+      {
+        "index": 98,
+        "entry_addr": "0x00554FA8",
+        "string_addr": "0x00557710",
+        "text": "\u0007ZUse this when you want a reliable stop."
+      },
+      {
+        "index": 99,
+        "entry_addr": "0x00554FAC",
+        "string_addr": "0x00557740",
+        "text": "\u0007ZIts powerful spin is second to none."
+      },
+      {
+        "index": 100,
+        "entry_addr": "0x00554FB0",
+        "string_addr": "0x00557770",
+        "text": "\u0007ZHigh-tech ball that embodies the best technologies."
+      },
+      {
+        "index": 101,
+        "entry_addr": "0x00554FB4",
+        "string_addr": "0x005577B0",
+        "text": "\u0007ZPossesses great balance of distance and spin."
+      },
+      {
+        "index": 102,
+        "entry_addr": "0x00554FB8",
+        "string_addr": "0x005577E0",
+        "text": "\u0007ZFor dog-legs and stymies. "
+      },
+      {
+        "index": 103,
+        "entry_addr": "0x00554FBC",
+        "string_addr": "0x00557800",
+        "text": "\u0007ZIncreases sidespins."
+      },
+      {
+        "index": 104,
+        "entry_addr": "0x00554FC0",
+        "string_addr": "0x00557820",
+        "text": "\u0007ZA special ball that cuts down on erratic shots"
+      },
+      {
+        "index": 105,
+        "entry_addr": "0x00554FC4",
+        "string_addr": "0x00557860",
+        "text": "\u0007Zwithout killing off sidespin."
+      },
+      {
+        "index": 106,
+        "entry_addr": "0x00554FC8",
+        "string_addr": "0x00557880",
+        "text": "\u0007ZCourse located by natural hot springs."
+      },
+      {
+        "index": 107,
+        "entry_addr": "0x00554FCC",
+        "string_addr": "0x005578B0",
+        "text": "\u0007ZEasy course makes for fun play."
+      },
+      {
+        "index": 108,
+        "entry_addr": "0x00554FD0",
+        "string_addr": "0x005578E0",
+        "text": "\u0007ZA resort course on the shores of Hawaii."
+      },
+      {
+        "index": 109,
+        "entry_addr": "0x00554FD4",
+        "string_addr": "0x00557910",
+        "text": "\u0007ZWide fairways, but strong winds."
+      },
+      {
+        "index": 110,
+        "entry_addr": "0x00554FD8",
+        "string_addr": "0x00557940",
+        "text": "\u0007ZWild course on a desert mountain."
+      },
+      {
+        "index": 111,
+        "entry_addr": "0x00554FDC",
+        "string_addr": "0x00557970",
+        "text": "\u0007ZBe careful of the bare ground!"
+      },
+      {
+        "index": 112,
+        "entry_addr": "0x00554FE0",
+        "string_addr": "0x005579A0",
+        "text": "\u0007ZA classic course that holds many traditions."
+      },
+      {
+        "index": 113,
+        "entry_addr": "0x00554FE4",
+        "string_addr": "0x005579D0",
+        "text": "\u0007ZBeware of the deep rough and sand traps."
+      },
+      {
+        "index": 114,
+        "entry_addr": "0x00554FE8",
+        "string_addr": "0x00557A00",
+        "text": "\u0007ZTop-ranked course in a thick forest. \"Forest of"
+      },
+      {
+        "index": 115,
+        "entry_addr": "0x00554FEC",
+        "string_addr": "0x00557A40",
+        "text": "\u0007ZTreachery\" is also known for its difficulty."
+      },
+      {
+        "index": 116,
+        "entry_addr": "0x00554FF0",
+        "string_addr": "0x00557A70",
+        "text": "\u0007ZLocated in the nature filled island of Hokkaido,"
+      },
+      {
+        "index": 117,
+        "entry_addr": "0x00554FF4",
+        "string_addr": "0x00557AB0",
+        "text": "\u0007ZJapan. Greens are difficult despite the spaciousness."
+      },
+      {
+        "index": 118,
+        "entry_addr": "0x00554FF8",
+        "string_addr": "0x00557AF0",
+        "text": "\u0007ZUltimate entertainment next to an amusement park."
+      },
+      {
+        "index": 119,
+        "entry_addr": "0x00554FFC",
+        "string_addr": "0x00557B30",
+        "text": "\u0007ZWho can survive this tricky super-long course?"
+      },
+      {
+        "index": 120,
+        "entry_addr": "0x00555000",
+        "string_addr": "0x00557B70",
+        "text": "\u0007ZDeep in the jungle and not known by many."
+      },
+      {
+        "index": 121,
+        "entry_addr": "0x00555004",
+        "string_addr": "0x00557BA0",
+        "text": "\u0007ZCan you battle this bitter wilderness?"
+      },
+      {
+        "index": 122,
+        "entry_addr": "0x00555008",
+        "string_addr": "0x00557BD0",
+        "text": "\u0007ZSet in the wildlands of China."
+      },
+      {
+        "index": 123,
+        "entry_addr": "0x0055500C",
+        "string_addr": "0x00557C00",
+        "text": "\u0007ZA captivating sight with 4000 years of history."
+      },
+      {
+        "index": 124,
+        "entry_addr": "0x00555010",
+        "string_addr": "0x00557C40",
+        "text": "\u0007ZBuilt on an intricate topography of a small island."
+      },
+      {
+        "index": 125,
+        "entry_addr": "0x00555014",
+        "string_addr": "0x00557C80",
+        "text": "\u0007ZMany undulations make play difficult."
+      },
+      {
+        "index": 126,
+        "entry_addr": "0x00555018",
+        "string_addr": "0x00557CB0",
+        "text": "\u0007ZTop-notch course at the foot of Mt. Fuji."
+      },
+      {
+        "index": 127,
+        "entry_addr": "0x0055501C",
+        "string_addr": "0x00557CE0",
+        "text": "\u0007ZStage for the 22nd Fujisankei Ladies Classic."
+      },
+      {
+        "index": 128,
+        "entry_addr": "0x00555020",
+        "string_addr": "0x00557D10",
+        "text": "\u0007ZPrestigious course in the Tokyo suburbs."
+      },
+      {
+        "index": 129,
+        "entry_addr": "0x00555024",
+        "string_addr": "0x00557D40",
+        "text": "\u0007ZStage for the 31st Fujisankei Classic."
+      },
+      {
+        "index": 130,
+        "entry_addr": "0x00555028",
+        "string_addr": "0x00557D70",
+        "text": "\u0007ZPar 3 course on the Sea of Japan cliffs. Don't take"
+      },
+      {
+        "index": 131,
+        "entry_addr": "0x0055502C",
+        "string_addr": "0x00557DB0",
+        "text": "\u0007Zit lightly just because it's a short course."
+      },
+      {
+        "index": 132,
+        "entry_addr": "0x00555030",
+        "string_addr": "0x00557DE0",
+        "text": "\u0007ZPractice your putting here."
+      },
+      {
+        "index": 133,
+        "entry_addr": "0x00555034",
+        "string_addr": "0x00557E00",
+        "text": "\u0007ZBeginners course with Japanese motifs."
+      },
+      {
+        "index": 134,
+        "entry_addr": "0x00555038",
+        "string_addr": "0x00557E30",
+        "text": "\u0007ZPractice your putting here. Advanced course with"
+      },
+      {
+        "index": 135,
+        "entry_addr": "0x0055503C",
+        "string_addr": "0x00557E70",
+        "text": "\u0007Zmotifs from around the world added."
+      },
+      {
+        "index": 136,
+        "entry_addr": "0x00555040",
+        "string_addr": "0x00557EA0",
+        "text": "\u0007Z28-year old female nurse."
+      },
+      {
+        "index": 137,
+        "entry_addr": "0x00555044",
+        "string_addr": "0x00557EC0",
+        "text": "\u0007ZHer sexy voice and gentle manners attract many a fan."
+      },
+      {
+        "index": 138,
+        "entry_addr": "0x00555048",
+        "string_addr": "0x00557F00",
+        "text": "\u0007ZYou can count on this big momma for great advice."
+      },
+      {
+        "index": 139,
+        "entry_addr": "0x0055504C",
+        "string_addr": "0x00557F40",
+        "text": "\u0007ZReturning favorite from Hot Shots 3."
+      },
+      {
+        "index": 140,
+        "entry_addr": "0x00555050",
+        "string_addr": "0x00557F70",
+        "text": "\u0007Z7-year old who loves to help out as a caddie."
+      },
+      {
+        "index": 141,
+        "entry_addr": "0x00555054",
+        "string_addr": "0x00557FA0",
+        "text": "\u0007ZShe will give you sweet and honest advice."
+      },
+      {
+        "index": 142,
+        "entry_addr": "0x00555058",
+        "string_addr": "0x00557FD0",
+        "text": "\u0007Z50-year old pro with a trademark mustache."
+      },
+      {
+        "index": 143,
+        "entry_addr": "0x0055505C",
+        "string_addr": "0x00558000",
+        "text": "\u0007ZThe man golfers can count on."
+      },
+      {
+        "index": 144,
+        "entry_addr": "0x00555060",
+        "string_addr": "0x00558020",
+        "text": "\u0007Z68-year old butler with a handlebar mustache."
+      },
+      {
+        "index": 145,
+        "entry_addr": "0x00555064",
+        "string_addr": "0x00558050",
+        "text": "\u0007ZGentleman manners bring maturity."
+      },
+      {
+        "index": 146,
+        "entry_addr": "0x00555068",
+        "string_addr": "0x00558080",
+        "text": "\u0007Z27-year old returning caddie from Hot Shots 3."
+      },
+      {
+        "index": 147,
+        "entry_addr": "0x0055506C",
+        "string_addr": "0x005580C0",
+        "text": "\u0007ZDon't let her costume distract you!"
+      },
+      {
+        "index": 148,
+        "entry_addr": "0x00555070",
+        "string_addr": "0x005580F0",
+        "text": "\u0007ZA 55-year old veteran sushi chef."
+      },
+      {
+        "index": 149,
+        "entry_addr": "0x00555074",
+        "string_addr": "0x00558120",
+        "text": "\u0007ZMight seem like a grouch but loves the game."
+      },
+      {
+        "index": 150,
+        "entry_addr": "0x00555078",
+        "string_addr": "0x00558150",
+        "text": "\u0007ZA 2-year old Boston Terrier caddie."
+      },
+      {
+        "index": 151,
+        "entry_addr": "0x0055507C",
+        "string_addr": "0x00558180",
+        "text": "\u0007ZWanders the courses looking for a golf-loving master."
+      },
+      {
+        "index": 152,
+        "entry_addr": "0x00555080",
+        "string_addr": "0x005581C0",
+        "text": "\u0007ZThe perfect robot side-kick for golfers looking to"
+      },
+      {
+        "index": 153,
+        "entry_addr": "0x00555084",
+        "string_addr": "0x00558200",
+        "text": "\u0007Zget a technological edge over the competition!"
+      },
+      {
+        "index": 154,
+        "entry_addr": "0x00555088",
+        "string_addr": "0x00558240",
+        "text": "\u0007ZProfessional side-kick and fur meister."
+      },
+      {
+        "index": 155,
+        "entry_addr": "0x0055508C",
+        "string_addr": "0x00558270",
+        "text": "\u0007ZLoves jokes, animals, and hair conditioner."
+      },
+      {
+        "index": 156,
+        "entry_addr": "0x00555090",
+        "string_addr": "0x00557E30",
+        "text": "\u0007ZPractice your putting here. Advanced course with"
+      },
+      {
+        "index": 157,
+        "entry_addr": "0x00555094",
+        "string_addr": "0x00557E70",
+        "text": "\u0007Zmotifs from around the world added."
+      },
+      {
+        "index": 158,
+        "entry_addr": "0x00555098",
+        "string_addr": "0x005582A0",
+        "text": "\u0007ZAdd Phoebe's costume to your selection."
+      },
+      {
+        "index": 159,
+        "entry_addr": "0x0055509C",
+        "string_addr": "0x005582D0",
+        "text": "\u0007ZPhoebe loves her Hawaiian print golf outfit."
+      },
+      {
+        "index": 160,
+        "entry_addr": "0x005550A0",
+        "string_addr": "0x00558300",
+        "text": "\u0007ZAdd Mike's costume to your selection."
+      },
+      {
+        "index": 161,
+        "entry_addr": "0x005550A4",
+        "string_addr": "0x00558330",
+        "text": "\u0007ZMike's favorite sport besides golf is snowboarding."
+      },
+      {
+        "index": 162,
+        "entry_addr": "0x005550A8",
+        "string_addr": "0x00558370",
+        "text": "\u0007ZAdd Emma's costume to your selection."
+      },
+      {
+        "index": 163,
+        "entry_addr": "0x005550AC",
+        "string_addr": "0x005583A0",
+        "text": "\u0007ZAlways ready for some fun in the sun."
+      },
+      {
+        "index": 164,
+        "entry_addr": "0x005550B0",
+        "string_addr": "0x005583D0",
+        "text": "\u0007ZAdd Sam's costume to your selection."
+      },
+      {
+        "index": 165,
+        "entry_addr": "0x005550B4",
+        "string_addr": "0x00558400",
+        "text": "\u0007ZA samurai must keep up his good figure."
+      },
+      {
+        "index": 166,
+        "entry_addr": "0x005550B8",
+        "string_addr": "0x00558430",
+        "text": "\u0007ZAdd Misaki's costume to your selection."
+      },
+      {
+        "index": 167,
+        "entry_addr": "0x005550BC",
+        "string_addr": "0x00558460",
+        "text": "\u0007ZShe is always ready for action in her Ninja outfit."
+      },
+      {
+        "index": 168,
+        "entry_addr": "0x005550C0",
+        "string_addr": "0x005584A0",
+        "text": "\u0007ZAdd Brad's costume to your selection."
+      },
+      {
+        "index": 169,
+        "entry_addr": "0x005550C4",
+        "string_addr": "0x005584D0",
+        "text": "\u0007ZBrad loves his ruffly prom tux."
+      },
+      {
+        "index": 170,
+        "entry_addr": "0x005550C8",
+        "string_addr": "0x00558500",
+        "text": "\u0007ZAdd Chaos' costume to your selection."
+      },
+      {
+        "index": 171,
+        "entry_addr": "0x005550CC",
+        "string_addr": "0x00558530",
+        "text": "\u0007ZBesides golfing, his passion lies in wrestling."
+      },
+      {
+        "index": 172,
+        "entry_addr": "0x005550D0",
+        "string_addr": "0x00558570",
+        "text": "\u0007ZAdd Regis' costume to your selection."
+      },
+      {
+        "index": 173,
+        "entry_addr": "0x005550D4",
+        "string_addr": "0x005585A0",
+        "text": "\u0007ZRegis' favorite silk PJs and doggie slippers."
+      },
+      {
+        "index": 174,
+        "entry_addr": "0x005550D8",
+        "string_addr": "0x005585D0",
+        "text": "\u0007ZAdd Maya's costume to your selection."
+      },
+      {
+        "index": 175,
+        "entry_addr": "0x005550DC",
+        "string_addr": "0x00558600",
+        "text": "\u0007ZThis chick is ready to take over the world."
+      },
+      {
+        "index": 176,
+        "entry_addr": "0x005550E0",
+        "string_addr": "0x00558630",
+        "text": "\u0007ZAdd Falcon's costume to your selection."
+      },
+      {
+        "index": 177,
+        "entry_addr": "0x005550E4",
+        "string_addr": "0x00558660",
+        "text": "\u0007ZThe theme of his costume is Turn of the Century."
+      },
+      {
+        "index": 178,
+        "entry_addr": "0x005550E8",
+        "string_addr": "0x005586A0",
+        "text": "\u0007ZAdd Renee's costume to your selection."
+      },
+      {
+        "index": 179,
+        "entry_addr": "0x005550EC",
+        "string_addr": "0x005586D0",
+        "text": "\u0007ZShe keeps busy in her lab coat during the week."
+      },
+      {
+        "index": 180,
+        "entry_addr": "0x005550F0",
+        "string_addr": "0x00558710",
+        "text": "\u0007ZAdd Z's true self to your selection."
+      },
+      {
+        "index": 181,
+        "entry_addr": "0x005550F4",
+        "string_addr": "0x00558740",
+        "text": "\u0007ZHe's a cyborg created by a mysterious scientist!"
+      },
+      {
+        "index": 182,
+        "entry_addr": "0x005550F8",
+        "string_addr": "0x00558780",
+        "text": "\u0007ZAdd Mel's costume to your selection."
+      },
+      {
+        "index": 183,
+        "entry_addr": "0x005550FC",
+        "string_addr": "0x005587B0",
+        "text": "\u0007ZMel loves animals as much as golf."
+      },
+      {
+        "index": 184,
+        "entry_addr": "0x00555100",
+        "string_addr": "0x005587E0",
+        "text": "\u0007ZAdd Allan's costume to your selection."
+      },
+      {
+        "index": 185,
+        "entry_addr": "0x00555104",
+        "string_addr": "0x00558810",
+        "text": "\u0007ZHe loves to play company baseball."
+      },
+      {
+        "index": 186,
+        "entry_addr": "0x00555108",
+        "string_addr": "0x00558840",
+        "text": "\u0007ZAdd Tiffany's costume to your selection."
+      },
+      {
+        "index": 187,
+        "entry_addr": "0x0055510C",
+        "string_addr": "0x00558870",
+        "text": "\u0007ZShe loves to perform on stage with this outfit."
+      },
+      {
+        "index": 188,
+        "entry_addr": "0x00555110",
+        "string_addr": "0x005588B0",
+        "text": "\u0007ZAdd Kamala's costume to your selection."
+      },
+      {
+        "index": 189,
+        "entry_addr": "0x00555114",
+        "string_addr": "0x005588E0",
+        "text": "\u0007ZKamala used to be a flight attendant."
+      },
+      {
+        "index": 190,
+        "entry_addr": "0x00555118",
+        "string_addr": "0x00558910",
+        "text": "\u0007ZAdd Toni's costume to your selection."
+      },
+      {
+        "index": 191,
+        "entry_addr": "0x0055511C",
+        "string_addr": "0x00558940",
+        "text": "\u0007ZToni loves to lounge on the weekends in his jumpsuit."
+      },
+      {
+        "index": 192,
+        "entry_addr": "0x00555120",
+        "string_addr": "0x00558980",
+        "text": "\u0007ZAdd T-Bone's costume to your selection."
+      },
+      {
+        "index": 193,
+        "entry_addr": "0x00555124",
+        "string_addr": "0x005589B0",
+        "text": "\u0007ZHe loves his pin-striped suits."
+      },
+      {
+        "index": 194,
+        "entry_addr": "0x00555128",
+        "string_addr": "0x005589E0",
+        "text": "\u0007ZAdd Lin's costume to your selection."
+      },
+      {
+        "index": 195,
+        "entry_addr": "0x0055512C",
+        "string_addr": "0x00558A10",
+        "text": "\u0007ZThe theme of this costume is Chinese attire."
+      },
+      {
+        "index": 196,
+        "entry_addr": "0x00555130",
+        "string_addr": "0x00558A40",
+        "text": "\u0007ZAdd Louise's costume to your selection."
+      },
+      {
+        "index": 197,
+        "entry_addr": "0x00555134",
+        "string_addr": "0x00558A70",
+        "text": "\u0007ZLouise loves to Bingo in her party outfit."
+      },
+      {
+        "index": 198,
+        "entry_addr": "0x00555138",
+        "string_addr": "0x00558AA0",
+        "text": "\u0007ZAdd Zeus's costume to your selection."
+      },
+      {
+        "index": 199,
+        "entry_addr": "0x0055513C",
+        "string_addr": "0x00558AD0",
+        "text": "\u0007ZWant to learn some judo tricks?"
+      },
+      {
+        "index": 200,
+        "entry_addr": "0x00555140",
+        "string_addr": "0x00558B00",
+        "text": "\u0007ZAdd Hubert's costume to your selection."
+      },
+      {
+        "index": 201,
+        "entry_addr": "0x00555144",
+        "string_addr": "0x00558B30",
+        "text": "\u0007ZHe has his own style like none other."
+      },
+      {
+        "index": 202,
+        "entry_addr": "0x00555148",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 203,
+        "entry_addr": "0x0055514C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 204,
+        "entry_addr": "0x00555150",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 205,
+        "entry_addr": "0x00555154",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 206,
+        "entry_addr": "0x00555158",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 207,
+        "entry_addr": "0x0055515C",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 208,
+        "entry_addr": "0x00555160",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 209,
+        "entry_addr": "0x00555164",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 210,
+        "entry_addr": "0x00555168",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 211,
+        "entry_addr": "0x0055516C",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 212,
+        "entry_addr": "0x00555170",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 213,
+        "entry_addr": "0x00555174",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 214,
+        "entry_addr": "0x00555178",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 215,
+        "entry_addr": "0x0055517C",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 216,
+        "entry_addr": "0x00555180",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 217,
+        "entry_addr": "0x00555184",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 218,
+        "entry_addr": "0x00555188",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 219,
+        "entry_addr": "0x0055518C",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 220,
+        "entry_addr": "0x00555190",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 221,
+        "entry_addr": "0x00555194",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 222,
+        "entry_addr": "0x00555198",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 223,
+        "entry_addr": "0x0055519C",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 224,
+        "entry_addr": "0x005551A0",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 225,
+        "entry_addr": "0x005551A4",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 226,
+        "entry_addr": "0x005551A8",
+        "string_addr": "0x00558B60",
+        "text": "\u0007ZA mysterious capsule made of metal."
+      },
+      {
+        "index": 227,
+        "entry_addr": "0x005551AC",
+        "string_addr": "0x00558B90",
+        "text": "\u0007ZOpen this and see what appears on the course..."
+      },
+      {
+        "index": 228,
+        "entry_addr": "0x005551B0",
+        "string_addr": "0x00558BD0",
+        "text": "\u0007ZAdditional wallpapers 6-15."
+      },
+      {
+        "index": 229,
+        "entry_addr": "0x005551B4",
+        "string_addr": "0x00558BF0",
+        "text": "\u0007ZSelect using Options Menu."
+      },
+      {
+        "index": 230,
+        "entry_addr": "0x005551B8",
+        "string_addr": "0x00558C10",
+        "text": "\u0007ZAdditional wallpapers 16-28."
+      },
+      {
+        "index": 231,
+        "entry_addr": "0x005551BC",
+        "string_addr": "0x00558BF0",
+        "text": "\u0007ZSelect using Options Menu."
+      },
+      {
+        "index": 232,
+        "entry_addr": "0x005551C0",
+        "string_addr": "0x00558C30",
+        "text": "\u0007ZCD of HSGF! Music."
+      },
+      {
+        "index": 233,
+        "entry_addr": "0x005551C4",
+        "string_addr": "0x00558C50",
+        "text": "\u0007ZTo listen, go to Options Screen."
+      },
+      {
+        "index": 234,
+        "entry_addr": "0x005551C8",
+        "string_addr": "0x00558C80",
+        "text": "\u0007ZCD of HSGF! character voices."
+      },
+      {
+        "index": 235,
+        "entry_addr": "0x005551CC",
+        "string_addr": "0x00558C50",
+        "text": "\u0007ZTo listen, go to Options Screen."
+      },
+      {
+        "index": 236,
+        "entry_addr": "0x005551D0",
+        "string_addr": "0x00558CA0",
+        "text": "\u0007ZSpecial rules such as, \"Sand Trap +2\" can be applied"
+      },
+      {
+        "index": 237,
+        "entry_addr": "0x005551D4",
+        "string_addr": "0x00558CE0",
+        "text": "\u0007Zin Multi-Play."
+      },
+      {
+        "index": 238,
+        "entry_addr": "0x005551D8",
+        "string_addr": "0x00558D00",
+        "text": "\u0007ZPress the L2 button or R2 button to change to jeers."
+      },
+      {
+        "index": 239,
+        "entry_addr": "0x005551DC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 240,
+        "entry_addr": "0x005551E0",
+        "string_addr": "0x00558D40",
+        "text": "\u0007ZWhen emitting a jeer, move the right or left analog"
+      },
+      {
+        "index": 241,
+        "entry_addr": "0x005551E4",
+        "string_addr": "0x00558D80",
+        "text": "\u0007Zstick up and down to adjust the tone of voice."
+      },
+      {
+        "index": 242,
+        "entry_addr": "0x005551E8",
+        "string_addr": "0x00558DC0",
+        "text": "\u0007ZDisplay grids around the cursor when the cursor is"
+      },
+      {
+        "index": 243,
+        "entry_addr": "0x005551EC",
+        "string_addr": "0x00558E00",
+        "text": "\u0007Zat dropping point."
+      },
+      {
+        "index": 244,
+        "entry_addr": "0x005551F0",
+        "string_addr": "0x00558E20",
+        "text": "\u0007ZIncrease maximum number of supershots allowed in"
+      },
+      {
+        "index": 245,
+        "entry_addr": "0x005551F4",
+        "string_addr": "0x00558E58",
+        "text": "\u0007ZReplay."
+      },
+      {
+        "index": 246,
+        "entry_addr": "0x005551F8",
+        "string_addr": "0x00558E70",
+        "text": "\u0007ZIncrease replay camera angle by one."
+      },
+      {
+        "index": 247,
+        "entry_addr": "0x005551FC",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 248,
+        "entry_addr": "0x00555200",
+        "string_addr": "0x00558E70",
+        "text": "\u0007ZIncrease replay camera angle by one."
+      },
+      {
+        "index": 249,
+        "entry_addr": "0x00555204",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 250,
+        "entry_addr": "0x00555208",
+        "string_addr": "0x00558E70",
+        "text": "\u0007ZIncrease replay camera angle by one."
+      },
+      {
+        "index": 251,
+        "entry_addr": "0x0055520C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 252,
+        "entry_addr": "0x00555210",
+        "string_addr": "0x00558EA0",
+        "text": "\u0007ZIncrease victory pose camera angle by one."
+      },
+      {
+        "index": 253,
+        "entry_addr": "0x00555214",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 254,
+        "entry_addr": "0x00555218",
+        "string_addr": "0x00558ED0",
+        "text": "\u0007ZIncrease setup camera angle by one."
+      },
+      {
+        "index": 255,
+        "entry_addr": "0x0055521C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 256,
+        "entry_addr": "0x00555220",
+        "string_addr": "0x00558F00",
+        "text": "\u0007ZFind out hidden moves from this scroll."
+      },
+      {
+        "index": 257,
+        "entry_addr": "0x00555224",
+        "string_addr": "0x00558F30",
+        "text": "\u0007ZView this Hot Tip on your Items Screen."
+      },
+      {
+        "index": 258,
+        "entry_addr": "0x00555228",
+        "string_addr": "0x00558F00",
+        "text": "\u0007ZFind out hidden moves from this scroll."
+      },
+      {
+        "index": 259,
+        "entry_addr": "0x0055522C",
+        "string_addr": "0x00558F30",
+        "text": "\u0007ZView this Hot Tip on your Items Screen."
+      },
+      {
+        "index": 260,
+        "entry_addr": "0x00555230",
+        "string_addr": "0x00558F00",
+        "text": "\u0007ZFind out hidden moves from this scroll."
+      },
+      {
+        "index": 261,
+        "entry_addr": "0x00555234",
+        "string_addr": "0x00558F30",
+        "text": "\u0007ZView this Hot Tip on your Items Screen."
+      },
+      {
+        "index": 262,
+        "entry_addr": "0x00555238",
+        "string_addr": "0x00558F00",
+        "text": "\u0007ZFind out hidden moves from this scroll."
+      },
+      {
+        "index": 263,
+        "entry_addr": "0x0055523C",
+        "string_addr": "0x00558F30",
+        "text": "\u0007ZView this Hot Tip on your Items Screen."
+      },
+      {
+        "index": 264,
+        "entry_addr": "0x00555240",
+        "string_addr": "0x00558F00",
+        "text": "\u0007ZFind out hidden moves from this scroll."
+      },
+      {
+        "index": 265,
+        "entry_addr": "0x00555244",
+        "string_addr": "0x00558F30",
+        "text": "\u0007ZView this Hot Tip on your Items Screen."
+      },
+      {
+        "index": 266,
+        "entry_addr": "0x00555248",
+        "string_addr": "0x00558F60",
+        "text": "\u0007ZPhoebe will appear in the Character Menu."
+      },
+      {
+        "index": 267,
+        "entry_addr": "0x0055524C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 268,
+        "entry_addr": "0x00555250",
+        "string_addr": "0x00558F90",
+        "text": "\u0007ZBrad will appear in the Character Menu."
+      },
+      {
+        "index": 269,
+        "entry_addr": "0x00555254",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 270,
+        "entry_addr": "0x00555258",
+        "string_addr": "0x00558FC0",
+        "text": "\u0007ZRenee will appear in the Character Menu."
+      },
+      {
+        "index": 271,
+        "entry_addr": "0x0055525C",
+        "string_addr": "0x00556C58",
+        "text": "\u0007Z"
+      },
+      {
+        "index": 272,
+        "entry_addr": "0x00555260",
+        "string_addr": "0x00558FF0",
+        "text": "\u0007ZThe character chosen will play for you in VS Mode."
+      },
+      {
+        "index": 273,
+        "entry_addr": "0x00555264",
+        "string_addr": "0x00559030",
+        "text": "\u0007ZNumber of coupons will determine character strength."
+      },
+      {
+        "index": 274,
+        "entry_addr": "0x00555268",
+        "string_addr": "0x00559070",
+        "text": "\u0007ZA-class item gone through quality inspection."
+      },
+      {
+        "index": 275,
+        "entry_addr": "0x0055526C",
+        "string_addr": "0x005590A0",
+        "text": "\u0007ZEnables longer distance than a B-class item."
+      },
+      {
+        "index": 276,
+        "entry_addr": "0x00555270",
+        "string_addr": "0x00559070",
+        "text": "\u0007ZA-class item gone through quality inspection."
+      },
+      {
+        "index": 277,
+        "entry_addr": "0x00555274",
+        "string_addr": "0x005590D0",
+        "text": "\u0007ZMore precise than a B-class item."
+      },
+      {
+        "index": 278,
+        "entry_addr": "0x00555278",
+        "string_addr": "0x00559070",
+        "text": "\u0007ZA-class item gone through quality inspection."
+      },
+      {
+        "index": 279,
+        "entry_addr": "0x0055527C",
+        "string_addr": "0x00559100",
+        "text": "\u0007ZThe spin this club shows is pure art."
+      },
+      {
+        "index": 280,
+        "entry_addr": "0x00555280",
+        "string_addr": "0x00559070",
+        "text": "\u0007ZA-class item gone through quality inspection."
+      },
+      {
+        "index": 281,
+        "entry_addr": "0x00555284",
+        "string_addr": "0x00559130",
+        "text": "\u0007ZPerfection pushes golfers to the limits."
+      },
+      {
+        "index": 282,
+        "entry_addr": "0x00555288",
+        "string_addr": "0x00559070",
+        "text": "\u0007ZA-class item gone through quality inspection."
+      },
+      {
+        "index": 283,
+        "entry_addr": "0x0055528C",
+        "string_addr": "0x00559160",
+        "text": "\u0007ZAdditional head polishing achieves extra distance."
+      },
+      {
+        "index": 284,
+        "entry_addr": "0x00555290",
+        "string_addr": "0x005591A0",
+        "text": "\u0007ZMasterpiece that was born out of production."
+      },
+      {
+        "index": 285,
+        "entry_addr": "0x00555294",
+        "string_addr": "0x005591D0",
+        "text": "\u0007ZStaggering distance is achieved with this item."
+      },
+      {
+        "index": 286,
+        "entry_addr": "0x00555298",
+        "string_addr": "0x005591A0",
+        "text": "\u0007ZMasterpiece that was born out of production."
+      },
+      {
+        "index": 287,
+        "entry_addr": "0x0055529C",
+        "string_addr": "0x00559210",
+        "text": "\u0007ZEnables shots as difficult as threading a needle."
+      },
+      {
+        "index": 288,
+        "entry_addr": "0x005552A0",
+        "string_addr": "0x005591A0",
+        "text": "\u0007ZMasterpiece that was born out of production."
+      },
+      {
+        "index": 289,
+        "entry_addr": "0x005552A4",
+        "string_addr": "0x00559250",
+        "text": "\u0007ZGives off more spin than the designer ever intended."
+      },
+      {
+        "index": 290,
+        "entry_addr": "0x005552A8",
+        "string_addr": "0x005591A0",
+        "text": "\u0007ZMasterpiece that was born out of production."
+      },
+      {
+        "index": 291,
+        "entry_addr": "0x005552AC",
+        "string_addr": "0x00559290",
+        "text": "\u0007ZWitness the true performance of an Infinity Club."
+      },
+      {
+        "index": 292,
+        "entry_addr": "0x005552B0",
+        "string_addr": "0x005591A0",
+        "text": "\u0007ZMasterpiece that was born out of production."
+      },
+      {
+        "index": 293,
+        "entry_addr": "0x005552B4",
+        "string_addr": "0x005592D0",
+        "text": "\u0007ZThe craftsman's touch enables shocking distance."
+      },
+      {
+        "index": 294,
+        "entry_addr": "0x005552B8",
+        "string_addr": "0x00559310",
+        "text": "\u0007ZA wild bird with beautiful red wings."
+      },
+      {
+        "index": 295,
+        "entry_addr": "0x005552BC",
+        "string_addr": "0x00559340",
+        "text": "\u0007ZOccasionally seen at Blue Lagoon C.C."
+      },
+      {
+        "index": 296,
+        "entry_addr": "0x005552C0",
+        "string_addr": "0x00559370",
+        "text": "\u0007ZMysterious grass with animal-like behavior."
+      },
+      {
+        "index": 297,
+        "entry_addr": "0x005552C4",
+        "string_addr": "0x005593A0",
+        "text": "\u0007ZOccasionally seen at Western Valley C.C."
+      },
+      {
+        "index": 298,
+        "entry_addr": "0x005552C8",
+        "string_addr": "0x005593D0",
+        "text": "\u0007ZLargest freshwater fish in the world."
+      },
+      {
+        "index": 299,
+        "entry_addr": "0x005552CC",
+        "string_addr": "0x00559400",
+        "text": "\u0007ZOccasionally seen at Wild Green C.C."
+      }
+    ]
+  }
+}

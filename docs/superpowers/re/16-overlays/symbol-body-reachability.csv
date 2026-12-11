@@ -1,0 +1,26 @@
+binary,address,size,name,decompile_refs,pointer_refs,switch_targets,reachability,evidence
+GAME,0x00549440,68,game_FUN_00549440,1,0,0,referenced-static,FUN_00549220_00549220.c:20
+GAME,0x005A2710,228,game_FUN_005a2710,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005ABAB0,108,game_FUN_005abab0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005ADF40,360,game_FUN_005adf40,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005AFD50,376,game_FUN_005afd50,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B18A0,92,game_FUN_005b18a0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B4E90,68,game_FUN_005b4e90,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B78E0,320,game_FUN_005b78e0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B7A30,184,game_FUN_005b7a30,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B9060,416,game_FUN_005b9060,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005B9DF0,92,game_FUN_005b9df0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BA090,100,game_FUN_005ba090,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BA840,80,game_FUN_005ba840,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BC470,124,game_FUN_005bc470,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BEDF0,128,game_FUN_005bedf0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BF580,240,game_FUN_005bf580,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005BF680,128,game_FUN_005bf680,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005C04F0,128,game_FUN_005c04f0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x005C8400,96,game_FUN_005c8400,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x006079B0,112,game_FUN_006079b0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x00613C10,104,game_FUN_00613c10,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x006193D0,96,game_FUN_006193d0,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found
+GAME,0x0061ABA0,196,game_FUN_0061aba0,0,0,1,referenced-static,native/BUILD.md switch table 0x006C7750
+GAME,0x00628420,144,game_FUN_00628420,1,0,0,referenced-static,FUN_0057edb0_0057EDB0.c:49
+GAME,0x0063FB30,96,game_FUN_0063fb30,0,0,0,symbol-map-only-unresolved,symbol map only; no direct jal/pointer/decompile reference found

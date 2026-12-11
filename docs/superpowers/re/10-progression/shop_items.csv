@@ -1,0 +1,60 @@
+item_id,name,category,password,afgsha,detail_owner
+0,Mini-golf 2,mini-golf,RVMIRU,set to 4,06-shop-items
+1,Phoebe's costume,character-costume,GJBCHY,set to 4,06-shop-items
+2,Mike's costume,character-costume,YKCFEZ,set to 4,06-shop-items
+3,Emma's costume,character-costume,,set to 4,06-shop-items
+4,Sam's costume,character-costume,,set to 4,06-shop-items
+5,Misaki's costume,character-costume,,set to 4,06-shop-items
+6,Brad's costume,character-costume,,set to 4,06-shop-items
+7,Chaos' costume,character-costume,,set to 4,06-shop-items
+8,Regis' costume,character-costume,,set to 4,06-shop-items
+9,Maya's costume,character-costume,,set to 4,06-shop-items
+10,Falcon's costume,character-costume,,set to 4,06-shop-items
+11,Renee's costume,character-costume,,set to 4,06-shop-items
+12,Z's costume,character-costume,,set to 4,06-shop-items
+13,Mel's costume,character-costume,ARFLCR,set to 4,06-shop-items
+14,Allan's costume,character-costume,,set to 4,06-shop-items
+15,Tiffany's costume,character-costume,,set to 4,06-shop-items
+16,Kamala's costume,character-costume,,set to 4,06-shop-items
+17,Toni's costume,character-costume,,set to 4,06-shop-items
+18,T-Bone's costume,character-costume,,set to 4,06-shop-items
+19,Lin's costume,character-costume,BBLSKQ,set to 4,06-shop-items
+20,Louise's costume,character-costume,,set to 4,06-shop-items
+21,Zeus' costume,character-costume,,set to 4,06-shop-items
+22,Hubert's costume,character-costume,,set to 4,06-shop-items
+23,Ratchet's costume,character-costume,,set to 4,06-shop-items
+24,Jak's costume,character-costume,,set to 4,06-shop-items
+25,Capsule 01,capsule,WXAFSJ,set to 4,06-shop-items
+26,Capsule 02,capsule,OEINLK,set to 4,06-shop-items
+27,Capsule 03,capsule,WFKVTG,set to 4,06-shop-items
+28,Capsule 04,capsule,FCAVDO,set to 4,06-shop-items
+29,Capsule 05,capsule,YYPOKK,set to 4,06-shop-items
+30,Capsule 06,capsule,GDQDOF,set to 4,06-shop-items
+31,Capsule 07,capsule,HHXKPV,set to 4,06-shop-items
+32,Capsule 08,capsule,UOKXPS,set to 4,06-shop-items
+33,Capsule 09,capsule,LMIRYD,set to 4,06-shop-items
+34,Capsule 10,capsule,MJLJEQ,set to 4,06-shop-items
+35,Capsule 11,capsule,MHNCQI,set to 4,06-shop-items
+36,Wallpaper Set 1,wallpaper,,set to 4,06-shop-items
+37,Wallpaper Set 2,wallpaper,RODDHQ,set to 4,06-shop-items
+38,HSG CD/Music,hsg-cd,PAJXLI,set to 4,06-shop-items
+39,HSG CD/Voice,hsg-cd,UITUGF,set to 4,06-shop-items
+40,HSG Rules,hsg-cd,FKDHDS,set to 4,06-shop-items
+41,Hecklets,hsg-cd,DIXWFE,set to 4,06-shop-items
+42,Voice Changer,hsg-cd,KVQVKQ,set to 4,06-shop-items
+43,Landing Grid,hsg-cd,MQTIMV,set to 4,06-shop-items
+44,Extra Video,extra-video,DPYHIU,set to 4,06-shop-items
+45,Replay Cam A,camera,PVJEMF,set to 4,06-shop-items
+46,Replay Cam B,camera,EKENCR,set to 4,06-shop-items
+47,Replay Cam C,camera,ZUHHAC,set to 4,06-shop-items
+48,Extra Pose Cam,camera,UEROOK,set to 4,06-shop-items
+49,Extra Swing Cam,camera,RJIFQS,set to 4,06-shop-items
+50,Hot Tip 1,hot-tip,,set to 4,06-shop-items
+51,Hot Tip 2,hot-tip,,set to 4,06-shop-items
+52,Hot Tip 3,hot-tip,,set to 4,06-shop-items
+53,Hot Tip 4,hot-tip,,set to 4,06-shop-items
+54,Hot Tip 5,hot-tip,,set to 4,06-shop-items
+55,Menu Character Phoebe,menu-character,LWVLCB,set to 4,06-shop-items
+56,Menu Character Brad,menu-character,ZKJSIO,set to 4,06-shop-items
+57,Menu Character Renee,menu-character,AVIQXS,set to 4,06-shop-items
+58,Pinch-hit Coupon,pinch-hit,,"special: waits for FUN_002E4EE0==0, not set to 4",06-shop-items

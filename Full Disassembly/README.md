@@ -6,16 +6,15 @@
 **Boot ELF:** `SCUS_974.01` (1,020,528 bytes, ELF32 MIPS, entry `0x00100008`)  
 **Disassembly Tool:** Ghidra 12.1.4 with R5900 (PS2 Emotion Engine) processor support  
 **Disassembly Date:** October 22, 2026  
-**Output Folder:** `Full Disassembley/`
+**Output Folder:** `Full Disassembly/`
 
 ---
 
 ## Folder Structure
 
 ```
-Full Disassembley/
+Full Disassembly/
 ├── README.md                                          # This file
-├── 00-workflow/                                       # Workflow scripts and notes
 ├── 01-iso-extraction/                                 # All files extracted from the ISO
 ├── 02-boot-SCUS_974.01/                               # Boot ELF disassembly
 ├── 03-gui-NTGUI2.ELF/                                 # GUI ELF disassembly
@@ -32,25 +31,25 @@ Full Disassembley/
 - `SYSTEM.CNF` — Boot configuration (`BOOT2 = cdrom0:\SCUS_974.01;1`)
 - `ZZBIN/` — Six game overlays: SYSTEM, GAME, MENU, MOVIE, OFFMN, ONMN
 - `SND/` — All sound/music assets
-- `MOT/`, `TEX/`, and other game data directories
+- `CRS/`, `PC/`, `MENU/`, `RESULT/`, `MODULES/` and the rest of the game data directories
 - `manifest.json` — SHA-256 hashes for every extracted file
 
 **02-boot-SCUS_974.01/** — Boot ELF disassembly results:
 - `disassembly.txt` — Full Ghidra disassembly (5.3 MB)
-- `functions.csv` — Function name/address map
+- `functions.csv` — Function name/address map (2,828 data rows)
 - `overlay-references.txt` — Cross-references to overlays
 - `selected-decompiled.c` — Selected C decompilations
 
-**03-gui-NTGUI2.ELF/** — GUI ELF disassembly results:
-- `disassembly.txt` — Full Ghidra disassembly (4.1 MB)
-- `functions.csv` — 3,012 functions exported
-- `overlay-references.txt`
-- `selected-decompiled.c`
+**03-gui-NTGUI2.ELF/** — GUI ELF disassembly results (the Ghidra exports live in `ghidra-ntgui/`):
+- `ghidra-ntgui/disassembly.txt` — Full Ghidra disassembly (4.1 MB)
+- `ghidra-ntgui/functions.csv` — 3,007 function rows exported (3,012 decompiled `.c` files in `decompiled-all/`)
+- `ghidra-ntgui/overlay-references.txt` (0 bytes)
+- `ghidra-ntgui/selected-decompiled.c` (0 bytes)
 
 **04-overlays/** — Per-overlay directories, each containing:
 - The raw `.BIN` binary copied from the ISO
 - Analysis ELF files where available (SYSTEM-deep, SYSTEM-callbacks, etc.)
-- Ghidra project output directories
+- PS2Recomp output directories (`register_functions.cpp`, `ps2_recompiled_functions.h`, `ps2_recompiled_stubs.h`)
 
 **05-symbols-labels/** — Shared analysis artifacts:
 - `sdk-labels.csv` — PS2 SDK function labels used for symbol recovery
@@ -70,19 +69,19 @@ Full Disassembley/
 
 ## Full Decompilation Summary
 
-Every function in every binary has been decompiled to C source code. **Zero failures across all 15,091 functions.**
+Every function in every binary has been decompiled to C source code: **15,090 of 15,091 succeeded.** One SYSTEM function (`FUN_002eb560` at `0x002EB560`) is marked FAILED in `04-overlays/SYSTEM/decompile-index.csv`.
 
 | Binary | Size | Functions | Decompiled C Files | Status |
 |--------|------|-----------|-------------------|--------|
 | SCUS_974.01 (boot) | 1,020,528 bytes | 2,812 | 2,812 `.c` files | **100% decompiled** |
 | NTGUI2.ELF (GUI) | 2,338,608 bytes | 3,012 | 3,012 `.c` files | **100% decompiled** |
-| SYSTEM.BIN | 1,308,416 bytes | 4,667 | 4,667 `.c` files | **100% decompiled** |
+| SYSTEM.BIN | 1,308,416 bytes | 4,667 | 4,667 `.c` files | **4,666 / 4,667 (1 FAILED)** |
 | GAME.BIN | 1,636,608 bytes | 1,751 | 1,751 `.c` files | **100% decompiled** |
 | MENU.BIN | 140,800 bytes | 185 | 185 `.c` files | **100% decompiled** |
 | MOVIE.BIN | 83,968 bytes | 222 | 222 `.c` files | **100% decompiled** |
 | OFFMN.BIN | 401,152 bytes | 344 | 344 `.c` files | **100% decompiled** |
 | ONMN.BIN | 845,312 bytes | 2,098 | 2,098 `.c` files | **100% decompiled** |
-| **TOTAL** | **7,473,216 bytes** | **15,091** | **15,091 `.c` files** | **100% decompiled** |
+| **TOTAL** | **7,775,392 bytes** | **15,091** | **15,091 `.c` files** | **15,090 / 15,091 (1 FAILED)** |
 
 ### Decompiled C Output Locations
 
@@ -114,53 +113,45 @@ Each `.c` file contains the full Ghidra decompilation output for that function, 
 
 ## Existing Project Context
 
-The disassembly work is part of a larger native PC port effort (`HotShotsRemasterd`). The source workspace is at:
-
-```
-<workspace>\
-```
-
-Key project status (from `outputs/HotShotsRemastered/README.md`):
-
-- **Build:** 455/455 tests pass in `ps2x_tests.exe`
-- **Boot:** CD search packet resolved, movie file `A/HANZ.PSS` found via retail CD search
-- **Movie:** IPU input FIFO, FDEC lookahead, signed branch fix applied; blocked at **VDEC opcode `0x30000000`**
-- **Graphics:** Startup text legible with diagnostic font; normal GS texture path missing TEX0 binding
-- **Remaining:** Title screen, menus, course loading, gameplay, 1080p rendering, 120 FPS
+The disassembly work is part of a larger native PC port effort (`HotShotsRemasterd`, SCUS-97401).
+Current build and run status is maintained in the root `README.md`,
+`port/outputs/HotShotsRemastered/native/BUILD.md` and `PERFORMANCE.md` rather than duplicated here
+(an older status block quoted here had gone stale). The `port/outputs/HotShotsRemastered/` tree
+holds the tracked workbench: the runtime patch, CMake wiring, tools, replay evidence and diagnostics.
 
 ---
 
 ## How to Re-Run Full Decompilation
 
-From the workspace directory (`<workspace>\`):
+From the workspace directory (`<workspace>\`) — the runner scripts live in `port/work/` (gitignored):
 
 ```powershell
 # Boot ELF (SCUS_974.01) — 2,812 functions
-python work\run_decompile_boot.py
+python port\work\run_decompile_boot.py
 
 # GUI ELF (NTGUI2.ELF) — 3,012 functions
-python work\run_decompile_ntgui.py
+python port\work\run_decompile_ntgui.py
 
 # SYSTEM overlay — 4,667 functions
-python work\run_decompile_system.py
+python port\work\run_decompile_system.py
 
 # GAME overlay — 1,751 functions
-python work\run_decompile_game.py
+python port\work\run_decompile_game.py
 
 # MENU overlay — 185 functions
-python work\run_decompile_menu.py
+python port\work\run_decompile_menu.py
 
 # MOVIE overlay — 222 functions
-python work\run_decompile_movie.py
+python port\work\run_decompile_movie.py
 
 # OFFMN overlay — 344 functions
-python work\run_decompile_offmn.py
+python port\work\run_decompile_offmn.py
 
 # ONMN overlay — 2,098 functions
-python work\run_decompile_onmn.py
+python port\work\run_decompile_onmn.py
 ```
 
-Each runner uses Ghidra headless with the `DecompileAll.java` post-script, which decompiles every function to an individual `.c` file with zero failures.
+Each runner uses Ghidra headless with the `DecompileAll.java` post-script, which decompiles every function to an individual `.c` file (one SYSTEM function failed; see the summary above).
 
 Ghidra headless invocation (Java directly):
 ```
@@ -186,4 +177,3 @@ java -Djava.system.class.loader=ghidra.GhidraClassLoader -Duser.home=<ghidra-hom
 - Overlay binaries (`ZZBIN\*.BIN`) use the `MWo3` magic header format with embedded load addresses.
 - The boot ELF (`SCUS_974.01`) has no original symbols — all function names recovered via Ghidra auto-analysis and SDK label matching.
 - Disassembly is organized by binary to keep outputs clean and navigable.
-

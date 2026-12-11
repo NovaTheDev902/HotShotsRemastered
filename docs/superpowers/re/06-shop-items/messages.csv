@@ -1,0 +1,554 @@
+table,index,text
+messages_0x555ee0,0,Return to title screen without saving?
+messages_0x555ee0,1,"No network adaptor (Ethernet/modem)
+(for PlayStation2) detected."
+messages_0x555ee0,2,"No memory card (PS2) found
+in the MEMORY CARD slot 1."
+messages_0x555ee0,3,"No memory card (PS2) found
+in the MEMORY CARD slot 2."
+messages_0x555ee0,4,Memory card (PS2) not formatted.
+messages_0x555ee0,5,"Your Network Configuration file
+is from another PlayStation2
+console and cannot be used."
+messages_0x555ee0,6,"Your Network Configuration file
+is corrupted."
+messages_0x555ee0,7,"Could not load
+Your Network Configuration file."
+messages_0x555ee0,8,"Authenticating DNAS data...
+Please wait.
+
+DNAS logotype is a trademark of
+Sony Computer Entertainment Inc."
+messages_0x555ee0,9,Connecting to internet...
+messages_0x555ee0,10,Connecting to universe server...
+messages_0x555ee0,11,Logging in to game server...
+messages_0x555ee0,12,Connecting to game server...
+messages_0x555ee0,13,"Auto saving user name and password...
+Please do not remove the memory card (PS2),
+the controller, or turn off/reset the console."
+messages_0x555ee0,14,Obtaining server info...
+messages_0x555ee0,15,Disconnecting...
+messages_0x555ee0,16,"Failed to connect to game server.(%d,%d,%d)"
+messages_0x555ee0,17,Failed to login to game server.
+messages_0x555ee0,18,Failed to login to game server.(%d)
+messages_0x555ee0,19,Account already exists.
+messages_0x555ee0,20,Failed to create account.(%d)
+messages_0x555ee0,21,"Failed to Autosave.
+Memory card (PS2) may have been removed."
+messages_0x555ee0,22,"Failed to connect to internet.(%d)
+(%s)"
+messages_0x555ee0,23,Failed to connect to universe.
+messages_0x555ee0,24,"Failed to connect to universe.(%d,%d,%d)"
+messages_0x555ee0,25,Failed to obtain server info.
+messages_0x555ee0,26,Network error.
+messages_0x555ee0,27,"DNAS Error (%d)
+"
+messages_0x555ee0,28,"Network Error (%d)
+"
+messages_0x555ee0,29,"Localization Error (%d,%d)"
+messages_0x555ee0,30,Disconnect from internet?
+messages_0x555ee0,31,View Rankings?
+messages_0x555ee0,32,Log off?
+messages_0x555ee0,33,No lobby found.
+messages_0x555ee0,34,Disconnecting...
+messages_0x555ee0,35,"Network error. Disconnecting...
+Please wait."
+messages_0x555ee0,36,Cannot enter lobby.(%d)
+messages_0x555ee0,37,"Cannot enter lobby.(%d)
+(%d,%d,%d)"
+messages_0x555ee0,38,No games found.
+messages_0x555ee0,39,Please wait.
+messages_0x555ee0,40,Leave lobby?
+messages_0x555ee0,41,Create new game?
+messages_0x555ee0,42,ERROR(Wrong password.)
+messages_0x555ee0,43,ERROR(Game is full.)
+messages_0x555ee0,44,ERROR(Cannot enter game.)
+messages_0x555ee0,45,ERROR(Same name already exists.)
+messages_0x555ee0,46,"ERROR(%d,%d,%d)"
+messages_0x555ee0,47,"Network error. Disconnecting...
+Please wait."
+messages_0x555ee0,48,Choose command.
+messages_0x555ee0,49,Go to character select?
+messages_0x555ee0,50,Exit game?
+messages_0x555ee0,51,Not enough participants.
+messages_0x555ee0,52,Host has left.
+messages_0x555ee0,53,Rules cannot be viewed due to error.
+messages_0x555ee0,54,Network error.
+messages_0x555ee0,55,Error.
+messages_0x555ee0,56,Rules cannot be viewed due to error.
+messages_0x555ee0,57,An unexpected error has occurred.
+messages_0x555ee0,58,Unable to allocate memory.
+messages_0x555ee0,59,Disconnecting from the Internet...
+messages_0x555ee0,60,"An authentication error has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,61,A unique ID error has been detected.
+messages_0x555ee0,62,Network connection has been aborted.
+messages_0x555ee0,63,Error in proxy setting.
+messages_0x555ee0,64,"Connection timed out.
+Please try connecting again at a later time."
+messages_0x555ee0,65,Connection to the DNAS server failed.
+messages_0x555ee0,66,"There was an error in the response
+from the DNS server.
+Please check your network configuration."
+messages_0x555ee0,67,"There was no response from the DNS server.
+Please check your network configuration."
+messages_0x555ee0,68,"There was an error in the response
+from the DNS server.
+Please check your network configuration."
+messages_0x555ee0,69,"There was an error in the response
+from the DNS server.
+Please check your network configuration."
+messages_0x555ee0,70,"There was a DNS error.
+Please check your network configuration."
+messages_0x555ee0,71,Connection to the DNAS server failed.
+messages_0x555ee0,72,"Connection timed out.
+Please try connecting again at a later time."
+messages_0x555ee0,73,Connection to the DNAS server failed.
+messages_0x555ee0,74,Connection to the DNAS server failed.
+messages_0x555ee0,75,Connection to the DNAS server failed.
+messages_0x555ee0,76,There was a connection error.
+messages_0x555ee0,77,There was a connection error.
+messages_0x555ee0,78,There was a connection error.
+messages_0x555ee0,79,There was a connection error.
+messages_0x555ee0,80,There was a connection error.
+messages_0x555ee0,81,Connection to the DNAS server failed.
+messages_0x555ee0,82,"A PlayStation2 hardware information error
+has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,83,"A PlayStation2 disc information error has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,84,"A PlayStation2 disc information error has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,85,"A PlayStation2 hardware information error
+has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,86,A upload error has occurred.
+messages_0x555ee0,87,A download error has occurred.
+messages_0x555ee0,88,"The network authentication server is busy.
+Please try again later."
+messages_0x555ee0,89,"The software title is not in service.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,90,"The software title is not in service.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,91,"The network authentication server is not in service.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,92,"Connection to the network authentication server
+has timed out.
+Please try again later."
+messages_0x555ee0,93,"A network authentication system error
+has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,94,"A network authentication system error
+has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,95,"A network authentication system error
+has occurred.
+Please write down the error code number,
+and contact SCEA at 1-866-466-5333 or
+via SCEA's website, www.us.playstation.com."
+messages_0x555ee0,96,Select Universe
+messages_0x555ee0,97,Information
+messages_0x555ee0,98,Policy
+messages_0x555ee0,99,System Message
+messages_0x555ee0,100,Now Loading
+messages_0x555ee0,101,ZUse Pinch-Hit Coupon.(You have %d of these.)
+messages_0x555ee0,102,ZSelect using C   button.
+messages_0x555ee0,103,Delete this Video data?
+messages_0x555ee0,104,"Checking memory card (8MB) (for PlayStation2).
+Please do not remove memory card (PS2)."
+messages_0x555ee0,105,"No memory card (8MB) (for PlayStation2) inserted
+in MEMORY CARD slot 1. At least 801KB is required
+to save your game data. Continue without saving?"
+messages_0x555ee0,106,"Not enough memory. To save your game data, insert
+a memory card (8MB) (for PlayStation2) with at
+least 801KB of free space. Continue without saving?"
+messages_0x555ee0,107,Switch in-game music
+messages_0x555ee0,108,ON/OFF.
+messages_0x555ee0,109,Sound effects will
+messages_0x555ee0,110,not change.
+messages_0x555ee0,111,Activate Gimme putts
+messages_0x555ee0,112,for bogey or worse.
+messages_0x555ee0,113,Cannot be used to
+messages_0x555ee0,114,improve status.
+messages_0x555ee0,115,Use this feature to
+messages_0x555ee0,116,turn the gallery
+messages_0x555ee0,117,display ON/OFF
+messages_0x555ee0,118,during tournaments.
+messages_0x555ee0,119,Change the guide
+messages_0x555ee0,120,character who appears
+messages_0x555ee0,121,on the menu screen.
+messages_0x555ee0,122,Change the menu
+messages_0x555ee0,123,wallpapers.
+messages_0x555ee0,124,View previously seen
+messages_0x555ee0,125,loading messages.
+messages_0x555ee0,126,Listen to the in-
+messages_0x555ee0,127,game music tracks.
+messages_0x555ee0,128,Open the voice
+messages_0x555ee0,129,section.
+messages_0x555ee0,130,Press
+messages_0x555ee0,131,to stop
+messages_0x555ee0,132,to play
+messages_0x555ee0,133,View previously seen
+messages_0x555ee0,134,movies.
+messages_0x555ee0,135,If you have a secret
+messages_0x555ee0,136,"password, enter it"
+messages_0x555ee0,137,here.
+messages_0x555ee0,138,Use to load Play
+messages_0x555ee0,139,Data from a memory
+messages_0x555ee0,140,card (PS2).
+messages_0x555ee0,141,Use to save Play
+messages_0x555ee0,142,Data to a memory
+messages_0x555ee0,143,card (PS2).
+messages_0x555ee0,144,The password entered is incorrect.
+messages_0x555ee0,145,"Since conditions are not fulfilled,
+a password is not received."
+messages_0x555ee0,146,"%s was
+displayed in the store."
+messages_0x555ee0,147,"%s(%s) was
+displayed in the store."
+messages_0x555ee0,148,"Caddie""%s"" was
+displayed in the store."
+messages_0x555ee0,149,"It became possible to confront
+all characters."
+messages_0x555ee0,150,The Tourney Stage was downed.
+messages_0x555ee0,151,"Price-reduction sale is
+carried out in a store."
+messages_0x555ee0,152,"The love to %s
+becomes deep."
+messages_0x555ee0,153,CWelcome to the shop!C
+messages_0x555ee0,154,CThank you!C
+messages_0x555ee0,155,CI'm sorryC
+messages_0x555ee0,156,COut of stock.C
+messages_0x555ee0,157,CSold out.C
+messages_0x555ee0,158,CInterested?C
+messages_0x555ee0,159,CSee you soon!C
+messages_0x555ee0,160,CC
+messages_0x555ee0,161,B%sC
+messages_0x555ee0,162,B%sC(You have %d)
+messages_0x555ee0,163,%s(%s)
+messages_0x555ee0,164,%s Ball
+messages_0x555ee0,165,%s(Caddie)
+messages_0x555ee0,166,ZDefeated in Normal Mode.
+messages_0x555ee0,167,ZYou can now use %s as your character.
+messages_0x555ee0,168,ZYou have defeated this character in Hard Mode.
+messages_0x555ee0,169,ZYou can now use %s in special outfit.
+messages_0x554e20,0,ZThis mode is for ]single player onlyZ.
+messages_0x554e20,1,ZGame results will \update player statusZ.
+messages_0x554e20,2,ZMultiplayer mode for ]1-4 playersZ.
+messages_0x554e20,3,ZGame results will \not affect player statusZ.
+messages_0x554e20,4,ZView player ]statusZ and good shot ]videosZ.
+messages_0x554e20,5,"ZAlso, see what ]itemsZ you have in your inventory."
+messages_0x554e20,6,ZPurchase various items using ]pointsZ obtained
+messages_0x554e20,7,Zthrough gameplay.
+messages_0x554e20,8,ZChange various game settings.
+messages_0x554e20,9,ZAlso [saveZ/YloadZ data.
+messages_0x554e20,10,ZTournament mode. Play 18 holes in a stroke game.
+messages_0x554e20,11,Z
+messages_0x554e20,12,ZBattle the top HSGF! characters in a 9-hole
+messages_0x554e20,13,Zintensive match.
+messages_0x554e20,14,ZPractice mode for overcoming your least favorite-
+messages_0x554e20,15,Zcourses. Play in Normal Mode or Putter Mode.
+messages_0x554e20,16,"ZIn the Mini Game mode, you can play either a par 3"
+messages_0x554e20,17,Zcourse or Mini-golf.
+messages_0x554e20,18,Z
+messages_0x554e20,19,Z
+messages_0x554e20,20,ZPlay for the lowest total strokes.
+messages_0x554e20,21,Z
+messages_0x554e20,22,ZA 2 player competition to win the most holes
+messages_0x554e20,23,Zin a match.
+messages_0x554e20,24,"ZIn the Mini Game mode, you can play either a par 3"
+messages_0x554e20,25,Zcourse or Mini-golf.
+messages_0x554e20,26,Z
+messages_0x554e20,27,Z
+messages_0x554e20,28,Z
+messages_0x554e20,29,Z
+messages_0x554e20,30,"ZView round results, character loyalty,"
+messages_0x554e20,31,"ZVS clear status, etc."
+messages_0x554e20,32,"ZUsing Replay, playback supershots taken in "
+messages_0x554e20,33,ZAuto / Manual modes.
+messages_0x554e20,34,ZSee what Items you have in your possession.
+messages_0x554e20,35,Z
+messages_0x554e20,36,Z
+messages_0x554e20,37,Z
+messages_0x554e20,38,Z
+messages_0x554e20,39,Z
+messages_0x554e20,40,ZBack to the title screen.
+messages_0x554e20,41,Z
+messages_0x554e20,42,"ZSelect Item using F   directional buttons,"
+messages_0x554e20,43,Zthen press C   to purchase.
+messages_0x554e20,44,ZYou already own this Item.
+messages_0x554e20,45,ZView Items to confirm.
+messages_0x554e20,46,ZYou do not have enough points to make this purchase.
+messages_0x554e20,47,Z
+messages_0x554e20,48,ZPurchase this Item?
+messages_0x554e20,49,Z
+messages_0x554e20,50,Z
+messages_0x554e20,51,Z
+messages_0x554e20,52,[This Item is not yet in stock.
+messages_0x554e20,53,ZIt will become available as the game progresses.
+messages_0x554e20,54,"ZSelect Item using F   directional buttons, then press C   to purchase."
+messages_0x554e20,55,"Z*In current debug version, press Start to increase money"
+messages_0x554e20,56,ZList of Clubs in your possession.
+messages_0x554e20,57,Z
+messages_0x554e20,58,ZList of Balls in your possession.
+messages_0x554e20,59,Z
+messages_0x554e20,60,ZList of Courses available for play.
+messages_0x554e20,61,Z
+messages_0x554e20,62,ZList of Caddies available for play.
+messages_0x554e20,63,Z
+messages_0x554e20,64,ZList of Costumes in your character's possession.
+messages_0x554e20,65,Z
+messages_0x554e20,66,ZList of Costumes in your character's possession.
+messages_0x554e20,67,Z
+messages_0x554e20,68,ZList of Capsules in your possession
+messages_0x554e20,69,Z
+messages_0x554e20,70,ZList of Other Items in your possession.
+messages_0x554e20,71,Z
+messages_0x554e20,72,ZList of Other Items in your possession.
+messages_0x554e20,73,Z
+messages_0x554e20,74,ZSatisfies a variety of needs regardless of skill.
+messages_0x554e20,75,ZA club with no weaknesses.
+messages_0x554e20,76,ZGreat for beginners.
+messages_0x554e20,77,"ZLacks distance, but has great impact."
+messages_0x554e20,78,ZPopular with long distance hitters.
+messages_0x554e20,79,ZThe resilient club material gives it great distance.
+messages_0x554e20,80,ZEmphasizes great control.
+messages_0x554e20,81,ZPerfect club for people with control problems.
+messages_0x554e20,82,ZImproves spin control.
+messages_0x554e20,83,"ZUse it correctly, and see some amazing spins."
+messages_0x554e20,84,ZCustom club that all players dream of.
+messages_0x554e20,85,ZIts delicate balance puts all other clubs to shame.
+messages_0x554e20,86,ZA hammer with the impact power of a swinging pendulum.
+messages_0x554e20,87,ZProvides great distance at the expense of precision.
+messages_0x554e20,88,ZFully automatic with the exception of power.
+messages_0x554e20,89,"ZEasy handling, great for beginners."
+messages_0x554e20,90,ZAll-purpose ball with standard performance.
+messages_0x554e20,91,ZReliable in any situation.
+messages_0x554e20,92,ZBall designed specifically for beginners.
+messages_0x554e20,93,ZLight and easy impact makes for fewer missed shots.
+messages_0x554e20,94,ZHigh elasticity material makes the drives long.
+messages_0x554e20,95,ZUse to get on the green in 2 strokes on Par 5 holes.
+messages_0x554e20,96,ZGreat for pinpointing your way on a narrow fairway.
+messages_0x554e20,97,ZIts high precision lets you place it where you want.
+messages_0x554e20,98,ZUse this when you want a reliable stop.
+messages_0x554e20,99,ZIts powerful spin is second to none.
+messages_0x554e20,100,ZHigh-tech ball that embodies the best technologies.
+messages_0x554e20,101,ZPossesses great balance of distance and spin.
+messages_0x554e20,102,ZFor dog-legs and stymies. 
+messages_0x554e20,103,ZIncreases sidespins.
+messages_0x554e20,104,ZA special ball that cuts down on erratic shots
+messages_0x554e20,105,Zwithout killing off sidespin.
+messages_0x554e20,106,ZCourse located by natural hot springs.
+messages_0x554e20,107,ZEasy course makes for fun play.
+messages_0x554e20,108,ZA resort course on the shores of Hawaii.
+messages_0x554e20,109,"ZWide fairways, but strong winds."
+messages_0x554e20,110,ZWild course on a desert mountain.
+messages_0x554e20,111,ZBe careful of the bare ground!
+messages_0x554e20,112,ZA classic course that holds many traditions.
+messages_0x554e20,113,ZBeware of the deep rough and sand traps.
+messages_0x554e20,114,"ZTop-ranked course in a thick forest. ""Forest of"
+messages_0x554e20,115,"ZTreachery"" is also known for its difficulty."
+messages_0x554e20,116,"ZLocated in the nature filled island of Hokkaido,"
+messages_0x554e20,117,ZJapan. Greens are difficult despite the spaciousness.
+messages_0x554e20,118,ZUltimate entertainment next to an amusement park.
+messages_0x554e20,119,ZWho can survive this tricky super-long course?
+messages_0x554e20,120,ZDeep in the jungle and not known by many.
+messages_0x554e20,121,ZCan you battle this bitter wilderness?
+messages_0x554e20,122,ZSet in the wildlands of China.
+messages_0x554e20,123,ZA captivating sight with 4000 years of history.
+messages_0x554e20,124,ZBuilt on an intricate topography of a small island.
+messages_0x554e20,125,ZMany undulations make play difficult.
+messages_0x554e20,126,ZTop-notch course at the foot of Mt. Fuji.
+messages_0x554e20,127,ZStage for the 22nd Fujisankei Ladies Classic.
+messages_0x554e20,128,ZPrestigious course in the Tokyo suburbs.
+messages_0x554e20,129,ZStage for the 31st Fujisankei Classic.
+messages_0x554e20,130,ZPar 3 course on the Sea of Japan cliffs. Don't take
+messages_0x554e20,131,Zit lightly just because it's a short course.
+messages_0x554e20,132,ZPractice your putting here.
+messages_0x554e20,133,ZBeginners course with Japanese motifs.
+messages_0x554e20,134,ZPractice your putting here. Advanced course with
+messages_0x554e20,135,Zmotifs from around the world added.
+messages_0x554e20,136,Z28-year old female nurse.
+messages_0x554e20,137,ZHer sexy voice and gentle manners attract many a fan.
+messages_0x554e20,138,ZYou can count on this big momma for great advice.
+messages_0x554e20,139,ZReturning favorite from Hot Shots 3.
+messages_0x554e20,140,Z7-year old who loves to help out as a caddie.
+messages_0x554e20,141,ZShe will give you sweet and honest advice.
+messages_0x554e20,142,Z50-year old pro with a trademark mustache.
+messages_0x554e20,143,ZThe man golfers can count on.
+messages_0x554e20,144,Z68-year old butler with a handlebar mustache.
+messages_0x554e20,145,ZGentleman manners bring maturity.
+messages_0x554e20,146,Z27-year old returning caddie from Hot Shots 3.
+messages_0x554e20,147,ZDon't let her costume distract you!
+messages_0x554e20,148,ZA 55-year old veteran sushi chef.
+messages_0x554e20,149,ZMight seem like a grouch but loves the game.
+messages_0x554e20,150,ZA 2-year old Boston Terrier caddie.
+messages_0x554e20,151,ZWanders the courses looking for a golf-loving master.
+messages_0x554e20,152,ZThe perfect robot side-kick for golfers looking to
+messages_0x554e20,153,Zget a technological edge over the competition!
+messages_0x554e20,154,ZProfessional side-kick and fur meister.
+messages_0x554e20,155,"ZLoves jokes, animals, and hair conditioner."
+messages_0x554e20,156,ZPractice your putting here. Advanced course with
+messages_0x554e20,157,Zmotifs from around the world added.
+messages_0x554e20,158,ZAdd Phoebe's costume to your selection.
+messages_0x554e20,159,ZPhoebe loves her Hawaiian print golf outfit.
+messages_0x554e20,160,ZAdd Mike's costume to your selection.
+messages_0x554e20,161,ZMike's favorite sport besides golf is snowboarding.
+messages_0x554e20,162,ZAdd Emma's costume to your selection.
+messages_0x554e20,163,ZAlways ready for some fun in the sun.
+messages_0x554e20,164,ZAdd Sam's costume to your selection.
+messages_0x554e20,165,ZA samurai must keep up his good figure.
+messages_0x554e20,166,ZAdd Misaki's costume to your selection.
+messages_0x554e20,167,ZShe is always ready for action in her Ninja outfit.
+messages_0x554e20,168,ZAdd Brad's costume to your selection.
+messages_0x554e20,169,ZBrad loves his ruffly prom tux.
+messages_0x554e20,170,ZAdd Chaos' costume to your selection.
+messages_0x554e20,171,"ZBesides golfing, his passion lies in wrestling."
+messages_0x554e20,172,ZAdd Regis' costume to your selection.
+messages_0x554e20,173,ZRegis' favorite silk PJs and doggie slippers.
+messages_0x554e20,174,ZAdd Maya's costume to your selection.
+messages_0x554e20,175,ZThis chick is ready to take over the world.
+messages_0x554e20,176,ZAdd Falcon's costume to your selection.
+messages_0x554e20,177,ZThe theme of his costume is Turn of the Century.
+messages_0x554e20,178,ZAdd Renee's costume to your selection.
+messages_0x554e20,179,ZShe keeps busy in her lab coat during the week.
+messages_0x554e20,180,ZAdd Z's true self to your selection.
+messages_0x554e20,181,ZHe's a cyborg created by a mysterious scientist!
+messages_0x554e20,182,ZAdd Mel's costume to your selection.
+messages_0x554e20,183,ZMel loves animals as much as golf.
+messages_0x554e20,184,ZAdd Allan's costume to your selection.
+messages_0x554e20,185,ZHe loves to play company baseball.
+messages_0x554e20,186,ZAdd Tiffany's costume to your selection.
+messages_0x554e20,187,ZShe loves to perform on stage with this outfit.
+messages_0x554e20,188,ZAdd Kamala's costume to your selection.
+messages_0x554e20,189,ZKamala used to be a flight attendant.
+messages_0x554e20,190,ZAdd Toni's costume to your selection.
+messages_0x554e20,191,ZToni loves to lounge on the weekends in his jumpsuit.
+messages_0x554e20,192,ZAdd T-Bone's costume to your selection.
+messages_0x554e20,193,ZHe loves his pin-striped suits.
+messages_0x554e20,194,ZAdd Lin's costume to your selection.
+messages_0x554e20,195,ZThe theme of this costume is Chinese attire.
+messages_0x554e20,196,ZAdd Louise's costume to your selection.
+messages_0x554e20,197,ZLouise loves to Bingo in her party outfit.
+messages_0x554e20,198,ZAdd Zeus's costume to your selection.
+messages_0x554e20,199,ZWant to learn some judo tricks?
+messages_0x554e20,200,ZAdd Hubert's costume to your selection.
+messages_0x554e20,201,ZHe has his own style like none other.
+messages_0x554e20,202,Z
+messages_0x554e20,203,Z
+messages_0x554e20,204,Z
+messages_0x554e20,205,Z
+messages_0x554e20,206,ZA mysterious capsule made of metal.
+messages_0x554e20,207,ZOpen this and see what appears on the course...
+messages_0x554e20,208,ZA mysterious capsule made of metal.
+messages_0x554e20,209,ZOpen this and see what appears on the course...
+messages_0x554e20,210,ZA mysterious capsule made of metal.
+messages_0x554e20,211,ZOpen this and see what appears on the course...
+messages_0x554e20,212,ZA mysterious capsule made of metal.
+messages_0x554e20,213,ZOpen this and see what appears on the course...
+messages_0x554e20,214,ZA mysterious capsule made of metal.
+messages_0x554e20,215,ZOpen this and see what appears on the course...
+messages_0x554e20,216,ZA mysterious capsule made of metal.
+messages_0x554e20,217,ZOpen this and see what appears on the course...
+messages_0x554e20,218,ZA mysterious capsule made of metal.
+messages_0x554e20,219,ZOpen this and see what appears on the course...
+messages_0x554e20,220,ZA mysterious capsule made of metal.
+messages_0x554e20,221,ZOpen this and see what appears on the course...
+messages_0x554e20,222,ZA mysterious capsule made of metal.
+messages_0x554e20,223,ZOpen this and see what appears on the course...
+messages_0x554e20,224,ZA mysterious capsule made of metal.
+messages_0x554e20,225,ZOpen this and see what appears on the course...
+messages_0x554e20,226,ZA mysterious capsule made of metal.
+messages_0x554e20,227,ZOpen this and see what appears on the course...
+messages_0x554e20,228,ZAdditional wallpapers 6-15.
+messages_0x554e20,229,ZSelect using Options Menu.
+messages_0x554e20,230,ZAdditional wallpapers 16-28.
+messages_0x554e20,231,ZSelect using Options Menu.
+messages_0x554e20,232,ZCD of HSGF! Music.
+messages_0x554e20,233,"ZTo listen, go to Options Screen."
+messages_0x554e20,234,ZCD of HSGF! character voices.
+messages_0x554e20,235,"ZTo listen, go to Options Screen."
+messages_0x554e20,236,"ZSpecial rules such as, ""Sand Trap +2"" can be applied"
+messages_0x554e20,237,Zin Multi-Play.
+messages_0x554e20,238,ZPress the L2 button or R2 button to change to jeers.
+messages_0x554e20,239,Z
+messages_0x554e20,240,"ZWhen emitting a jeer, move the right or left analog"
+messages_0x554e20,241,Zstick up and down to adjust the tone of voice.
+messages_0x554e20,242,ZDisplay grids around the cursor when the cursor is
+messages_0x554e20,243,Zat dropping point.
+messages_0x554e20,244,ZIncrease maximum number of supershots allowed in
+messages_0x554e20,245,ZReplay.
+messages_0x554e20,246,ZIncrease replay camera angle by one.
+messages_0x554e20,247,Z
+messages_0x554e20,248,ZIncrease replay camera angle by one.
+messages_0x554e20,249,Z
+messages_0x554e20,250,ZIncrease replay camera angle by one.
+messages_0x554e20,251,Z
+messages_0x554e20,252,ZIncrease victory pose camera angle by one.
+messages_0x554e20,253,Z
+messages_0x554e20,254,ZIncrease setup camera angle by one.
+messages_0x554e20,255,Z
+messages_0x554e20,256,ZFind out hidden moves from this scroll.
+messages_0x554e20,257,ZView this Hot Tip on your Items Screen.
+messages_0x554e20,258,ZFind out hidden moves from this scroll.
+messages_0x554e20,259,ZView this Hot Tip on your Items Screen.
+messages_0x554e20,260,ZFind out hidden moves from this scroll.
+messages_0x554e20,261,ZView this Hot Tip on your Items Screen.
+messages_0x554e20,262,ZFind out hidden moves from this scroll.
+messages_0x554e20,263,ZView this Hot Tip on your Items Screen.
+messages_0x554e20,264,ZFind out hidden moves from this scroll.
+messages_0x554e20,265,ZView this Hot Tip on your Items Screen.
+messages_0x554e20,266,ZPhoebe will appear in the Character Menu.
+messages_0x554e20,267,Z
+messages_0x554e20,268,ZBrad will appear in the Character Menu.
+messages_0x554e20,269,Z
+messages_0x554e20,270,ZRenee will appear in the Character Menu.
+messages_0x554e20,271,Z
+messages_0x554e20,272,ZThe character chosen will play for you in VS Mode.
+messages_0x554e20,273,ZNumber of coupons will determine character strength.
+messages_0x554e20,274,ZA-class item gone through quality inspection.
+messages_0x554e20,275,ZEnables longer distance than a B-class item.
+messages_0x554e20,276,ZA-class item gone through quality inspection.
+messages_0x554e20,277,ZMore precise than a B-class item.
+messages_0x554e20,278,ZA-class item gone through quality inspection.
+messages_0x554e20,279,ZThe spin this club shows is pure art.
+messages_0x554e20,280,ZA-class item gone through quality inspection.
+messages_0x554e20,281,ZPerfection pushes golfers to the limits.
+messages_0x554e20,282,ZA-class item gone through quality inspection.
+messages_0x554e20,283,ZAdditional head polishing achieves extra distance.
+messages_0x554e20,284,ZMasterpiece that was born out of production.
+messages_0x554e20,285,ZStaggering distance is achieved with this item.
+messages_0x554e20,286,ZMasterpiece that was born out of production.
+messages_0x554e20,287,ZEnables shots as difficult as threading a needle.
+messages_0x554e20,288,ZMasterpiece that was born out of production.
+messages_0x554e20,289,ZGives off more spin than the designer ever intended.
+messages_0x554e20,290,ZMasterpiece that was born out of production.
+messages_0x554e20,291,ZWitness the true performance of an Infinity Club.
+messages_0x554e20,292,ZMasterpiece that was born out of production.
+messages_0x554e20,293,ZThe craftsman's touch enables shocking distance.
+messages_0x554e20,294,ZA wild bird with beautiful red wings.
+messages_0x554e20,295,ZOccasionally seen at Blue Lagoon C.C.
+messages_0x554e20,296,ZMysterious grass with animal-like behavior.
+messages_0x554e20,297,ZOccasionally seen at Western Valley C.C.
+messages_0x554e20,298,ZLargest freshwater fish in the world.
+messages_0x554e20,299,ZOccasionally seen at Wild Green C.C.

@@ -1,0 +1,6 @@
+container,index,name_or_header,size,codec_type
+CMN/GFFONT.XB,0,data\common\ascii.bin,16384,0
+GAME/FNT.XB,0,data\font10c.bmp,8272,0
+GAME/FNT.XB,1,data\font10b.bmp,18512,0
+FRES/JIS2UCS.BIN,0,"u16[0..7]=0x0000,0x0001,0x0002,0x0003,0x0004,0x0005,0x0006,0x0007",131072,0
+FRES/UCS2JIS.BIN,0,"u16[0..7]=0x0000,0x0001,0x0002,0x0003,0x0004,0x0005,0x0006,0x0007",131072,0

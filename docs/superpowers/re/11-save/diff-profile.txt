@@ -1,0 +1,18 @@
+base=port\work\clean\fps-seeded-check\mc0\BASCUS-97401\save1 sha=cbdfdcc72e82a4e4 size=127380
+var =port\work\clean\pinch-hitter-profile-load-confirm-20261204\mc0\BASCUS-97401\save1 sha=044a0723e2304f58 size=127380
+differing bytes=2
++0x0007C..0x0007E (2) base=0000 var=e803
+  base u16=0
+  var  u16=1000
+header u16 0x00..0x7c:
+  +0x00: base= 8193 (0x2001)  var= 8193 (0x2001)
+  +0x02: base= 8192 (0x2000)  var= 8192 (0x2000)
+  +0x04: base=   32 (0x0020)  var=   32 (0x0020)
+  +0x06: base=   32 (0x0020)  var=   32 (0x0020)
+  +0x5A: base=  514 (0x0202)  var=  514 (0x0202)
+  +0x66: base=    2 (0x0002)  var=    2 (0x0002)
+  +0x68: base=    2 (0x0002)  var=    2 (0x0002)
+  +0x72: base=13824 (0x3600)  var=13824 (0x3600)
+  +0x74: base= 5392 (0x1510)  var= 5392 (0x1510)
+  +0x76: base= 8448 (0x2100)  var= 8448 (0x2100)
+  +0x78: base= 9745 (0x2611)  var= 9745 (0x2611)

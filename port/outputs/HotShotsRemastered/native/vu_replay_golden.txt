@@ -1,0 +1,25 @@
+# Golden digests for the captured VU1 launches.
+#
+# Captures: port/work/clean/fps-vu1-bench/capture/vu1-1 .. vu1-16.  They are
+# local-only; port/work is ignored because the capture contains disc-derived VU
+# state.  PERFORMANCE.md records them as the first post-swing capture at guest
+# tick 3944 with the e0184bda executable.  All 16 launches agreed with the
+# interpreter at capture time.
+#
+# Format: <capture-name> <fixed-iterations> <FNV-1a 64-bit hex digest>
+vu1-1 2000 322380b5c3439cd6
+vu1-2 2000 bf9a20b70fea4bc1
+vu1-3 2000 5df6cbd21a06e96c
+vu1-4 2000 20b03f80d6e2cf99
+vu1-5 2000 771b8a564f530f1b
+vu1-6 2000 06463bb0afc200f1
+vu1-7 2000 0fb35db396b66b2b
+vu1-8 2000 d933ecd72d47ddd6
+vu1-9 2000 cdb3cd045d4a4e17
+vu1-10 2000 14c32720a9166eab
+vu1-11 2000 e30b3cb0586c5f16
+vu1-12 2000 1b37ebc9bc89e906
+vu1-13 2000 6a9d384fdb74eebe
+vu1-14 2000 5a694ec9431b56c1
+vu1-15 2000 6c575a0c1f1a4eed
+vu1-16 2000 c5ca7752a59e73db

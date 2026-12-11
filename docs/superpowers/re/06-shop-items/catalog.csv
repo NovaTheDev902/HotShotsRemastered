@@ -1,0 +1,145 @@
+slot,type,type_name,state,inv_id,price,stack_or_gate,name_id,name,description,description_id,raw
+0,0,club,0,2,8000,3,2,Big Air,Popular with long distance hitters. The resilient club material gives it great distance.,0x4E,0000000002000000401f00000300000002000000
+1,0,club,0,3,10000,4,3,Pin Hole,Emphasizes great control. Perfect club for people with control problems.,0x50,0000000003000000102700000400000003000000
+2,0,club,0,4,6000,5,4,Turbo Spin,"Improves spin control. Use it correctly, and see some amazing spins.",0x52,0000000004000000701700000500000004000000
+3,0,club,0,5,11000,6,5,Infinity,Custom club that all players dream of. Its delicate balance puts all other clubs to shame.,0x54,0000000005000000f82a00000600000005000000
+4,0,club,0,6,8500,7,6,100t Hammer,A hammer with the impact power of a swinging pendulum. Provides great distance at the expense of precision.,0x56,0000000006000000342100000700000006000000
+5,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+6,1,ball,0,1,5000,9,1,Beginners,Ball designed specifically for beginners. Light and easy impact makes for fewer missed shots.,0x5C,0100000001000000881300000900000001000000
+7,1,ball,0,2,8000,10,2,Big Air,High elasticity material makes the drives long. Use to get on the green in 2 strokes on Par 5 holes.,0x5E,0100000002000000401f00000a00000002000000
+8,1,ball,0,3,7000,11,3,Pin Hole,Great for pinpointing your way on a narrow fairway. Its high precision lets you place it where you want.,0x60,0100000003000000581b00000b00000003000000
+9,1,ball,0,4,6000,12,4,Turbo Spin,Use this when you want a reliable stop. Its powerful spin is second to none.,0x62,0100000004000000701700000c00000004000000
+10,1,ball,0,5,10000,13,5,Infinity,High-tech ball that embodies the best technologies. Possesses great balance of distance and spin.,0x64,0100000005000000102700000d00000005000000
+11,1,ball,0,7,4500,14,7,Straight,A special ball that cuts down on erratic shots without killing off sidespin.,0x68,0100000007000000941100000e00000007000000
+12,1,ball,0,6,5000,15,6,Sidespin,For dog-legs and stymies. Increases sidespins.,0x66,0100000006000000881300000f00000006000000
+13,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+14,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+15,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+16,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+17,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+18,2,course,0,1,10000,17,1,Aloha Beach Resort,"A resort course on the shores of Hawaii. Wide fairways, but strong winds.",0x6C,0200000001000000102700001100000001000000
+19,2,course,0,2,20000,18,2,Western Valley C.C.,Wild course on a desert mountain. Be careful of the bare ground!,0x6E,0200000002000000204e00001200000002000000
+20,2,course,0,3,30000,19,3,Bagpipe Classic,A classic course that holds many traditions. Beware of the deep rough and sand traps.,0x70,0200000003000000307500001300000003000000
+21,2,course,0,4,40000,20,4,United Forest G.C.,"Top-ranked course in a thick forest. ""Forest of Treachery"" is also known for its difficulty.",0x72,0200000004000000409c00001400000004000000
+22,2,course,0,6,45000,22,6,Day Dream G.C.,Ultimate entertainment next to an amusement park. Who can survive this tricky super-long course?,0x76,0200000006000000c8af00001600000006000000
+23,2,course,0,7,35000,23,7,Wild Green C.C.,Deep in the jungle and not known by many. Can you battle this bitter wilderness?,0x78,0200000007000000b88800001700000007000000
+24,2,course,0,8,15000,24,8,Silk Road Classic,Set in the wildlands of China. A captivating sight with 4000 years of history.,0x7A,0200000008000000983a00001800000008000000
+25,2,course,0,9,25000,25,9,Blue Lagoon C.C.,Built on an intricate topography of a small island. Many undulations make play difficult.,0x7C,0200000009000000a86100001900000009000000
+26,4,item,0,0,12000,28,0,Mini-golf 2,Practice your putting here. Advanced course with motifs from around the world added.,0x9C,0400000000000000e02e00001c00000000000000
+27,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+28,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+29,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+30,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+31,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+32,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+33,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+34,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+35,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+36,3,caddie,0,2,6500,31,2,Kayla,7-year old who loves to help out as a caddie. She will give you sweet and honest advice.,0x8C,0300000002000000641900001f00000002000000
+37,3,caddie,0,4,5500,33,4,Simon,68-year old butler with a handlebar mustache. Gentleman manners bring maturity.,0x90,03000000040000007c1500002100000004000000
+38,3,caddie,0,5,4500,34,5,Sophie,27-year old returning caddie from Hot Shots 3. Don't let her costume distract you!,0x92,0300000005000000941100002200000005000000
+39,3,caddie,0,6,8500,35,6,Kaz,A 55-year old veteran sushi chef. Might seem like a grouch but loves the game.,0x94,0300000006000000342100002300000006000000
+40,3,caddie,0,7,7500,36,7,Mochi,A 2-year old Boston Terrier caddie. Wanders the courses looking for a golf-loving master.,0x96,03000000070000004c1d00002400000007000000
+41,3,caddie,0,8,7000,37,8,Clank,The perfect robot side-kick for golfers looking to get a technological edge over the competition!,0x98,0300000008000000581b00002500000008000000
+42,3,caddie,0,9,10000,38,9,Daxter,"Professional side-kick and fur meister. Loves jokes, animals, and hair conditioner.",0x9A,0300000009000000102700002600000009000000
+43,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+44,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+45,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+46,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+47,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+48,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+49,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+50,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+51,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+52,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+53,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+54,4,item,0,1,8000,39,1,Phoebe's costume,Add Phoebe's costume to your selection. Phoebe loves her Hawaiian print golf outfit.,0x9E,0400000001000000401f00002700000001000000
+55,4,item,0,2,9000,40,2,Mike's costume,Add Mike's costume to your selection. Mike's favorite sport besides golf is snowboarding.,0xA0,0400000002000000282300002800000002000000
+56,4,item,0,3,10000,41,3,Emma's costume,Add Emma's costume to your selection. Always ready for some fun in the sun.,0xA2,0400000003000000102700002900000003000000
+57,4,item,0,4,16000,42,4,Sam's costume,Add Sam's costume to your selection. A samurai must keep up his good figure.,0xA4,0400000004000000803e00002a00000004000000
+58,4,item,0,5,12000,43,5,Misaki's costume,Add Misaki's costume to your selection. She is always ready for action in her Ninja outfit.,0xA6,0400000005000000e02e00002b00000005000000
+59,4,item,0,6,14000,44,6,Brad's costume,Add Brad's costume to your selection. Brad loves his ruffly prom tux.,0xA8,0400000006000000b03600002c00000006000000
+60,4,item,0,7,18000,45,7,Chaos' costume,"Add Chaos' costume to your selection. Besides golfing, his passion lies in wrestling.",0xAA,0400000007000000504600002d00000007000000
+61,4,item,0,8,15000,46,8,Regis' costume,Add Regis' costume to your selection. Regis' favorite silk PJs and doggie slippers.,0xAC,0400000008000000983a00002e00000008000000
+62,4,item,0,9,20000,47,9,Maya's costume,Add Maya's costume to your selection. This chick is ready to take over the world.,0xAE,0400000009000000204e00002f00000009000000
+63,4,item,0,10,22000,48,10,Falcon's costume,Add Falcon's costume to your selection. The theme of his costume is Turn of the Century.,0xB0,040000000a000000f0550000300000000a000000
+64,4,item,0,11,22000,49,11,Renee's costume,Add Renee's costume to your selection. She keeps busy in her lab coat during the week.,0xB2,040000000b000000f0550000310000000b000000
+65,4,item,0,12,25000,50,12,Z's costume,Add Z's true self to your selection. He's a cyborg created by a mysterious scientist!,0xB4,040000000c000000a8610000320000000c000000
+66,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+67,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+68,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+69,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+70,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+71,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+72,4,item,0,13,5500,51,13,Mel's costume,Add Mel's costume to your selection. Mel loves animals as much as golf.,0xB6,040000000d0000007c150000330000000d000000
+73,4,item,0,14,12000,52,14,Allan's costume,Add Allan's costume to your selection. He loves to play company baseball.,0xB8,040000000e000000e02e0000340000000e000000
+74,4,item,0,15,16000,53,15,Tiffany's costume,Add Tiffany's costume to your selection. She loves to perform on stage with this outfit.,0xBA,040000000f000000803e0000350000000f000000
+75,4,item,0,16,21000,54,16,Kamala's costume,Add Kamala's costume to your selection. Kamala used to be a flight attendant.,0xBC,0400000010000000085200003600000010000000
+76,4,item,0,17,21000,55,17,Toni's costume,Add Toni's costume to your selection. Toni loves to lounge on the weekends in his jumpsuit.,0xBE,0400000011000000085200003700000011000000
+77,4,item,0,18,23000,56,18,T-Bone's costume,Add T-Bone's costume to your selection. He loves his pin-striped suits.,0xC0,0400000012000000d85900003800000012000000
+78,4,item,0,19,5500,57,19,Lin's costume,Add Lin's costume to your selection. The theme of this costume is Chinese attire.,0xC2,04000000130000007c1500003900000013000000
+79,4,item,0,20,10000,58,20,Louise's costume,Add Louise's costume to your selection. Louise loves to Bingo in her party outfit.,0xC4,0400000014000000102700003a00000014000000
+80,4,item,0,21,18000,59,21,Zeus' costume,Add Zeus's costume to your selection. Want to learn some judo tricks?,0xC6,0400000015000000504600003b00000015000000
+81,4,item,0,22,20000,60,22,Hubert's costume,Add Hubert's costume to your selection. He has his own style like none other.,0xC8,0400000016000000204e00003c00000016000000
+82,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+83,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+84,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+85,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+86,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+87,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+88,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+89,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+90,4,item,0,25,4000,63,25,Capsule 01,A mysterious capsule made of metal. Open this and see what appears on the course...,0xCE,0400000019000000a00f00003f00000019000000
+91,4,item,0,26,4000,64,26,Capsule 02,A mysterious capsule made of metal. Open this and see what appears on the course...,0xD0,040000001a000000a00f0000400000001a000000
+92,4,item,0,27,5000,65,27,Capsule 03,A mysterious capsule made of metal. Open this and see what appears on the course...,0xD2,040000001b00000088130000410000001b000000
+93,4,item,0,28,5500,66,28,Capsule 04,A mysterious capsule made of metal. Open this and see what appears on the course...,0xD4,040000001c0000007c150000420000001c000000
+94,4,item,0,29,4000,67,29,Capsule 05,A mysterious capsule made of metal. Open this and see what appears on the course...,0xD6,040000001d000000a00f0000430000001d000000
+95,4,item,0,30,4000,68,30,Capsule 06,A mysterious capsule made of metal. Open this and see what appears on the course...,0xD8,040000001e000000a00f0000440000001e000000
+96,4,item,0,31,5000,69,31,Capsule 07,A mysterious capsule made of metal. Open this and see what appears on the course...,0xDA,040000001f00000088130000450000001f000000
+97,4,item,0,32,5000,70,32,Capsule 08,A mysterious capsule made of metal. Open this and see what appears on the course...,0xDC,0400000020000000881300004600000020000000
+98,4,item,0,33,4000,71,33,Capsule 09,A mysterious capsule made of metal. Open this and see what appears on the course...,0xDE,0400000021000000a00f00004700000021000000
+99,4,item,0,34,6000,72,34,Capsule 10,A mysterious capsule made of metal. Open this and see what appears on the course...,0xE0,0400000022000000701700004800000022000000
+100,4,item,0,35,5000,73,35,Capsule 11,A mysterious capsule made of metal. Open this and see what appears on the course...,0xE2,0400000023000000881300004900000023000000
+101,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+102,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+103,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+104,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+105,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+106,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+107,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+108,4,item,0,36,2500,75,36,Wallpaper Set 1,Additional wallpapers 6-15. Select using Options Menu.,0xE4,0400000024000000c40900004b00000024000000
+109,4,item,0,37,4500,76,37,Wallpaper Set 2,Additional wallpapers 16-28. Select using Options Menu.,0xE6,0400000025000000941100004c00000025000000
+110,4,item,0,38,5500,77,38,HSG CD/Music,"CD of HSGF! Music. To listen, go to Options Screen.",0xE8,04000000260000007c1500004d00000026000000
+111,4,item,0,39,10000,78,39,HSG CD/Voice,"CD of HSGF! character voices. To listen, go to Options Screen.",0xEA,0400000027000000102700004e00000027000000
+112,4,item,0,40,3500,79,40,HSG Rules,"Special rules such as, ""Sand Trap +2"" can be applied in Multi-Play.",0xEC,0400000028000000ac0d00004f00000028000000
+113,4,item,0,41,4000,80,41,Hecklets,Press the L2 button or R2 button to change to jeers.,0xEE,0400000029000000a00f00005000000029000000
+114,4,item,0,42,7500,81,42,Voice Changer,"When emitting a jeer, move the right or left analog stick up and down to adjust the tone of voice.",0xF0,040000002a0000004c1d0000510000002a000000
+115,4,item,0,43,7000,82,43,Landing Grid,Display grids around the cursor when the cursor is at dropping point.,0xF2,040000002b000000581b0000520000002b000000
+116,4,item,0,44,6500,83,44,Extra Video,Increase maximum number of supershots allowed in Replay.,0xF4,040000002c00000064190000530000002c000000
+117,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+118,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+119,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+120,4,item,0,45,5000,84,45,Replay Cam A,Increase replay camera angle by one.,0xF6,040000002d00000088130000540000002d000000
+121,4,item,0,46,6500,85,46,Replay Cam B,Increase replay camera angle by one.,0xF8,040000002e00000064190000550000002e000000
+122,4,item,0,47,8000,86,47,Replay Cam C,Increase replay camera angle by one.,0xFA,040000002f000000401f0000560000002f000000
+123,4,item,0,48,10000,87,48,Extra Pose Cam,Increase victory pose camera angle by one.,0xFC,0400000030000000102700005700000030000000
+124,4,item,0,49,14000,88,49,Extra Swing Cam,Increase setup camera angle by one.,0xFE,0400000031000000b03600005800000031000000
+125,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+126,4,item,0,50,1000,89,50,Hot Tip 1,Find out hidden moves from this scroll. View this Hot Tip on your Items Screen.,0x100,0400000032000000e80300005900000032000000
+127,4,item,0,51,1500,90,51,Hot Tip 2,Find out hidden moves from this scroll. View this Hot Tip on your Items Screen.,0x102,0400000033000000dc0500005a00000033000000
+128,4,item,0,52,2000,91,52,Hot Tip 3,Find out hidden moves from this scroll. View this Hot Tip on your Items Screen.,0x104,0400000034000000d00700005b00000034000000
+129,4,item,0,53,2500,92,53,Hot Tip 4,Find out hidden moves from this scroll. View this Hot Tip on your Items Screen.,0x106,0400000035000000c40900005c00000035000000
+130,4,item,0,54,3000,93,54,Hot Tip 5,Find out hidden moves from this scroll. View this Hot Tip on your Items Screen.,0x108,0400000036000000b80b00005d00000036000000
+131,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+132,4,item,0,55,2000,94,55,Menu Character Phoebe,Phoebe will appear in the Character Menu.,0x10A,0400000037000000d00700005e00000037000000
+133,4,item,0,56,3500,95,56,Menu Character Brad,Brad will appear in the Character Menu.,0x10C,0400000038000000ac0d00005f00000038000000
+134,4,item,0,57,5000,96,57,Menu Character Renee,Renee will appear in the Character Menu.,0x10E,0400000039000000881300006000000039000000
+135,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+136,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+137,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+138,4,item,0,58,1000,99,58,Pinch-hit Coupon,The character chosen will play for you in VS Mode. Number of coupons will determine character strength.,0x110,040000003a000000e8030000630000003a000000
+139,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+140,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+141,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+142,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000
+143,5,empty,0,0,0,0,0,,,,0500000000000000000000000000000000000000

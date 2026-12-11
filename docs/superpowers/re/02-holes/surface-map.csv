@@ -1,0 +1,17 @@
+material_code,grid_cells,grid_holes,target_markers,target_height_min,target_height_max,surface_label,confidence,lie_code,evidence
+0,23729479,972,28,0.0,0.0,void / outside playable surface,Inferred,0x14,height 0 and no playable footprint outside the hole; also used as empty space
+1,4295860,953,536,-18.4075,42.0554,tee box,Inferred,0x03-0x06,compact cluster at the player start / world origin on course 01 hole 01
+2,32299435,964,840,-35.8581,43.6305,rough,Inferred,0x08-0x0b,dominant non-fairway surface across every hole
+4,594462,972,5353,-35.1307,40.7872,green,Inferred,0x02,all five course 01 hole 01 pin candidates and their exact marker heights lie on this code
+5,635935,945,160,6.0462,21.8015,unresolved material,Unresolved,0x0c-0x0e,small cluster beside the course 01 hole 01 green; bunker/water/fringe not distinguished
+11,78820,953,16,-5.9753,34.1549,unresolved material,Unresolved,0x01,small cluster on the course 01 hole 01 green; bunker/collar not distinguished
+12,866018,851,272,-3.9849,25.143,unresolved material,Unresolved,0x12,long narrow strip through course 01 hole 01; cart path vs OB vs water not distinguished
+13,6296881,544,332,-10.1281,42.7558,unresolved material,Unresolved,0x10-0x11,no address-backed semantic label located
+21,3480030,687,192,-68.9991,37.5957,unresolved material,Unresolved,0x14,no address-backed semantic label located
+22,327724,103,108,-2.7917,13.5008,unresolved material,Unresolved,0x15,no address-backed semantic label located
+23,16816,78,28,-0.5823,26.6018,unresolved material,Unresolved,0x16,no address-backed semantic label located
+24,160,21,0,,,unresolved material,Unresolved,0x17,no address-backed semantic label located
+25,489225,224,56,11.1234,29.4851,unresolved material,Unresolved,0x18,no address-backed semantic label located
+27,4057332,603,8409,-27.6923,62.75,fairway,Inferred,0x1a,"long, narrow playable corridor between tee and green; course 01 hole 01"
+46,8328,28,204,-9.923,33.7324,unresolved material,Unresolved,0x1b,no address-backed semantic label located
+48,804934,46,280,8.2491,22.8491,unresolved material,Unresolved,0x23,no address-backed semantic label located

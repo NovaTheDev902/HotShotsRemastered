@@ -1,0 +1,791 @@
+Meter object +0x114 static audit (decompiled trees only)
+========================================================================
+Trees: SYSTEM, MENU, GAME, MOVIE, OFFMN, ONMN
+Target offset: 0x114
+Alias check: 0x114 + 0x44 = 0x158
+
+1. METER READ SITES
+------------------------------------------------------------------------
+FUN_00647180_00647180.c:391
+   383: *(float *)(iVar29 + 0x74) = fVar36;
+   384: }
+   385: cVar12 = FUN_0064d820(iRam006d0c48);
+   386: bVar7 = bVar5;
+   387: if (cVar12 == '\r') {
+   388: *(undefined4 *)(iVar29 + 0x70) = 0;
+   389: *(undefined4 *)(iVar29 + 0x68) = 0;
+   390: if (*(char *)(iVar29 + 0x101) != '\0') {
+   391: *(int *)(iVar29 + 0x68) = (int)*(short *)(iVar29 + 0x114);
+
+FUN_00647180_00647180.c:616
+   608: ((*(ushort *)(iVar29 + 0xea) & 0x1000) != 0)) &&
+   609: (lVar20 = func_0x0029e230(0,0xc), lVar20 < 2)) {
+   610: *(uint *)(iVar29 + 0x68) = *(uint *)(iVar29 + 0x68) | 0x400;
+   611: }
+   612: }
+   613: }
+   614: else {
+   615: *(undefined2 *)(iVar29 + 0xea) = 0;
+   616: *(int *)(iVar29 + 0x68) = (int)*(short *)(iVar29 + 0x114);
+
+Shape: signed 16-bit load, sign-extended to int, stored into +0x68
+(the 32-bit shot action bitfield). Guard is the putting flag +0x101.
+
+2. ALL +0x114 ACCESSES, BY TREE
+------------------------------------------------------------------------
+SYSTEM: 58 access lines, 26 write lines
+  R FUN_00137ca0_00137CA0.c:154 fStack_22c = *(float *)(iVar9 + 0x114);
+  R FUN_0013a9d0_0013A9D0.c:36 fVar5 = (*(float *)(iVar1 + 0x114) - DAT_005000f4) * DAT_00500120 * 0.025;
+  R FUN_001444d0_001444D0.c:47 fVar10 = *(float *)(iVar2 + 0x114) - DAT_005000f4;
+  W FUN_00144ea0_00144EA0.c:69 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_00144ea0_00144EA0.c:74 fVar15 = (*(float *)(param_1 + 0x104) - *(float *)(param_1 + 0x114)) * DAT_001dceb0;
+  R FUN_00144ea0_00144EA0.c:99 fVar14 = *(float *)(param_1 + 0x114) - *(float *)(param_1 + 0x184);
+  R FUN_00144ea0_00144EA0.c:104 fVar15 = *(float *)(param_1 + 0x104) - *(float *)(param_1 + 0x114);
+  R FUN_00144ea0_00144EA0.c:113 fVar14 = *(float *)(param_1 + 0x104) - *(float *)(param_1 + 0x114);
+  R FUN_0014aaf0_0014AAF0.c:142 fStack_2c = *(float *)(iVar1 + 0x104) - *(float *)(iVar1 + 0x114);
+  R FUN_0014aaf0_0014AAF0.c:147 fStack_dc = *(float *)(iVar1 + 0x114) + fStack_2c * fVar15;
+  W FUN_00157ba0_00157BA0.c:328 [undefined4 w=4] base=iVar13
+      *(undefined4 *)(iVar13 + 0x114) =
+  W FUN_00158840_00158840.c:211 [undefined4 w=4] base=iVar16
+      *(undefined4 *)(iVar16 + 0x114) =
+  R FUN_00158840_00158840.c:99 fVar24 = *(float *)(iVar13 + 0x114) - *(float *)(iRam006cdcd0 + 0x244);
+  W FUN_0015a530_0015A530.c:50 [undefined4 w=4] base=iVar6
+      *(undefined4 *)(iVar6 + 0x114) =
+  R FUN_0015b060_0015B060.c:56 uStack_dc = *(undefined4 *)(DAT_0053b174 + 0x114);
+  R FUN_0015b230_0015B230.c:166 puVar7 = (undefined4 *)(DAT_0053b174 + 0x114);
+  R FUN_0015b230_0015B230.c:175 uStack_24c = *(undefined4 *)(DAT_0053b174 + 0x114);
+  R FUN_0015b230_0015B230.c:311 uStack_16c = *(undefined4 *)(iVar2 + 0x114);
+  W FUN_0015baf0_0015BAF0.c:145 [undefined4 w=4] base=param_2
+      *(undefined4 *)(param_2 + 0x114) =
+  W FUN_0015baf0_0015BAF0.c:223 [undefined4 w=4] base=param_2
+      *(undefined4 *)(param_2 + 0x114) =
+  W FUN_0015baf0_0015BAF0.c:275 [float w=4] base=param_2
+      *(float *)(param_2 + 0x114) =
+  R FUN_0015baf0_0015BAF0.c:246 fStack_38 = *(float *)(param_2 + 0x100) * *(float *)(param_2 + 0x114) -
+  R FUN_0015baf0_0015BAF0.c:251 *(float *)(param_2 + 0x108) * *(float *)(param_2 + 0x114);
+  W FUN_0023d920_0023D920.c:8 [undefined4 w=4] base=param_5
+      *(undefined4 *)(param_5 + 0x114) =
+  R FUN_0023d920_0023D920.c:10 if (param_4 <= *(float *)(param_5 + 0x114)) {
+  R FUN_0023d920_0023D920.c:11 *(float *)(param_5 + 0x118) = *(float *)(param_5 + 0x114) + 1.0;
+  R FUN_0023de30_0023DE30.c:8 *param_4 = *(undefined4 *)(param_1 + 0x114);
+  R FUN_0023de60_0023DE60.c:9 (*(float *)(param_1 + 0x118) - *(float *)(param_1 + 0x114));
+  R FUN_0023de60_0023DE60.c:12 (-*(float *)(param_1 + 0x114) * (*(float *)(param_1 + 0x110) - *(float *)(param_1 + 0x10c)))
+  R FUN_0023de60_0023DE60.c:13 / (*(float *)(param_1 + 0x118) - *(float *)(param_1 + 0x114));
+  W FUN_00269170_00269170.c:34 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_002694b0_002694B0.c:146 uStack_c = *(undefined4 *)(param_1 + 0x114);
+  W FUN_00285a80_00285A80.c:13 [short w=2] base=iVar2 + 0x114)) {
+    *(short *)(iVar2
+      *(short *)(iVar2 + 0x114)) { *(short *)(iVar2 + 0x114) =
+  R FUN_00285a80_00285A80.c:13 if (-1 < *(short *)(iVar2 + 0x114)) {
+  R FUN_00285a80_00285A80.c:14 *(short *)(iVar2 + 0x114) = 0;
+  R FUN_00285a80_00285A80.c:18 if (*(short *)(iVar2 + 0x114) == 0) {
+  W FUN_002942f0_002942F0.c:88 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  W FUN_0029a570_0029A570.c:57 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  W FUN_002a13a0_002A13A0.c:21 [float w=4] base=param_7
+      *(float *)(param_7 + 0x114) =
+  R FUN_002a3090_002A3090.c:129 uVar15 = *(undefined4 *)(param_2 + 0x114);
+  R FUN_002a3090_002A3090.c:264 uVar41 = *(undefined4 *)(param_2 + 0x114);
+  W FUN_002ae6d0_002AE6D0.c:15 [undefined4 w=4] base=param_3
+      *(undefined4 *)(param_3 + 0x114) =
+  W FUN_002b3c70_002B3C70.c:35 [undefined4 w=4] base=iVar3
+      *(undefined4 *)(iVar3 + 0x114) =
+  W FUN_002b44d0_002B44D0.c:11 [int w=4] base=iVar2
+      *(int *)(iVar2 + 0x114) =
+  W FUN_002b6440_002B6440.c:23 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_002b6440_002B6440.c:37 fVar6 = ((float)*(uint *)(param_1 + 0x114) * 3.1415927) / 20.0;
+  W FUN_002ded60_002DED60.c:119 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_002e6bb0_002E6BB0.c:538 fStack_12c = *(float *)(iVar22 + 0x114) +
+  R FUN_002e6bb0_002E6BB0.c:542 fStack_11c = *(float *)(iVar20 + 0x114) +
+  W FUN_002e9cd0_002E9CD0.c:253 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  W FUN_002e9cd0_002E9CD0.c:256 [float w=4] base=param_1
+      *(float *)(param_1 + 0x114) =
+  W FUN_002e9cd0_002E9CD0.c:260 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  W FUN_002e9cd0_002E9CD0.c:269 [int w=4] base=iVar10
+      *(int *)(iVar10 + 0x114) =
+  W FUN_002ea4c0_002EA4C0.c:256 [undefined4 w=4] base=iVar2
+      *(undefined4 *)(iVar2 + 0x114) =
+  W FUN_002eeb90_002EEB90.c:50 [byte[] w=1] base=param_1
+      param_1[0x114] =
+  R FUN_002eeb90_002EEB90.c:43 } while (puVar2 < param_1 + 0x114);
+  W FUN_002f4730_002F4730.c:495 [float w=4] base=iVar3
+      *(float *)(iVar3 + 0x114) =
+  W FUN_002f4730_002F4730.c:590 [float w=4] base=iVar3
+      *(float *)(iVar3 + 0x114) =
+
+MENU: 3 access lines, 1 write lines
+  W FUN_005458f0_005458F0.c:11 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_0054f4f0_0054F4F0.c:122 puVar5 = (undefined1 *)(param_1 + 0x114);
+  R FUN_0054f500_0054F500.c:109 puVar5 = (undefined1 *)(param_1 + 0x114);
+
+GAME: 142 access lines, 71 write lines
+  R FUN_0053f830_0053F830.c:127 uStack_73c = *(undefined4 *)(iVar5 + 0x114);
+  W FUN_00545950_00545950.c:437 [undefined4 w=4] base=iVar15
+      *(undefined4 *)(iVar15 + 0x114) =
+  W FUN_00545950_00545950.c:441 [undefined4 w=4] base=iVar15
+      *(undefined4 *)(iVar15 + 0x114) =
+  R FUN_00545950_00545950.c:435 if (*(int *)(iVar15 + 0x114) == 0) {
+  R FUN_00545950_00545950.c:440 *(undefined4 **)(*(int *)(iVar15 + 0x114) + 4) = puVar5;
+  R FUN_005499a0_005499A0.c:338 uVar7 = *(undefined4 *)(iVar11 + 0x114);
+  W FUN_0054a040_0054A040.c:20 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  W FUN_0054a260_0054A260.c:121 [undefined4 w=4] base=iVar6
+      *(undefined4 *)(iVar6 + 0x114) =
+  R FUN_0054b370_0054B370.c:3682 uStack_8fc = *(undefined4 *)(iRam0053b174 + 0x114);
+  R FUN_0054b370_0054B370.c:3683 uStack_8ec = *(undefined4 *)(iRam0053b174 + 0x114);
+  R FUN_005523e0_005523E0.c:164 fStack_15c = *(float *)(iVar3 + 0x114) - fStack_14c * 0.0009;
+  W FUN_00553350_00553350.c:227 [undefined4 w=4] base=puVar10
+      *(undefined4 *)(puVar10 + 0x114) =
+  R FUN_00553350_00553350.c:784 *(float *)(param_1 + 0x114);
+  R FUN_00553350_00553350.c:794 fStack_8c = *(float *)(iVar3 + 0x114) - fStack_ec;
+  W FUN_00556110_00556110.c:458 [float w=4] base=iVar1
+      *(float *)(iVar1 + 0x114) =
+  R FUN_00556110_00556110.c:102 uRam006cd0b4 = *(undefined4 *)(param_1 + 0x114);
+  W FUN_0055bb50_0055BB50.c:177 [float w=4] base=iVar8
+      *(float *)(iVar8 + 0x114) =
+  W FUN_0055e7b0_0055E7B0.c:34 [float w=4] base=iVar1
+      *(float *)(iVar1 + 0x114) =
+  W FUN_0055e7b0_0055E7B0.c:52 [undefined4 w=4] base=iVar1
+      *(undefined4 *)(iVar1 + 0x114) =
+  R FUN_0055e7b0_0055E7B0.c:41 uStack_3c = *(undefined4 *)(iVar1 + 0x114);
+  W FUN_00560c70_00560C70.c:771 [undefined4 w=4] base=iVar18
+      *(undefined4 *)(iVar18 + 0x114) =
+  W FUN_00564c10_00564C10.c:264 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  W FUN_005691c0_005691C0.c:61 [float w=4] base=iVar1
+      *(float *)(iVar1 + 0x114) =
+  R FUN_0056ac50_0056AC50.c:48 fStack_4c = *(float *)(iVar1 + 0x114) - fRam005000f4;
+  R FUN_0056ac50_0056AC50.c:95 uStack_7c = *(undefined4 *)(iVar1 + 0x114);
+  R FUN_0056c430_0056C430.c:116 fStack_c = *(float *)(iVar4 + 0x114);
+  R FUN_0056d6b0_0056D6B0.c:145 iStack_13c = *(int *)(iVar7 + 0x114);
+  R FUN_0056d6b0_0056D6B0.c:167 fStack_11c = *(float *)(iVar7 + 0x114);
+  R FUN_00570cb0_00570CB0.c:1903 uVar18 = *(undefined4 *)(iVar36 + 0x114);
+  R FUN_00578710_00578710.c:167 *(undefined4 *)(*(int *)**(undefined4 **)(iVar12 + 0x115c) + 0x114);
+  R FUN_0057b130_0057B130.c:196 fStack_29c = *(float *)(iVar7 + 0x114);
+  R FUN_0057c320_0057C320.c:50 uVar3 = *(undefined4 *)(iVar1 + 0x114);
+  R FUN_0057e5c0_0057E5C0.c:618 uStack_ac = *(undefined4 *)(iVar8 + 0x114);
+  R FUN_00581500_00581500.c:58 ((fVar6 < *(float *)(*(int *)**(undefined4 **)(iVar7 + 0x115c) + 0x114) &&
+  W FUN_00590aa0_00590AA0.c:313 [undefined4 w=4] base=iVar19
+      *(undefined4 *)(iVar19 + 0x114) =
+  R FUN_00590aa0_00590AA0.c:1434 fStack_bc = (*(float *)(iVar12 + 0x114) - 0.8) - *(float *)(iVar15 + 100);
+  W FUN_00597990_00597990.c:43 [float w=4] base=iVar2
+      *(float *)(iVar2 + 0x114) =
+  R FUN_00597990_00597990.c:40 fVar5 = *(float *)(iVar1 + 0x114) * DAT_006890d8;
+  W FUN_0059ac20_0059AC20.c:22 [float w=4] base=iVar2
+      *(float *)(iVar2 + 0x114) =
+  R FUN_0059ac20_0059AC20.c:19 fVar6 = *(float *)(iVar1 + 0x114) * DAT_006890d8;
+  W FUN_0059df20_0059DF20.c:80 [short w=2] base=iVar3
+      *(short *)(iVar3 + 0x114) =
+  W FUN_0059df20_0059DF20.c:82 [short w=2] base=iVar3
+      *(short *)(iVar3 + 0x114) =
+  R FUN_0059df20_0059DF20.c:83 (short)(int)((float)(int)*(short *)(iVar3 + 0x114) *
+  R FUN_0059e2a0_0059E2A0.c:576 (float)(int)*(short *)(pbVar6 + 0x114);
+  W FUN_0059fe10_0059FE10.c:231 [undefined2 w=2] base=iVar4
+      *(undefined2 *)(iVar4 + 0x114) =
+  W FUN_0059fe10_0059FE10.c:235 [short w=2] base=iVar4
+      *(short *)(iVar4 + 0x114) =
+  W FUN_0059fe10_0059FE10.c:316 [short w=2] base=iVar4
+      *(short *)(iVar4 + 0x114) =
+  W FUN_0059fe10_0059FE10.c:320 [short w=2] base=iVar4
+      *(short *)(iVar4 + 0x114) =
+  W FUN_0059fe10_0059FE10.c:345 [short w=2] base=iVar4
+      *(short *)(iVar4 + 0x114) =
+  W FUN_0059fe10_0059FE10.c:350 [short w=2] base=iVar4
+      *(short *)(iVar4 + 0x114) =
+  R FUN_0059fe10_0059FE10.c:236 (short)(int)((float)(int)*(short *)(iVar4 + 0x114) *
+  R FUN_0059fe10_0059FE10.c:321 (short)(int)((float)(int)*(short *)(iVar4 + 0x114) *
+  R FUN_0059fe10_0059FE10.c:351 (short)(int)((float)(int)*(short *)(iVar4 + 0x114) *
+  W FUN_005ab2f0_005AB2F0.c:94 [int w=4] base=iVar3
+      *(int *)(iVar3 + 0x114) =
+  W FUN_005abe90_005ABE90.c:76 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  W FUN_005b0a00_005B0A00.c:138 [undefined4 w=4] base=iVar7
+      *(undefined4 *)(iVar7 + 0x114) =
+  W FUN_005b0a00_005B0A00.c:169 [undefined4 w=4] base=iVar7
+      *(undefined4 *)(iVar7 + 0x114) =
+  R FUN_005b0a00_005B0A00.c:165 uVar1 = *(undefined4 *)(iVar2 + 0x114);
+  R FUN_005b10a0_005B10A0.c:31 uStack_3c = *(undefined4 *)(param_1 + 0x114);
+  W FUN_005b2470_005B2470.c:20 [int w=4] base=pbVar3
+      *(int *)(pbVar3 + 0x114) =
+  W FUN_005b2640_005B2640.c:14 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  W FUN_005b3cd0_005B3CD0.c:20 [int w=4] base=pbVar3
+      *(int *)(pbVar3 + 0x114) =
+  W FUN_005b3eb0_005B3EB0.c:14 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  W FUN_005ba010_005BA010.c:11 [int w=4] base=iVar1
+      *(int *)(iVar1 + 0x114) =
+  W FUN_005ba380_005BA380.c:31 [int w=4] base=iVar4
+      *(int *)(iVar4 + 0x114) =
+  W FUN_005bbe50_005BBE50.c:51 [int w=4] base=iVar8
+      *(int *)(iVar8 + 0x114) =
+  W FUN_005bc740_005BC740.c:23 [int w=4] base=iVar7
+      *(int *)(iVar7 + 0x114) =
+  W FUN_005be1f0_005BE1F0.c:12 [int w=4] base=iVar3
+      *(int *)(iVar3 + 0x114) =
+  W FUN_005be810_005BE810.c:41 [int w=4] base=iVar4
+      *(int *)(iVar4 + 0x114) =
+  W FUN_005beb50_005BEB50.c:10 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  W FUN_005bef70_005BEF70.c:12 [int w=4] base=iVar2
+      *(int *)(iVar2 + 0x114) =
+  W FUN_005bf050_005BF050.c:15 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  W FUN_005bf050_005BF050.c:132 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  W FUN_005bf820_005BF820.c:13 [int w=4] base=iVar3
+      *(int *)(iVar3 + 0x114) =
+  W FUN_005c0250_005C0250.c:10 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  W FUN_005c0700_005C0700.c:23 [int w=4] base=iVar4
+      *(int *)(iVar4 + 0x114) =
+  W FUN_005c1c20_005C1C20.c:191 [undefined4 w=4] base=iVar5
+      *(undefined4 *)(iVar5 + 0x114) =
+  W FUN_005c2240_005C2240.c:22 [int w=4] base=iVar7
+      *(int *)(iVar7 + 0x114) =
+  W FUN_005c3d20_005C3D20.c:19 [int w=4] base=iVar4
+      *(int *)(iVar4 + 0x114) =
+  W FUN_005c48c0_005C48C0.c:19 [int w=4] base=iVar4
+      *(int *)(iVar4 + 0x114) =
+  W FUN_005c6b70_005C6B70.c:10 [undefined4 w=4] base=iVar1
+      *(undefined4 *)(iVar1 + 0x114) =
+  W FUN_005cd5f0_005CD5F0.c:213 [undefined4 w=4] base=iVar20
+      *(undefined4 *)(iVar20 + 0x114) =
+  R FUN_005ce920_005CE920.c:428 uStack_3fc = *(undefined4 *)(iVar7 + 0x114);
+  R FUN_005d2f10_005D2F10.c:2021 fVar46 = -(fStack_21c - *(float *)(iVar16 + 0x114));
+  R FUN_005d8c10_005D8C10.c:280 fStack_15c = *(float *)(iVar16 + 0x114);
+  R FUN_005d8c10_005D8C10.c:304 fStack_23c = *(float *)(iVar16 + 0x114);
+  W FUN_005de480_005DE480.c:184 [undefined4 w=4] base=iVar13
+      *(undefined4 *)(iVar13 + 0x114) =
+  W FUN_005ded20_005DED20.c:308 [undefined4 w=4] base=iVar11
+      *(undefined4 *)(iVar11 + 0x114) =
+  R FUN_005e0640_005E0640.c:59 if ((*(char *)(iVar4 + 0x100) == '\0') && (*(int *)(iVar4 + 0x114) == 0)) {
+  W FUN_005e0bd0_005E0BD0.c:14 [int w=4] base=iVar4 + 0x114) != 0) &&
+     (iVar3 = *(int *)(iVar4 + 0x114) + -1, *(int *)(iVar4
+      *(int *)(iVar4 + 0x114) != 0) && (iVar3 = *(int *)(iVar4 + 0x114) + -1, *(int *)(iVar4 + 0x114) =
+  R FUN_005e0bd0_005E0BD0.c:14 if ((*(int *)(iVar4 + 0x114) != 0) &&
+  R FUN_005e0bd0_005E0BD0.c:15 (iVar3 = *(int *)(iVar4 + 0x114) + -1, *(int *)(iVar4 + 0x114) = iVar3, iVar3 != 0)) {
+  R FUN_005e6d00_005E6D00.c:13 uVar2 = *(undefined4 *)(iVar1 + 0x114);
+  R FUN_005e6ed0_005E6ED0.c:25 (*(int *)**(undefined4 **)(*(int *)(iRam006cdcd0 + 0x44) + 0x115c) + 0x114);
+  R FUN_005e6f80_005E6F80.c:77 (*(int *)**(undefined4 **)(*(int *)(iRam006cdcd0 + 0x44) + 0x115c) + 0x114);
+  R FUN_005e7110_005E7110.c:23 uStack_1c = *(undefined4 *)(*(int *)**(undefined4 **)(iRam006cf2e0 + 0x90) + 0x114);
+  R FUN_005e71c0_005E71C0.c:61 uStack_2c = *(undefined4 *)(*(int *)**(undefined4 **)(iRam006cf2e0 + 0x90) + 0x114);
+  W FUN_005ef090_005EF090.c:340 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  W FUN_005ef880_005EF880.c:149 [int w=4] base=iVar8
+      *(int *)(iVar8 + 0x114) =
+  W FUN_005f01c0_005F01C0.c:333 [float w=4] base=param_1
+      *(float *)(param_1 + 0x114) =
+  R FUN_005f01c0_005F01C0.c:558 fStack_3ec = *(float *)(param_1 + 0x94) - *(float *)(param_1 + 0x114);
+  W FUN_005f67b0_005F67B0.c:582 [int w=4] base=iVar13
+      *(int *)(iVar13 + 0x114) =
+  W FUN_005fe9d0_005FE9D0.c:191 [float w=4] base=iVar8
+      *(float *)(iVar8 + 0x114) =
+  R FUN_005ffa00_005FFA00.c:105 fVar15 = *(float *)(iVar7 + 0x114);
+  R FUN_005ffa00_005FFA00.c:109 fVar20 = *(float *)(iVar7 + 0x114);
+  W FUN_00600940_00600940.c:53 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_00601360_00601360.c:295 fStack_30c = *(float *)(iVar10 + 0x114);
+  W FUN_00603a00_00603A00.c:212 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_006067c0_006067C0.c:74 uStack_5c = *(undefined4 *)(iVar4 + 0x114);
+  R FUN_00607360_00607360.c:116 fStack_8c = *(float *)(iVar4 + 0x114);
+  R FUN_00607d00_00607D00.c:149 fVar14 = *(float *)(iVar1 + 0x114);
+  R FUN_0060ebf0_0060EBF0.c:96 func_0x00271210(uRam00505c90,iVar9 + 0x114);
+  W FUN_00629660_00629660.c:214 [undefined4 w=4] base=iVar6
+      *(undefined4 *)(iVar6 + 0x114) =
+  R FUN_00637170_00637170.c:134 fStack_17c = *(float *)(iVar2 + 0x114);
+  R FUN_00637790_00637790.c:171 uStack_11c = *(undefined4 *)(iVar6 + 0x114);
+  W FUN_00637e00_00637E00.c:347 [byte[] w=1] base=piVar8
+      piVar8[0x114] =
+  R FUN_0063ff90_0063FF90.c:76 fVar6 = *(float *)(iVar10 + 0x114);
+  R FUN_0063ff90_0063FF90.c:80 fVar7 = *(float *)(iVar10 + 0x114);
+  R FUN_006412b0_006412B0.c:22 uVar5 = *(undefined4 *)(iVar1 + 0x114);
+  W FUN_00645480_00645480.c:149 [undefined4 w=4] base=puVar1
+      *(undefined4 *)(puVar1 + 0x114) =
+  W FUN_00645480_00645480.c:806 [undefined4 w=4] base=puVar1
+      *(undefined4 *)(puVar1 + 0x114) =
+  W FUN_00645480_00645480.c:1501 [undefined4 w=4] base=puVar1
+      *(undefined4 *)(puVar1 + 0x114) =
+  R FUN_00647180_00647180.c:391 *(int *)(iVar29 + 0x68) = (int)*(short *)(iVar29 + 0x114);
+  R FUN_0064eac0_0064EAC0.c:25 uVar2 = *(undefined4 *)(iVar1 + 0x114);
+  W FUN_00650460_00650460.c:250 [undefined4 w=4] base=iVar11
+      *(undefined4 *)(iVar11 + 0x114) =
+  R FUN_00650460_00650460.c:149 fVar3 = *(float *)(iVar10 + 0x114);
+  W FUN_00651190_00651190.c:1293 [undefined4 w=4] base=iVar8
+      *(undefined4 *)(iVar8 + 0x114) =
+  R FUN_00651190_00651190.c:1361 fVar18 = -(fStack_5c - *(float *)(iVar12 + 0x114));
+  W FUN_00653300_00653300.c:234 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  W FUN_00653300_00653300.c:389 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_00653e00_00653E00.c:173 uRam006d0e94 = *(undefined4 *)(iVar8 + 0x114);
+  R FUN_00654900_00654900.c:1119 fStack_63c = fStack_64c - *(float *)(iVar9 + 0x114) * fVar29;
+  R FUN_00654900_00654900.c:1124 fStack_61c = fStack_64c + *(float *)(iVar9 + 0x114) * fVar27;
+  W FUN_00657730_00657730.c:250 [int w=4] base=iVar5
+      *(int *)(iVar5 + 0x114) =
+  R FUN_006585e0_006585E0.c:402 fVar9 = -(fStack_9c - *(float *)(iVar4 + 0x114));
+  R FUN_00663b30_00663B30.c:318 fStack_1bc = *(float *)(iVar6 + 0x114);
+  R FUN_00663b30_00663B30.c:1092 fStack_1bc = *(float *)(iVar6 + 0x114);
+  R FUN_006665b0_006665B0.c:603 fStack_1ac = *(float *)(iVar12 + 0x114) + -1.5;
+  R FUN_006725c0_006725C0.c:65 fStack_c = *(float *)(iVar3 + 0x114) + -1.5;
+  R FUN_006729c0_006729C0.c:90 uVar2 = *(undefined4 *)(iVar6 + 0x114);
+  R FUN_00676160_00676160.c:81 iStack_28c = *(int *)(iVar3 + 0x114);
+  W FUN_00686a70_00686A70.c:28 [undefined4 w=4] base=iVar1
+      *(undefined4 *)(iVar1 + 0x114) =
+
+MOVIE: 2 access lines, 2 write lines
+  W FUN_005409e8_005409E8.c:59 [uint w=4] base=iVar1
+      *(uint *)(iVar1 + 0x114) =
+  W FUN_00541c98_00541C98.c:62 [undefined4 w=4] base=uVar4
+      *(undefined4 *)(uVar4 + 0x114) =
+
+OFFMN: 22 access lines, 9 write lines
+  W FUN_005600d0_005600D0.c:19 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_005600d0_005600D0.c:18 func_0x002ddc90(*(undefined4 *)(param_1 + 0x114),1);
+  R FUN_00560190_00560190.c:1162 iVar7 = *(int *)(iVar10 + 0x114);
+  R FUN_00560190_00560190.c:1171 iVar7 = *(int *)(iVar10 + 0x114);
+  R FUN_00560190_00560190.c:1180 iVar7 = *(int *)(iVar10 + 0x114);
+  R FUN_00560190_00560190.c:1189 iVar7 = *(int *)(iVar10 + 0x114);
+  R FUN_00560190_00560190.c:2507 (**(code **)(**(int **)(iVar10 + 0x114) + 0xc))();
+  R FUN_005737b0_005737B0.c:119 iVar8 = *(int *)(param_1 + 0x114) + uVar10 * 0x48 + 0x130;
+  R FUN_005737b0_005737B0.c:211 iVar9 = *(int *)(param_1 + 0x114) + uVar10 * 0x48 + 0x130;
+  W FUN_00576cd0_00576CD0.c:78 [int w=4] base=iVar6 + 0x114) < iVar3) {
+    *(int *)(iVar6
+      *(int *)(iVar6 + 0x114) < iVar3) { *(int *)(iVar6 + 0x114) =
+  W FUN_00576cd0_00576CD0.c:82 [int w=4] base=iVar6 + 0x114)) {
+    *(int *)(iVar6
+      *(int *)(iVar6 + 0x114)) { *(int *)(iVar6 + 0x114) =
+  R FUN_00576cd0_00576CD0.c:78 if (*(int *)(iVar6 + 0x114) < iVar3) {
+  R FUN_00576cd0_00576CD0.c:79 *(int *)(iVar6 + 0x114) = *(int *)(iVar6 + 0x114) + 0x20;
+  R FUN_00576cd0_00576CD0.c:82 if (iVar3 < *(int *)(iVar6 + 0x114)) {
+  R FUN_00576cd0_00576CD0.c:83 *(int *)(iVar6 + 0x114) = *(int *)(iVar6 + 0x114) + -0x20;
+  W FUN_00576fa0_00576FA0.c:23 [undefined4 w=4] base=iVar3
+      *(undefined4 *)(iVar3 + 0x114) =
+  W FUN_0058c640_0058C640.c:146 [undefined4 w=4] base=iVar4
+      *(undefined4 *)(iVar4 + 0x114) =
+  R FUN_0058c640_0058C640.c:147 func_0x00270fc0(uRam00505c90,*(undefined1 *)(iVar4 + 0x114));
+  W FUN_00591490_00591490.c:17 [undefined4 w=4] base=iVar1
+      *(undefined4 *)(iVar1 + 0x114) =
+  W FUN_005919c0_005919C0.c:17 [undefined4 w=4] base=iVar1
+      *(undefined4 *)(iVar1 + 0x114) =
+  W FUN_00591e00_00591E00.c:22 [undefined4 w=4] base=iVar3
+      *(undefined4 *)(iVar3 + 0x114) =
+  W FUN_00591e80_00591E80.c:22 [undefined4 w=4] base=iVar3
+      *(undefined4 *)(iVar3 + 0x114) =
+
+ONMN: 95 access lines, 16 write lines
+  W FUN_0055fde0_0055FDE0.c:41 [undefined1 w=1] base=iVar10
+      *(undefined1 *)(iVar10 + 0x114) =
+  W FUN_00560310_00560310.c:37 [byte[] w=1] base=pbVar18
+      pbVar18[0x114] =
+  W FUN_00560310_00560310.c:66 [byte[] w=1] base=pbVar18
+      pbVar18[0x114] =
+  W FUN_00560310_00560310.c:70 [byte[] w=1] base=pbVar18
+      pbVar18[0x114] =
+  W FUN_00560310_00560310.c:464 [byte[] w=1] base=pbVar18
+      pbVar18[0x114] =
+  W FUN_00560310_00560310.c:478 [byte[] w=1] base=pbVar18
+      pbVar18[0x114] =
+  R FUN_00560310_00560310.c:42 if ((*(int *)(pbVar18 + 0x118) == 1) && (pbVar18[0x114] != 0)) {
+  R FUN_00560310_00560310.c:56 if (pbVar18[0x114] != 0) {
+  R FUN_00560310_00560310.c:64 if (((uVar8 & 0x8000) != 0) && (pbVar18[0x114] == 0)) {
+  R FUN_00560310_00560310.c:68 if (((uVar8 & 0x2000) != 0) && (pbVar18[0x114] != 0)) {
+  R FUN_00560310_00560310.c:73 bVar1 = pbVar18[0x114];
+  R FUN_00560310_00560310.c:79 else if ((iVar19 == 0) && ((pbVar18[0x114] == 0 || (*(int *)(pbVar18 + 0x118) < 1)))) {
+  R FUN_00560310_00560310.c:467 bVar1 = pbVar18[0x114];
+  R FUN_00560310_00560310.c:481 bVar1 = pbVar18[0x114];
+  R FUN_005615f0_005615F0.c:57 if (*(char *)(iVar5 + 0x114) == '\0') {
+  R FUN_0056a7f0_0056A7F0.c:27 if (*(short *)(iVar7 + 0x114) < 10) {
+  R FUN_0056ca60_0056CA60.c:12 uRam0051ba5c = *(undefined2 *)(iVar1 + 0x114);
+  W FUN_0056cb70_0056CB70.c:16 [undefined2 w=2] base=iVar1
+      *(undefined2 *)(iVar1 + 0x114) =
+  W FUN_00571100_00571100.c:71 [undefined4 w=4] base=iVar5
+      *(undefined4 *)(iVar5 + 0x114) =
+  W FUN_00571500_00571500.c:12 [undefined4 w=4] base=param_1
+      *(undefined4 *)(param_1 + 0x114) =
+  R FUN_00571500_00571500.c:11 func_0x002dc9b0(*(undefined4 *)(param_1 + 0x114),1);
+  R FUN_00573180_00573180.c:161 func_0x002dcfe0(*(undefined4 *)(iVar3 + 0x114));
+  R FUN_00576bc0_00576BC0.c:480 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:485 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:494 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:495 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:498 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:503 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:512 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:513 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:522 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:523 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:533 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:534 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:543 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:544 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:553 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:554 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:563 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:564 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:573 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:574 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:583 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:584 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:593 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:594 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:603 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00576bc0_00576BC0.c:604 iVar1 = *(int *)(param_1 + 0x114);
+  R FUN_00576bc0_00576BC0.c:613 func_0x002dcc30(*(undefined4 *)(param_1 + 0x114));
+  R FUN_00578ab0_00578AB0.c:73 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:82 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:91 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:93 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:102 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:104 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:115 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:133 iVar2 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:142 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:143 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:153 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:155 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:164 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:166 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:175 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:176 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:186 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:187 iVar3 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:196 func_0x002dcc30(*(undefined4 *)(iVar6 + 0x114));
+  R FUN_00578ab0_00578AB0.c:260 iVar7 = *(int *)(iVar6 + 0x114);
+  R FUN_00578ab0_00578AB0.c:264 iVar7 = *(int *)(iVar6 + 0x114);
+  R FUN_005d5fb0_005D5FB0.c:11 lVar2 = FUN_005d6060(param_1,*(undefined4 *)(iVar3 + 0x114));
+  W FUN_005d6060_005D6060.c:36 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  R FUN_005d6060_005D6060.c:15 if (*(int *)(param_1 + 0x114) < iVar4) {
+  R FUN_005d6b00_005D6B00.c:15 lVar3 = FUN_005d6bd0(param_1,*(undefined4 *)(iVar5 + 0x114));
+  W FUN_005d6bd0_005D6BD0.c:49 [int w=4] base=param_1
+      *(int *)(param_1 + 0x114) =
+  R FUN_005d6bd0_005D6BD0.c:20 if (*(int *)(param_1 + 0x114) < iVar7) {
+  W FUN_005d7df8_005D7DF8.c:40 [undefined4 w=4] base=puVar8[0x15]
+      *(undefined4 *)(puVar8[0x15] + 0x114) =
+  R FUN_005d8850_005D8850.c:15 if (*(int *)((int)puVar4 + 0x114) == 0) {
+  R FUN_005d89a8_005D89A8.c:14 if (*(int *)(iVar3 + 0x114) != 0) {
+  W FUN_005d8b68_005D8B68.c:11 [undefined4 w=4] base=(int)*(ulong **)(param_1 + 0x54)
+      *(undefined4 *)((int)*(ulong **)(param_1 + 0x54) + 0x114) =
+  W FUN_005d8ba8_005D8BA8.c:18 [undefined4 w=4] base=*(int *)(param_1 + 0x54)
+      *(undefined4 *)(*(int *)(param_1 + 0x54) + 0x114) =
+  R FUN_005d8ba8_005D8BA8.c:11 if (((*(int *)(iVar1 + 0x114) != 0) && (uVar3 = 0, *(int *)(iVar1 + 0x8c) == 0)) &&
+  W FUN_005d9200_005D9200.c:59 [undefined4 w=4] base=iVar9
+      *(undefined4 *)(iVar9 + 0x114) =
+  R FUN_005d9200_005D9200.c:60 uVar2 = *(undefined4 *)(*(int *)(iVar9 + 0xdc) + 0x114);
+  W FUN_005d98d8_005D98D8.c:70 [undefined4 w=4] base=iVar5
+      *(undefined4 *)(iVar5 + 0x114) =
+  R FUN_005d98d8_005D98D8.c:69 iVar1 = *(int *)(iVar5 + 0x114);
+  R FUN_005d98d8_005D98D8.c:74 uVar4 = (long)*(int *)(iVar5 + 0x114);
+  R FUN_005db2e8_005DB2E8.c:66 iVar4 = FUN_005db7e8(param_1,2,*(undefined4 *)(iVar11 + 0x114),0);
+  R FUN_005db2e8_005DB2E8.c:76 lVar6 = FUN_005d6060(param_1,*(undefined4 *)(iVar11 + 0x114));
+  R FUN_005db2e8_005DB2E8.c:80 uVar1 = *(undefined4 *)(iVar11 + 0x114);
+  R FUN_005db2e8_005DB2E8.c:83 uVar1 = *(undefined4 *)(iVar11 + 0x114);
+  R FUN_005db2e8_005DB2E8.c:123 if ((*(int *)(iVar11 + 0x114) < iVar4) && (lVar6 = FUN_005d6060(param_1,iVar4), lVar6 == 0)) {
+  R FUN_005db7e8_005DB7E8.c:34 if (*(uint *)(param_1 + 0x114) < param_3) {
+  R FUN_005db7e8_005DB7E8.c:35 param_3 = *(uint *)(param_1 + 0x114);
+  R FUN_005df6b0_005DF6B0.c:117 if (*(int *)(piVar12[0x15] + 0x114) == 0) {
+
+3. STORES WHOSE BYTE RANGE COVERS +0x114 (syntactic offset != 0x114)
+------------------------------------------------------------------------
+none
+
+4. COPY / STRING CALLS WITH DESTINATION AT +0x114 OR +0x158
+------------------------------------------------------------------------
+GAME FUN_00545950_00545950.c:570 func_0x00101030(dst=*(int *)(iVar15 + 0x158) << 2, ...)
+GAME FUN_0060f130_0060F130.c:109 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:112 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:115 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:118 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:121 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:124 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:127 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:130 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:133 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:136 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:139 func_0x00122888(dst=iVar4 + 0x114, ...)
+GAME FUN_0060f130_0060F130.c:143 func_0x00122c10(dst=iVar4 + 0x114, ...)
+OFFMN FUN_005600d0_005600D0.c:18 func_0x002ddc90(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00571500_00571500.c:11 func_0x002dc9b0(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00573180_00573180.c:161 func_0x002dcfe0(dst=*(undefined4 *)(iVar3 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:494 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:512 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:522 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:533 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:543 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:553 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:563 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:573 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:583 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:593 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:603 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00576bc0_00576BC0.c:613 func_0x002dcc30(dst=*(undefined4 *)(param_1 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:91 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:102 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:142 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:153 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:164 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:175 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:186 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+ONMN FUN_00578ab0_00578AB0.c:196 func_0x002dcc30(dst=*(undefined4 *)(iVar6 + 0x114), ...)
+
+5. GAME STORES AT +0x158 (ball-object alias target, if 
+   shot object == ball object + 0x44)
+------------------------------------------------------------------------
+38 store lines
+  FUN_00545950_00545950.c:567 [int w=4] base=iVar15
+    *(int *)(iVar15 + 0x158) =
+  FUN_00553350_00553350.c:253 [undefined4 w=4] base=puVar10
+    *(undefined4 *)(puVar10 + 0x158) =
+  FUN_00590aa0_00590AA0.c:338 [undefined4 w=4] base=iVar19
+    *(undefined4 *)(iVar19 + 0x158) =
+  FUN_0059fe10_0059FE10.c:488 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005ab2f0_005AB2F0.c:115 [undefined4 w=4] base=iVar3
+    *(undefined4 *)(iVar3 + 0x158) =
+  FUN_005ab2f0_005AB2F0.c:251 [undefined4 w=4] base=iVar3
+    *(undefined4 *)(iVar3 + 0x158) =
+  FUN_005abe90_005ABE90.c:97 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_005b01a0_005B01A0.c:47 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005b0a00_005B0A00.c:92 [undefined4 w=4] base=iVar7
+    *(undefined4 *)(iVar7 + 0x158) =
+  FUN_005b1b10_005B1B10.c:31 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005b2470_005B2470.c:39 [undefined4 w=4] base=pbVar3
+    *(undefined4 *)(pbVar3 + 0x158) =
+  FUN_005b2640_005B2640.c:33 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_005b3cd0_005B3CD0.c:39 [undefined4 w=4] base=pbVar3
+    *(undefined4 *)(pbVar3 + 0x158) =
+  FUN_005b3eb0_005B3EB0.c:33 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_005b47e0_005B47E0.c:30 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005b7d40_005B7D40.c:35 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_005bd520_005BD520.c:38 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005be1f0_005BE1F0.c:33 [undefined4 w=4] base=iVar3
+    *(undefined4 *)(iVar3 + 0x158) =
+  FUN_005be810_005BE810.c:62 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005bf050_005BF050.c:34 [undefined4 w=4] base=param_1
+    *(undefined4 *)(param_1 + 0x158) =
+  FUN_005c0700_005C0700.c:43 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005c1c20_005C1C20.c:161 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_005c2240_005C2240.c:42 [undefined4 w=4] base=iVar7
+    *(undefined4 *)(iVar7 + 0x158) =
+  FUN_005c3d20_005C3D20.c:39 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005c48c0_005C48C0.c:39 [undefined4 w=4] base=iVar4
+    *(undefined4 *)(iVar4 + 0x158) =
+  FUN_005d2f10_005D2F10.c:2154 [int w=4] base=iVar41
+    *(int *)(iVar41 + 0x158) =
+  FUN_005de480_005DE480.c:227 [undefined4 w=4] base=iVar13
+    *(undefined4 *)(iVar13 + 0x158) =
+  FUN_005ef880_005EF880.c:167 [int w=4] base=iVar8
+    *(int *)(iVar8 + 0x158) =
+  FUN_00629660_00629660.c:154 [undefined4 w=4] base=iVar6
+    *(undefined4 *)(iVar6 + 0x158) =
+  FUN_00645480_00645480.c:177 [undefined4 w=4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x158) =
+  FUN_00645480_00645480.c:834 [undefined4 w=4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x158) =
+  FUN_00645480_00645480.c:1529 [undefined4 w=4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x158) =
+  FUN_0064fdc0_0064FDC0.c:249 [undefined4 w=4] base=iVar6
+    *(undefined4 *)(iVar6 + 0x158) =
+  FUN_00650460_00650460.c:332 [undefined4 w=4] base=iVar11
+    *(undefined4 *)(iVar11 + 0x158) =
+  FUN_00650cf0_00650CF0.c:77 [undefined4 w=4] base=iVar9
+    *(undefined4 *)(iVar9 + 0x158) =
+  FUN_00651190_00651190.c:1426 [undefined4 w=4] base=iVar8
+    *(undefined4 *)(iVar8 + 0x158) =
+  FUN_00657730_00657730.c:80 [undefined4 w=4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x158) =
+  FUN_006688f0_006688F0.c:841 [byte[] w=1] base=puVar4
+    puVar4[0x158] =
+
+6. GAME 4-BYTE STORES AT EXACTLY +0x114 (shadow-writer candidates)
+------------------------------------------------------------------------
+62 candidate store lines
+  FUN_00545950_00545950.c:437 [undefined4] base=iVar15
+    *(undefined4 *)(iVar15 + 0x114) =
+  FUN_00545950_00545950.c:441 [undefined4] base=iVar15
+    *(undefined4 *)(iVar15 + 0x114) =
+  FUN_0054a040_0054A040.c:20 [undefined4] base=param_1
+    *(undefined4 *)(param_1 + 0x114) =
+  FUN_0054a260_0054A260.c:121 [undefined4] base=iVar6
+    *(undefined4 *)(iVar6 + 0x114) =
+  FUN_00553350_00553350.c:227 [undefined4] base=puVar10
+    *(undefined4 *)(puVar10 + 0x114) =
+  FUN_00556110_00556110.c:458 [float] base=iVar1
+    *(float *)(iVar1 + 0x114) =
+  FUN_0055bb50_0055BB50.c:177 [float] base=iVar8
+    *(float *)(iVar8 + 0x114) =
+  FUN_0055e7b0_0055E7B0.c:34 [float] base=iVar1
+    *(float *)(iVar1 + 0x114) =
+  FUN_0055e7b0_0055E7B0.c:52 [undefined4] base=iVar1
+    *(undefined4 *)(iVar1 + 0x114) =
+  FUN_00560c70_00560C70.c:771 [undefined4] base=iVar18
+    *(undefined4 *)(iVar18 + 0x114) =
+  FUN_00564c10_00564C10.c:264 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_005691c0_005691C0.c:61 [float] base=iVar1
+    *(float *)(iVar1 + 0x114) =
+  FUN_00590aa0_00590AA0.c:313 [undefined4] base=iVar19
+    *(undefined4 *)(iVar19 + 0x114) =
+  FUN_00597990_00597990.c:43 [float] base=iVar2
+    *(float *)(iVar2 + 0x114) =
+  FUN_0059ac20_0059AC20.c:22 [float] base=iVar2
+    *(float *)(iVar2 + 0x114) =
+  FUN_005ab2f0_005AB2F0.c:94 [int] base=iVar3
+    *(int *)(iVar3 + 0x114) =
+  FUN_005abe90_005ABE90.c:76 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_005b0a00_005B0A00.c:138 [undefined4] base=iVar7
+    *(undefined4 *)(iVar7 + 0x114) =
+  FUN_005b0a00_005B0A00.c:169 [undefined4] base=iVar7
+    *(undefined4 *)(iVar7 + 0x114) =
+  FUN_005b2470_005B2470.c:20 [int] base=pbVar3
+    *(int *)(pbVar3 + 0x114) =
+  FUN_005b2640_005B2640.c:14 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_005b3cd0_005B3CD0.c:20 [int] base=pbVar3
+    *(int *)(pbVar3 + 0x114) =
+  FUN_005b3eb0_005B3EB0.c:14 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_005ba010_005BA010.c:11 [int] base=iVar1
+    *(int *)(iVar1 + 0x114) =
+  FUN_005ba380_005BA380.c:31 [int] base=iVar4
+    *(int *)(iVar4 + 0x114) =
+  FUN_005bbe50_005BBE50.c:51 [int] base=iVar8
+    *(int *)(iVar8 + 0x114) =
+  FUN_005bc740_005BC740.c:23 [int] base=iVar7
+    *(int *)(iVar7 + 0x114) =
+  FUN_005be1f0_005BE1F0.c:12 [int] base=iVar3
+    *(int *)(iVar3 + 0x114) =
+  FUN_005be810_005BE810.c:41 [int] base=iVar4
+    *(int *)(iVar4 + 0x114) =
+  FUN_005beb50_005BEB50.c:10 [int] base=param_1
+    *(int *)(param_1 + 0x114) =
+  FUN_005bef70_005BEF70.c:12 [int] base=iVar2
+    *(int *)(iVar2 + 0x114) =
+  FUN_005bf050_005BF050.c:15 [int] base=param_1
+    *(int *)(param_1 + 0x114) =
+  FUN_005bf050_005BF050.c:132 [int] base=param_1
+    *(int *)(param_1 + 0x114) =
+  FUN_005bf820_005BF820.c:13 [int] base=iVar3
+    *(int *)(iVar3 + 0x114) =
+  FUN_005c0250_005C0250.c:10 [int] base=param_1
+    *(int *)(param_1 + 0x114) =
+  FUN_005c0700_005C0700.c:23 [int] base=iVar4
+    *(int *)(iVar4 + 0x114) =
+  FUN_005c1c20_005C1C20.c:191 [undefined4] base=iVar5
+    *(undefined4 *)(iVar5 + 0x114) =
+  FUN_005c2240_005C2240.c:22 [int] base=iVar7
+    *(int *)(iVar7 + 0x114) =
+  FUN_005c3d20_005C3D20.c:19 [int] base=iVar4
+    *(int *)(iVar4 + 0x114) =
+  FUN_005c48c0_005C48C0.c:19 [int] base=iVar4
+    *(int *)(iVar4 + 0x114) =
+  FUN_005c6b70_005C6B70.c:10 [undefined4] base=iVar1
+    *(undefined4 *)(iVar1 + 0x114) =
+  FUN_005cd5f0_005CD5F0.c:213 [undefined4] base=iVar20
+    *(undefined4 *)(iVar20 + 0x114) =
+  FUN_005de480_005DE480.c:184 [undefined4] base=iVar13
+    *(undefined4 *)(iVar13 + 0x114) =
+  FUN_005ded20_005DED20.c:308 [undefined4] base=iVar11
+    *(undefined4 *)(iVar11 + 0x114) =
+  FUN_005e0bd0_005E0BD0.c:14 [int] base=iVar4 + 0x114) != 0) &&
+     (iVar3 = *(int *)(iVar4 + 0x114) + -1, *(int *)(iVar4
+    *(int *)(iVar4 + 0x114) != 0) && (iVar3 = *(int *)(iVar4 + 0x114) + -1, *(int *)(iVar4 + 0x114) =
+  FUN_005ef090_005EF090.c:340 [undefined4] base=param_1
+    *(undefined4 *)(param_1 + 0x114) =
+  FUN_005ef880_005EF880.c:149 [int] base=iVar8
+    *(int *)(iVar8 + 0x114) =
+  FUN_005f01c0_005F01C0.c:333 [float] base=param_1
+    *(float *)(param_1 + 0x114) =
+  FUN_005f67b0_005F67B0.c:582 [int] base=iVar13
+    *(int *)(iVar13 + 0x114) =
+  FUN_005fe9d0_005FE9D0.c:191 [float] base=iVar8
+    *(float *)(iVar8 + 0x114) =
+  FUN_00600940_00600940.c:53 [undefined4] base=param_1
+    *(undefined4 *)(param_1 + 0x114) =
+  FUN_00603a00_00603A00.c:212 [undefined4] base=param_1
+    *(undefined4 *)(param_1 + 0x114) =
+  FUN_00629660_00629660.c:214 [undefined4] base=iVar6
+    *(undefined4 *)(iVar6 + 0x114) =
+  FUN_00645480_00645480.c:149 [undefined4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x114) =
+  FUN_00645480_00645480.c:806 [undefined4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x114) =
+  FUN_00645480_00645480.c:1501 [undefined4] base=puVar1
+    *(undefined4 *)(puVar1 + 0x114) =
+  FUN_00650460_00650460.c:250 [undefined4] base=iVar11
+    *(undefined4 *)(iVar11 + 0x114) =
+  FUN_00651190_00651190.c:1293 [undefined4] base=iVar8
+    *(undefined4 *)(iVar8 + 0x114) =
+  FUN_00653300_00653300.c:234 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_00653300_00653300.c:389 [undefined4] base=param_1
+    *(undefined4 *)(param_1 + 0x114) =
+  FUN_00657730_00657730.c:250 [int] base=iVar5
+    *(int *)(iVar5 + 0x114) =
+  FUN_00686a70_00686A70.c:28 [undefined4] base=iVar1
+    *(undefined4 *)(iVar1 + 0x114) =
+
+7. SUMMARY (computed)
+------------------------------------------------------------------------
+files scanned: 9267
++0x114 access lines: 322
+  SYSTEM: 26 writes / 32 reads-or-other
+  MENU: 1 writes / 2 reads-or-other
+  GAME: 71 writes / 71 reads-or-other
+  MOVIE: 2 writes / 0 reads-or-other
+  OFFMN: 9 writes / 13 reads-or-other
+  ONMN: 16 writes / 79 reads-or-other
+overlapping stores covering +0x114: 0
+copy/string calls with dst +0x114/+0x158: 36
+GAME stores at +0x158: 38 (16-bit: 0)
+
+NOTES (interpretation, keeps the same words as the gap register)
+------------------------------------------------------------------------
+1. No 16-bit store to the meter object's +0x114 exists in any of the six
+   decompiled trees. The only literal 16-bit writers at +0x114 are the
+   trajectory object's FUN_0059DF20 / FUN_0059FE10 (+0x114 copied to +0x116)
+   and SYSTEM FUN_00285A80; their +0x40 is a club-type index, not the meter
+   state 0..8, so neither can be the meter object.
+2. No store covers +0x114 at a different syntactic offset: there is no
+   4-byte store at +0x110/+0x111/+0x112/+0x113, no byte store at +0x114 and
+   no 8-byte store over the field anywhere in the six trees.
+3. The only string/copy destinations at +0x114 are the scorecard text buffer
+   in FUN_0060F130 (stride-0xBC entries formatted with sprintf/strcat/strlen),
+   a different object.
+4. GAME does contain 4-byte stores at exactly +0x114 (section 6). The closest
+   candidate is FUN_005DED20:308, but its object carries a vtable at +0x30
+   (0x1F58F0 set by FUN_005DE160) while the ball/shot object's +0x30 is read
+   as a four-word vector by FUN_0055F340:169-172, so the two objects differ
+   (Inferred, not proven).
+5. All 38 GAME stores at +0x158 (the ball-alias target of +0x114 + 0x44) are
+   32-bit; none is 16-bit, so the documented alias supplies no 16-bit writer.
+
+Verdict: the meter object's +0x114 writer stays Unresolved. The field is
+cleared by FUN_00647180 state 0 and read only under the putting flag, so it is
+0 unless a writer outside the decompiled set (indirect/vtable, SYSTEM tail or
+an unstaged GAME body) fills it.
+

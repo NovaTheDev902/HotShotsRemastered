@@ -1,0 +1,31 @@
+binary,kind,name,address,component,count,count_kind,source,notes
+BOOT,entry,entry,0x00100008,boot,2812,cpp,Full Disassembly/02-boot-SCUS_974.01/decompile-index.csv,overlay header entry stub
+BOOT,main-entry,entry,0x00100008,boot,2812,cpp,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol-map entry; decompiled index has the body
+BOOT,callback-supplement,boot_callbacks,n/a,boot/boot_callbacks,62,cpp,port/work/hotshots-generated/boot_callbacks,"generated callback supplement, local-only"
+BOOT,recovered-callback-group,recovered entry points,0x1045F0;0x12B530;0x12BBB0;0x12D3B0;0x12D3C0;0x12D3D0;0x135660;0x135A10;0x135A40;0x144DA0;0x144E10;0x15DA20,boot,2812,cpp,port/outputs/HotShotsRemastered/native/BUILD.md; tools/stage_recompiled.py,addresses named by recovery work; semicolon-separated
+NTGUI,entry,entry,0x00100008,n/a,0,cpp,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,overlay header entry stub
+NTGUI,main-entry,entry,0x00100008,n/a,0,cpp,Full Disassembly/03-gui-NTGUI2.ELF/ghidra-ntgui/functions.csv,symbol-map entry; decompiled index has the body
+SYSTEM,entry,entry,0x0022CD00,system,1843,cpp,Full Disassembly/04-overlays/SYSTEM/decompile-index.csv,overlay header entry stub
+SYSTEM,main-entry,system_entry,0x0022CD00,system,1843,cpp,Full Disassembly/05-symbols-labels/system-functions.csv,symbol-map entry; decompiled index has the body
+SYSTEM,init-supplement,system_init,n/a,system/system_init,355,cpp,port/work/hotshots-generated/system_init,"generated init/entry supplement, local-only"
+SYSTEM,recovered-callback-group,recovered entry points,0x231E90;0x231EB8;0x231F10;0x26D990,system,1843,cpp,port/outputs/HotShotsRemastered/native/BUILD.md; tools/stage_recompiled.py,addresses named by recovery work; semicolon-separated
+SYSTEM,analysis-variant,ghidra-system-init,n/a,Full Disassembly/05-symbols-labels/ghidra-system-init,5237,functions,Full Disassembly/05-symbols-labels/ghidra-system-init/functions.csv,"analysis ELF function count, not a staged component"
+SYSTEM,analysis-variant,ghidra-system-callbacks,n/a,Full Disassembly/05-symbols-labels/ghidra-system-callbacks,4751,functions,Full Disassembly/05-symbols-labels/ghidra-system-callbacks/functions.csv,"analysis ELF function count, not a staged component"
+GAME,entry,entry,0x0053CD80,game,1757,cpp,Full Disassembly/04-overlays/GAME/decompile-index.csv,overlay header entry stub
+GAME,main-entry,game_entry,0x0053CE00,game,1757,cpp,Full Disassembly/05-symbols-labels/game-functions.csv,symbol-map entry; decompiled index has the body
+GAME,recovered-callback-group,recovered entry points,0x540E20;0x56C030;0x56C050;0x56C290;0x56C2F0;0x56C3A0;0x56C410;0x56E4E0;0x56E500;0x593090;0x5930F0;0x59AD00;0x59AD10;0x5CE720;0x5CE740;0x5EF5D0;0x5EF880;0x5F0070;0x5F0080;0x5FC730;0x5FC750;0x602870;0x6028F0;0x602930;0x6042A0;0x6042B0;0x65E4B0;0x65E510;0x65E5C0;0x686F80;0x6CBB80,game,1757,cpp,port/outputs/HotShotsRemastered/native/BUILD.md; tools/stage_recompiled.py,addresses named by recovery work; semicolon-separated
+MENU,entry,entry,0x0053CD80,menu,190,cpp,Full Disassembly/04-overlays/MENU/decompile-index.csv,overlay header entry stub
+MENU,main-entry,menu_entry,0x0053CE00,menu,190,cpp,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol-map entry; decompiled index has the body
+MENU,init-supplement,menu_init,n/a,menu/menu_init,2,cpp,port/work/hotshots-generated/menu_init,"generated init/entry supplement, local-only"
+MENU,callback-supplement,menu_callbacks,n/a,menu/menu_callbacks,13,cpp,port/work/hotshots-generated/menu_callbacks,"generated callback supplement, local-only"
+MENU,recovered-callback-group,recovered entry points,0x5401B0;0x54A050,menu,190,cpp,port/outputs/HotShotsRemastered/native/BUILD.md; tools/stage_recompiled.py,addresses named by recovery work; semicolon-separated
+MOVIE,entry,entry,0x0053CD80,movie,223,cpp,Full Disassembly/04-overlays/MOVIE/decompile-index.csv,overlay header entry stub
+MOVIE,main-entry,movie_entry,0x0053CE00,movie,223,cpp,Full Disassembly/05-symbols-labels/movie-functions.csv,symbol-map entry; decompiled index has the body
+MOVIE,init-supplement,movie_init,n/a,movie/movie_init,16,cpp,port/work/hotshots-generated/movie_init,"generated init/entry supplement, local-only"
+OFFMN,entry,entry,0x0055FB80,offmn,355,cpp,Full Disassembly/04-overlays/OFFMN/decompile-index.csv,overlay header entry stub
+OFFMN,main-entry,offmn_entry,0x0055FC00,offmn,355,cpp,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol-map entry; decompiled index has the body
+OFFMN,init-supplement,offmn_init,n/a,offmn/offmn_init,7,cpp,port/work/hotshots-generated/offmn_init,"generated init/entry supplement, local-only"
+OFFMN,recovered-callback-group,recovered entry points,0x56C980;0x56C990;0x56C9A0;0x56C9B0;0x59BBA0;0x5A1190,offmn,355,cpp,port/outputs/HotShotsRemastered/native/BUILD.md; tools/stage_recompiled.py; native/offmn-recovered.csv,addresses named by recovery work; semicolon-separated
+ONMN,entry,entry,0x0055FB80,onmn,2119,cpp,Full Disassembly/04-overlays/ONMN/decompile-index.csv,overlay header entry stub
+ONMN,main-entry,onmn_entry,0x0055FC00,onmn,2119,cpp,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol-map entry; decompiled index has the body
+BOOT,overlay-loader,load overlay,0x001E57D0,boot,2812,cpp,Full Disassembly/02-boot-SCUS_974.01/overlay-references.txt,canonical address; references also appear as 0x201E57D0/0x301E57D0 PARAM forms; system.bin at 0x001E5780

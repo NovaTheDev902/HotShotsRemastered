@@ -1,0 +1,14 @@
+area,structure,field,offset,size,type,meaning,evidence,confidence
+table,GAME,score_result_labels,0x6b1600,0x64,ptr[25],result-code to display-label pointer table indexed by scorecard entry +0x51; code 0 is null; labels run 0x6C71F0..0x6C7338,FUN_0060D260:134; score-result-codes.csv,Confirmed
+scoring,participant,per_player_strokes,0x5124e4,2,s16,"per-player stroke counter at participant+0x378 + player*0x28; FUN_00587CB0 returns it; FUN_005877C0 adds it to the player aggregate","FUN_00587CB0; FUN_00587D00; FUN_005877C0:25-30",Confirmed
+scoring,participant,aux_counter,0x5124e2,2,s16,"auxiliary counter incremented with the stroke counter by FUN_0055F340; exact label Unresolved","FUN_0055F340:33-39",Unresolved
+scoring,participant,total_par,0x5124e6,2,s16,"per-player par total; FUN_00587D30 returns it and FUN_005877C0 adds the course par","FUN_00587D30; FUN_005877C0:24-27",Confirmed
+scoring,scorecard entry,displayed_flag,0x50,1,u8,"nonzero entry is displayed by the scorecard renderer; entries are 0x20 bytes","FUN_0060D260:118-135; FUN_0060DC40:55-60",Confirmed
+scoring,scorecard entry,result_code,0x51,1,u8,"index into the 0x6B1600 result-label table; written by FUN_0060DC40 from param_2","FUN_0060DC40:60; FUN_0060D260:134",Confirmed
+scoring,scorecard entry,event_points,0x54,4,s32,"award/penalty points accumulated into participant +0x5127DC and +0x512844; this is not the stroke count","FUN_0060DC40:61; FUN_0060CCE0:92-105",Confirmed
+scoring,global,ob_flag,0x6cd9ca,1,u8,"O.B. flag set by the flight/landing region check; maps to result code 0x0E (O.B., -60)","FUN_0054B370:3666-3674; FUN_0060DEA0:155-158",Confirmed
+scoring,global,water_flag,0x6cd9c9,1,u8,"water flag set by the airborne region check; consumed by the water splash/HUD path","FUN_0054B370:3666-3669; FUN_005C9E80:42",Inferred
+scoring,global,unplayable_flag,0x6cda34,1,u8,"unplayable/lost-ball flag; maps to result code 0x0F (-60) and a one-stroke penalty","FUN_0054B370:3716-3723; FUN_0060DEA0:151-154; FUN_00565890:282-295",Confirmed
+scoring,global,tree_penalty,0x6cd9cc,1,u8,"tree penalty flag; adds +2 strokes at hole close and displays 'Hit a Tree +2'","FUN_00624580:58-68; FUN_00565890:300-306",Confirmed
+scoring,global,rough_penalty,0x6cd9cd,1,u8,"rough penalty flag; adds +2 strokes at hole close and displays 'Rough +2'","FUN_00624580:58-68; FUN_00565890:307-312",Confirmed
+scoring,global,sand_penalty,0x6cd9ce,1,u8,"sand-trap penalty flag; adds +2 strokes at hole close and displays 'Sand Trap +2'","FUN_00624580:58-68; FUN_00565890:313-318",Confirmed

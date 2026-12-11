@@ -1,20 +1,20 @@
 # Retail disc image and everything extracted or derived from it
 *.iso
 *.PSS
-Full Disassembley/01-iso-extraction/
-Full Disassembley/**/SCUS_974.01
-Full Disassembley/**/*.ELF
-Full Disassembley/**/*.BIN
+Full Disassembly/01-iso-extraction/
+Full Disassembly/**/SCUS_974.01
+Full Disassembly/**/*.ELF
+Full Disassembly/**/*.BIN
 port/work/hotshots-prepared/
 port/work/hotshots-disc/
 port/work/vu1-captures/
 
 # Bulk decompiler/disassembler output (regenerable from the Ghidra scripts)
-Full Disassembley/**/decompiled-all/
-Full Disassembley/**/disassembly.txt
-Full Disassembley/**/*-output/
-Full Disassembley/**/*.cpp
-Full Disassembley/**/*.c
+Full Disassembly/**/decompiled-all/
+Full Disassembly/**/disassembly.txt
+Full Disassembly/**/*-output/
+Full Disassembly/**/*.cpp
+Full Disassembly/**/*.c
 
 # Nested runtime repositories have their own history
 port/work/PS2Recomp/
@@ -39,6 +39,10 @@ mc0/
 mc1/
 __pycache__/
 *.pyc
+
+# Local tooling state and ad-hoc debug output
+/.tmp-debug/
+.claude/
 
 # Local game research, generated outputs and machine-specific workbench
 /Easter Eggs/

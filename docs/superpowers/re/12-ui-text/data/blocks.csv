@@ -1,0 +1,49 @@
+table,block,screen,count
+0x554E20,caddie-select,Caddie Select Bios,20
+0x554E20,capsule-detail,Capsule Rare Sightings,22
+0x554E20,character-menu,Menu Characters & VS Coupons,8
+0x554E20,character-select,Character / Caddie / Costume / Wind,10
+0x554E20,character-select,Character Stats & Bios,48
+0x554E20,costume-select,Costume Select Descriptions,48
+0x554E20,course-select,Course Select Descriptions,30
+0x554E20,data-menu,Data Menu (Status / Replay / Items / Back),12
+0x554E20,equipment,A-Class Club & Ball Descriptions,20
+0x554E20,equipment,Club & Ball Descriptions,32
+0x554E20,help,Hidden Moves & Tips,10
+0x554E20,inventory,Inventory Lists (Clubs/Balls/Courses/Caddies/Costumes/Capsules/Items),18
+0x554E20,item-detail,Capsule Item Descriptions,22
+0x554E20,item-detail,Grid & Replay Camera Items,14
+0x554E20,item-detail,Hot Tips,10
+0x554E20,item-detail,Wallpaper / Music / Voice Item Descriptions,8
+0x554E20,item-vs,Item / VS Selection Help,12
+0x554E20,mode-help,Main Menu / Mode Help,10
+0x554E20,mode-help,Mode Descriptions (Tournament/VS/Practice/Mini),10
+0x554E20,multiplayer,Multiplayer Rules & Jeers,6
+0x554E20,network,Network Menus (Universe / Config / DNAS / Connect),36
+0x554E20,network-game,Create / Change Game & Course Select,30
+0x554E20,network-setup,Multiplayer / Network Game Setup,30
+0x554E20,round-rules,Round Settings / Mode Rules Help,10
+0x554E20,round-settings,Handicap / Points / Rules / Coupon / Confirm,20
+0x554E20,round-settings,Pinch-Hit Coupon Count,4
+0x554E20,rules,HSGF Rules & Handicap,20
+0x554E20,save-load,Play Data Load / Save / Format / Create,62
+0x554E20,shop,Shop Prompts & Help,14
+0x554E20,status,Overall Status & Course Records,52
+0x554E20,training-practice,Training / Mini-Golf / Practice Descriptions,2
+0x554E20,unlock,Normal / Hard Mode Unlock Notices,4
+0x554E20,vs-character,VS Opponent Bios,20
+0x554E20,vs-character,VS Unlock Status,5
+0x555EE0,exit,System / Exit to Title,1
+0x555EE0,loading,Loading,1
+0x555EE0,network-dnas,Network Authentication (DNAS) Errors,36
+0x555EE0,network-info,Network Universe / Information,4
+0x555EE0,network-lobby,Network Lobby / Game Errors,30
+0x555EE0,network-setup,Network Setup & Error Dialogs,29
+0x555EE0,notifications,Store / Unlock / Love Notifications,7
+0x555EE0,options,Options Menu Help,37
+0x555EE0,password,Password Entry Errors,2
+0x555EE0,replay,Replay / VTR - Delete Video,1
+0x555EE0,save-load,Save / Load - Memory Card Checks,3
+0x555EE0,shop,Shop Dialog & Name Formats,13
+0x555EE0,shop-coupon,Shop / Pinch-Hit Coupon Prompt,2
+0x555EE0,vs-unlock,VS Mode Unlock Notices,4

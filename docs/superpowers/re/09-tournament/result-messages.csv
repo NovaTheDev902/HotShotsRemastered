@@ -1,0 +1,13 @@
+case,string_addr,kind,meaning,source
+0,0x006CB0C0,round quality,round quality text; exact S/A..E accessor not traced,GAME FUN_0066a1e0 / strings at the given address
+1,0x006CB0E8,stage trial failed,next rank's Stage Trial failed,GAME FUN_0066a1e0 / strings at the given address
+2,0x006CB110,character unlocked,new playable character,GAME FUN_0066a1e0 / strings at the given address
+3,0x006CB130,loyalty up,character/caddie love increased,GAME FUN_0066a1e0 / strings at the given address
+4,0x006CB160,promoted,career rank/stage promotion,GAME FUN_0066a1e0 / strings at the given address
+5,0x006CB180,stage trial available,next Stage Trial unlocked,GAME FUN_0066a1e0 / strings at the given address
+6,0x006CB1C0,course acquired,new course unlocked,GAME FUN_0066a1e0 / strings at the given address
+7,0x006CB1E8,stage unlocked,next Tourney Stage unlocked,GAME FUN_0066a1e0 / strings at the given address
+8,0x006CB1F0,course variant unlocked,"mirrored, back tee, or Advanced Mode",GAME FUN_0066a1e0 / strings at the given address
+9,0x006CB270,hard VS opponent,VS hard-level character unlocked,GAME FUN_0066a1e0 / strings at the given address
+10,0x006CB2A0,continue prompt,result screen continue,GAME FUN_0066a1e0 / strings at the given address
+11,0x006CB0C0,rank / quality,rank banner path (FUN_0066a1e0 case 0xb; PTR_s_S_Rank_006bb9c0),GAME FUN_0066a1e0 / strings at the given address

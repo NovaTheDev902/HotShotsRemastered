@@ -1,0 +1,18 @@
+path=port/work/clean/fps-seeded-check/mc0/BASCUS-97401/save1
+size=127380 (0x1F194)
+
+header u16 values (derived):
+  0x0000 = 0x2001
+  0x0002 = 0x2000
+  0x0004 = 0x0020
+  0x0006 = 0x0020
+  0x005A = 0x0202
+  0x0066 = 0x0002
+  0x0068 = 0x0002
+
+profile name field 0x0001..0x000C: 12 bytes, blank/space-padded.
+Known-name search: no ASCII, UTF-16LE, Shift-JIS, "Phoebe", "HSG", or default
+glyph-name byte sequence matched anywhere in this slot.
+
+No raw card bytes are included in this derived summary. Use
+tools/inspect_save1.py against a local card if the raw header is needed.

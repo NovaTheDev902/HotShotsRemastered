@@ -1,0 +1,5 @@
+port\work\clean\fps-seeded-check\mc0\BASCUS-97401\save1: stored=0x4BD5C61C computed=0x4BD5C61C OK
+port\work\clean\fps-seeded-check\mc0\BASCUS-97401\save2: stored=0x00000000 computed=0x00000000 OK
+port\work\clean\pinch-hitter-profile-load-confirm-20261204\mc0\BASCUS-97401\save1: stored=0x4BD5C61C computed=0x4BD5C5F4 MISMATCH
+port\work\clean\fps-cmsar-swing-attribution\mc0\BASCUS-97401\save1: stored=0x4BD5C61C computed=0x4BD5C61C OK
+port\work\clean\tour-shot2-20261207\mc0\BASCUS-97401\save1: stored=0x4BD5C61C computed=0x4BD5C61C OK

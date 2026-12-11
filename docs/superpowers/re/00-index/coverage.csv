@@ -1,0 +1,20 @@
+domain,folder,rows,confidence,gap_count
+Courses,01-courses,15,High,2
+Holes,02-holes,1140,Medium,3
+Characters,03-characters,24,High,2
+Caddies,04-caddies,10,High,3
+Equipment,05-equipment,16,Medium,1
+Shop and items,06-shop-items,59,High,1
+Modes and flow,07-modes-flow,82,Medium,4
+Encounters,08-encounters,64,Medium,4
+Tournament,09-tournament,10,Medium,4
+Progression,10-progression,199,High,3
+Save format,11-save,58,High,1
+UI and text,12-ui-text,849,Medium,3
+Audio,13-audio,1040,High,3
+Movies,14-movies,6,High,2
+Assets and containers,15-assets,6125,High,2
+Overlays and functions,16-overlays,8,High,2
+State machines,17-state-machines,95,Medium,2
+AI,18-ai,24,Medium,1
+Simulation,19-simulation,98,Medium,2

@@ -1,0 +1,18 @@
+entry_name,format,decoded_size,texture_count,expected_mti_bytes,declared_by_equation,extra_payload,object_count,kind,name,first_u32,magic_at_0x0c,header_word1,codec,geometry_layout,payload_layout,layout
+pin.MTL,MTL,1952,3,4160,,,,,,,,,,,,
+pin.MTI,MTI,4160,,,True,0,,,,,,,,,,pixels+reverse-cluts
+douzou.MTL,MTL,2752,3,6592,,,,,,,,,,,,
+douzou.MTI,MTI,6592,,,True,0,,,,,,,,,,pixels+reverse-cluts
+target.mdl,MDL,3568,,,,,,,,224,,,,unresolved,,
+target.MTL,MTL,96,0,0,,,,,,,,,,,,
+drop.mdl,MDL,10688,,,,,,,,0,,,,unresolved,,
+flag00.mor,0x50-family,80,,,,,1,2,,,,,,,unresolved,
+flag05.mor,0x50-family,304,,,,,3,5,,,,,,,unresolved,
+i-16_s1111_w110.ani,0x50-family,1536,,,,,1,0,,,,,,,unresolved,
+ca_pc00_ea_r00.cam,0x50-family,27664,,,,,2,455923201,Camera01,,,,,,unresolved,
+jungle_h01_s1111.MTA,0x50-family,80,,,,,1,3,Material #878,,,,,,unresolved,
+hakone_h03.UVA,0x50-family,256,,,,,3,2,Line04,,,,,,unresolved,
+ga_pc07_bi_r01.vca,0x50-family,176,,,,,1,6,surprise_mark,,,,,,unresolved,
+cp_01.hd,sound-envelope,1110,,,,,,,,,SShd,19712,unresolved (row 13),,,
+cp_01.bd,sound-envelope,19712,,,,,,,,,,0,unresolved (row 13),,,
+j_01.sq,sound-envelope,1017,,,,,,,,,SSsq,360,unresolved (row 13),,,

@@ -1,0 +1,55 @@
+file,course_id,course_name,season,entry,source,confidence
+CUP010.XB,1,Mt. Sakura C.C.,0,data\ge\cup\crs1\sp\cup.mdl,GE/CUP/CUP010.XB,Confirmed asset; season folder interpretation Inferred
+CUP011.XB,1,Mt. Sakura C.C.,1,data\ge\cup\crs1\su\cup.mdl,GE/CUP/CUP011.XB,Confirmed asset; season folder interpretation Inferred
+CUP012.XB,1,Mt. Sakura C.C.,2,data\ge\cup\crs1\au\cup.mdl,GE/CUP/CUP012.XB,Confirmed asset; season folder interpretation Inferred
+CUP013.XB,1,Mt. Sakura C.C.,3,data\ge\cup\crs1\wi\cup.mdl,GE/CUP/CUP013.XB,Confirmed asset; season folder interpretation Inferred
+CUP020.XB,2,Aloha Beach Resort,0,data\ge\cup\crs2\sp\cup.mdl,GE/CUP/CUP020.XB,Confirmed asset; season folder interpretation Inferred
+CUP021.XB,2,Aloha Beach Resort,1,data\ge\cup\crs2\su\cup.mdl,GE/CUP/CUP021.XB,Confirmed asset; season folder interpretation Inferred
+CUP022.XB,2,Aloha Beach Resort,2,data\ge\cup\crs2\au\cup.mdl,GE/CUP/CUP022.XB,Confirmed asset; season folder interpretation Inferred
+CUP023.XB,2,Aloha Beach Resort,3,data\ge\cup\crs2\wi\cup.mdl,GE/CUP/CUP023.XB,Confirmed asset; season folder interpretation Inferred
+CUP030.XB,3,Western Valley C.C.,0,data\ge\cup\crs3\sp\cup.mdl,GE/CUP/CUP030.XB,Confirmed asset; season folder interpretation Inferred
+CUP031.XB,3,Western Valley C.C.,1,data\ge\cup\crs3\su\cup.mdl,GE/CUP/CUP031.XB,Confirmed asset; season folder interpretation Inferred
+CUP032.XB,3,Western Valley C.C.,2,data\ge\cup\crs3\au\cup.mdl,GE/CUP/CUP032.XB,Confirmed asset; season folder interpretation Inferred
+CUP033.XB,3,Western Valley C.C.,3,data\ge\cup\crs3\wi\cup.mdl,GE/CUP/CUP033.XB,Confirmed asset; season folder interpretation Inferred
+CUP040.XB,4,Bagpipe Classic,0,data\ge\cup\crs4\sp\cup.mdl,GE/CUP/CUP040.XB,Confirmed asset; season folder interpretation Inferred
+CUP041.XB,4,Bagpipe Classic,1,data\ge\cup\crs4\su\cup.mdl,GE/CUP/CUP041.XB,Confirmed asset; season folder interpretation Inferred
+CUP042.XB,4,Bagpipe Classic,2,data\ge\cup\crs4\au\cup.mdl,GE/CUP/CUP042.XB,Confirmed asset; season folder interpretation Inferred
+CUP043.XB,4,Bagpipe Classic,3,data\ge\cup\crs4\wi\cup.mdl,GE/CUP/CUP043.XB,Confirmed asset; season folder interpretation Inferred
+CUP050.XB,5,United Forest G.C.,0,data\ge\cup\crs5\sp\cup.mdl,GE/CUP/CUP050.XB,Confirmed asset; season folder interpretation Inferred
+CUP051.XB,5,United Forest G.C.,1,data\ge\cup\crs5\su\cup.mdl,GE/CUP/CUP051.XB,Confirmed asset; season folder interpretation Inferred
+CUP052.XB,5,United Forest G.C.,2,data\ge\cup\crs5\au\cup.mdl,GE/CUP/CUP052.XB,Confirmed asset; season folder interpretation Inferred
+CUP053.XB,5,United Forest G.C.,3,data\ge\cup\crs5\wi\cup.mdl,GE/CUP/CUP053.XB,Confirmed asset; season folder interpretation Inferred
+CUP060.XB,6,Northern Fox C.C.,0,data\ge\cup\crs6\sp\cup.mdl,GE/CUP/CUP060.XB,Confirmed asset; season folder interpretation Inferred
+CUP061.XB,6,Northern Fox C.C.,1,data\ge\cup\crs6\su\cup.mdl,GE/CUP/CUP061.XB,Confirmed asset; season folder interpretation Inferred
+CUP062.XB,6,Northern Fox C.C.,2,data\ge\cup\crs6\au\cup.mdl,GE/CUP/CUP062.XB,Confirmed asset; season folder interpretation Inferred
+CUP063.XB,6,Northern Fox C.C.,3,data\ge\cup\crs6\wi\cup.mdl,GE/CUP/CUP063.XB,Confirmed asset; season folder interpretation Inferred
+CUP070.XB,7,Day Dream G.C.,0,data\ge\cup\crs7\sp\cup.mdl,GE/CUP/CUP070.XB,Confirmed asset; season folder interpretation Inferred
+CUP071.XB,7,Day Dream G.C.,1,data\ge\cup\crs7\su\cup.mdl,GE/CUP/CUP071.XB,Confirmed asset; season folder interpretation Inferred
+CUP072.XB,7,Day Dream G.C.,2,data\ge\cup\crs7\au\cup.mdl,GE/CUP/CUP072.XB,Confirmed asset; season folder interpretation Inferred
+CUP073.XB,7,Day Dream G.C.,3,data\ge\cup\crs7\wi\cup.mdl,GE/CUP/CUP073.XB,Confirmed asset; season folder interpretation Inferred
+CUP080.XB,8,Wild Green C.C.,0,data\ge\cup\crs8\sp\cup.mdl,GE/CUP/CUP080.XB,Confirmed asset; season folder interpretation Inferred
+CUP081.XB,8,Wild Green C.C.,1,data\ge\cup\crs8\su\cup.mdl,GE/CUP/CUP081.XB,Confirmed asset; season folder interpretation Inferred
+CUP082.XB,8,Wild Green C.C.,2,data\ge\cup\crs8\au\cup.mdl,GE/CUP/CUP082.XB,Confirmed asset; season folder interpretation Inferred
+CUP083.XB,8,Wild Green C.C.,3,data\ge\cup\crs8\wi\cup.mdl,GE/CUP/CUP083.XB,Confirmed asset; season folder interpretation Inferred
+CUP090.XB,9,Silk Road Classic,0,data\ge\cup\crs9\sp\cup.mdl,GE/CUP/CUP090.XB,Confirmed asset; season folder interpretation Inferred
+CUP091.XB,9,Silk Road Classic,1,data\ge\cup\crs9\su\cup.mdl,GE/CUP/CUP091.XB,Confirmed asset; season folder interpretation Inferred
+CUP092.XB,9,Silk Road Classic,2,data\ge\cup\crs9\au\cup.mdl,GE/CUP/CUP092.XB,Confirmed asset; season folder interpretation Inferred
+CUP093.XB,9,Silk Road Classic,3,data\ge\cup\crs9\wi\cup.mdl,GE/CUP/CUP093.XB,Confirmed asset; season folder interpretation Inferred
+CUP100.XB,10,Blue Lagoon C.C.,0,data\ge\cup\crs10\sp\cup.mdl,GE/CUP/CUP100.XB,Confirmed asset; season folder interpretation Inferred
+CUP101.XB,10,Blue Lagoon C.C.,1,data\ge\cup\crs10\su\cup.mdl,GE/CUP/CUP101.XB,Confirmed asset; season folder interpretation Inferred
+CUP102.XB,10,Blue Lagoon C.C.,2,data\ge\cup\crs10\au\cup.mdl,GE/CUP/CUP102.XB,Confirmed asset; season folder interpretation Inferred
+CUP103.XB,10,Blue Lagoon C.C.,3,data\ge\cup\crs10\wi\cup.mdl,GE/CUP/CUP103.XB,Confirmed asset; season folder interpretation Inferred
+CUP110.XB,11,Fujizakura C.C.,0,data\ge\cup\crs11\sp\cup.mdl,GE/CUP/CUP110.XB,Confirmed asset; season folder interpretation Inferred
+CUP111.XB,11,Fujizakura C.C.,1,data\ge\cup\crs11\su\cup.mdl,GE/CUP/CUP111.XB,Confirmed asset; season folder interpretation Inferred
+CUP112.XB,11,Fujizakura C.C.,2,data\ge\cup\crs11\au\cup.mdl,GE/CUP/CUP112.XB,Confirmed asset; season folder interpretation Inferred
+CUP113.XB,11,Fujizakura C.C.,3,data\ge\cup\crs11\wi\cup.mdl,GE/CUP/CUP113.XB,Confirmed asset; season folder interpretation Inferred
+CUP120.XB,12,Kawana Hotel G.C.,0,data\ge\cup\crs12\sp\cup.mdl,GE/CUP/CUP120.XB,Confirmed asset; season folder interpretation Inferred
+CUP121.XB,12,Kawana Hotel G.C.,1,data\ge\cup\crs12\su\cup.mdl,GE/CUP/CUP121.XB,Confirmed asset; season folder interpretation Inferred
+CUP122.XB,12,Kawana Hotel G.C.,2,data\ge\cup\crs12\au\cup.mdl,GE/CUP/CUP122.XB,Confirmed asset; season folder interpretation Inferred
+CUP123.XB,12,Kawana Hotel G.C.,3,data\ge\cup\crs12\wi\cup.mdl,GE/CUP/CUP123.XB,Confirmed asset; season folder interpretation Inferred
+CUP130.XB,13,Samurai Golf Club,0,data\ge\cup\crs13\sp\cup.mdl,GE/CUP/CUP130.XB,Confirmed asset; season folder interpretation Inferred
+CUP131.XB,13,Samurai Golf Club,1,data\ge\cup\crs13\su\cup.mdl,GE/CUP/CUP131.XB,Confirmed asset; season folder interpretation Inferred
+CUP132.XB,13,Samurai Golf Club,2,data\ge\cup\crs13\au\cup.mdl,GE/CUP/CUP132.XB,Confirmed asset; season folder interpretation Inferred
+CUP133.XB,13,Samurai Golf Club,3,data\ge\cup\crs13\wi\cup.mdl,GE/CUP/CUP133.XB,Confirmed asset; season folder interpretation Inferred
+CUP140.XB,14,course 14,0,data\ge\cup\crs14\sp\cup.mdl,GE/CUP/CUP140.XB,Confirmed asset; season folder interpretation Inferred
+CUP150.XB,15,course 15,0,data\ge\cup\crs15\sp\cup.mdl,GE/CUP/CUP150.XB,Confirmed asset; season folder interpretation Inferred

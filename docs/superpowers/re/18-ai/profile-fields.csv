@@ -1,0 +1,18 @@
+offset,type,width,field,confirmed_consumer,effect,confidence
+0x00,f32,4,power,GAME FUN_00581800,Base distance multiplier; clamped into the club carry formula,Confirmed
+0x04,f32,4,control,GAME FUN_00582A20,Base dispersion/control term; added to club and ball control before lie scaling,Confirmed
+0x08,f32,4,impact,GAME FUN_00581960,Impact term added to club and ball impact values,Confirmed
+0x0C,f32,4,spin,GAME FUN_00584160,Spin term read in the shot-power/dispersion routine,Inferred label
+0x10,f32,4,curve_modifier,GAME FUN_00584160,Multiplies the final power value; also the float at 0x363120+id*0x20,Confirmed
+0x14,s8,1,dispersion_bias,GAME FUN_00584160,Added as bias*0x28 with sign selected by 0x6CDAC5,Inferred role
+0x15,s8,1,case_control_8_11,GAME FUN_00582A20,For bRam006CDA58 8..11: negative=1.3x control, positive=0.5x; case code role not proven,Inferred role
+0x16,s8,1,case_control_12_15,GAME FUN_00582A20,For bRam006CDA58 12..15: negative=1.3x control, positive=0.5x; case code role not proven,Inferred role
+0x17,s8,1,unresolved_signed,None found,,Unresolved
+0x18,u8,1,unresolved_zero,None found,Observed zero in all 24 records,Unresolved
+0x19,s8,1,skill_byte,GAME FUN_00559400; GAME FUN_00577F80,Writes character skill seed to 0x51BD00; FUN_00577F80 adds DAT_006BDD18[participant+3],Confirmed
+0x1A,u8,1,unresolved_1a,None found,Observed 0..2,Unresolved
+0x1B,u8,1,special_a,GAME FUN_005880A0,0=off 1=CPU-flag-gated 2=on; selects 5 vs 3 candidate bits,Inferred role
+0x1C,u8,1,special_b,GAME FUN_00588120,0=off 1=CPU-flag-gated 2=on; same gate family as special_a,Inferred role
+0x1D,u8,1,power_jitter,GAME FUN_005882E0,0=fixed 0.3-distance jitter 1=remaining-distance fraction,Inferred role
+0x1E,u8,1,unresolved_1e,None found,Observed 0..2,Unresolved
+0x1F,u8,1,unresolved_1f,None found,Observed 0..2,Unresolved

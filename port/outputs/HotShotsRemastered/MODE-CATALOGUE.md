@@ -25,7 +25,7 @@ It checks only the literals 0 and 1 — no `switch`, no jump table, no other cas
 
 ## Every write to `DAT_004f9ba8`
 
-See `native/mode-select-writers.csv`. Confirmed by `grep -rl DAT_004f9ba8` across the whole `Full Disassembley` tree: the symbol appears **only** inside `SYSTEM/decompiled-all/` (and its duplicate exports under `05-symbols-labels/ghidra-system*`) — never in MENU, GAME, OFFMN, MOVIE, ONMN, the boot ELF, or NTGUI. There are exactly two writers, both inside SYSTEM's own main loop context, and one getter:
+See `native/mode-select-writers.csv`. Confirmed by `grep -rl DAT_004f9ba8` across the whole `Full Disassembly` tree: the symbol appears **only** inside `SYSTEM/decompiled-all/` (and its duplicate exports under `05-symbols-labels/ghidra-system*`) — never in MENU, GAME, OFFMN, MOVIE, ONMN, the boot ELF, or NTGUI. There are exactly two writers, both inside SYSTEM's own main loop context, and one getter:
 
 - **`FUN_0022d730`** (instruction `0022d738: sw zero,-0x6458(at)`) — unconditionally writes `0` (select MENU). Classified `reset-default`: this is SYSTEM's main loop's own idle/title-return branch, not a menu option.
 - **`FUN_0022d750`** (instruction `0022d758: sw v1,-0x6458(at)`) — unconditionally writes `1` (select GAME). Classified `launch-trigger` (extending the plan's three-way scheme by one label — see ledger ruling): it's reached only when SYSTEM's main loop (`entry_0022CD00`) sees `DAT_0051bc80 == 1`, so it names "launch GAME" as an *effect*, not a golf mode as a *cause*.

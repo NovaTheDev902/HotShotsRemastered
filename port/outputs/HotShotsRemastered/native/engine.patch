@@ -10983,13 +10983,14 @@ diff --git a/ps2xRuntime/src/lib/ps2_pad.cpp b/ps2xRuntime/src/lib/ps2_pad.cpp
 index 8590f14..9dffb58 100644
 --- a/ps2xRuntime/src/lib/ps2_pad.cpp
 +++ b/ps2xRuntime/src/lib/ps2_pad.cpp
-@@ -1,9 +1,51 @@
+@@ -1,9 +1,52 @@
  #include "runtime/ps2_pad.h"
  #include "ps2_host_backend.h"
 +#ifdef HOTSHOTS_NATIVE_FRONTEND
 +#include "win32_frontend.h"
 +#endif
 +#include <chrono>
++#include <cstdio>
 +#include <cstdlib>
  #include <cstring>
 +#include <string>
@@ -11035,7 +11036,7 @@ index 8590f14..9dffb58 100644
      constexpr uint8_t kPadAnalogMarker = 0x73;
      constexpr uint8_t kPadStickCenter = 0x80;
  
-@@ -23,103 +65,149 @@ namespace
+@@ -23,103 +65,157 @@ namespace
      constexpr uint16_t PAD_L1 = 0x0400u;
      constexpr uint16_t PAD_R2 = 0x0200u;
      constexpr uint16_t PAD_L2 = 0x0100u;
@@ -11204,11 +11205,19 @@ index 8590f14..9dffb58 100644
 -        if (IsKeyDown(KEY_TAB))
 -            clearBit(PAD_SELECT);
 +        static const char *script = std::getenv("HOTSHOTS_INPUT_SCRIPT");
++        static const bool traceScript = std::getenv("HOTSHOTS_TRACE_PAD") != nullptr;
++        static uint64_t scriptPolls = 0;
++        double seconds = 0.0;
++        uint16_t scriptMask = 0xFFFFu;
 +        if (script && *script)
 +        {
-+            const double seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - g_processStart).count();
-+            btns &= scriptedButtons(script, seconds);
++            seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - g_processStart).count();
++            scriptMask = scriptedButtons(script, seconds);
 +        }
++        if (traceScript && scriptPolls++ % 3000u == 0u)
++            std::fprintf(stderr, "[hotshots:pad-script-clock] seconds=%.3f configured=%u mask=0x%04x\n",
++                         seconds, script && *script ? 1u : 0u, scriptMask);
++        btns &= scriptMask;
 +
 +        static const bool scriptedInputOnly = std::getenv("HOTSHOTS_SCRIPTED_INPUT_ONLY") != nullptr;
 +        if (scriptedInputOnly)
@@ -11785,28 +11794,46 @@ index 45cb9d2..9819087 100644
              << " vtableReadable=" << (vtableReadable ? "yes" : "no")
              << " vtbl[0]=0x" << vtableSlot0
              << " vtbl[4]=0x" << vtableSlot4
-@@ -1396,7 +1667,111 @@ bool PS2Runtime::dispatchGuestBranch(uint8_t *rdram,
+@@ -1396,7 +1667,208 @@ bool PS2Runtime::dispatchGuestBranch(uint8_t *rdram,
  
      RecompiledFunction targetFn = lookupFunction(targetPc);
      const uint32_t entryPc = ctx->pc;
 -    targetFn(rdram, ctx, this);
++    static const bool traceFileIoEnabled = std::getenv("HOTSHOTS_TRACE_FILEIO") != nullptr;
++    static const bool traceDispatchEnabled = traceFileIoEnabled ||
++                                             std::getenv("HOTSHOTS_TRACE_MENU_TICK") != nullptr ||
++                                             std::getenv("HOTSHOTS_TRACE_PAD_STATE") != nullptr ||
++                                             std::getenv("HOTSHOTS_TRACE_GAME_TARGETS") != nullptr;
++    static const bool profileGuestRequested = std::getenv("HOTSHOTS_PROFILE_GUEST") != nullptr;
++    if (!traceDispatchEnabled)
++    {
++        if (profileGuestRequested && guest_call_profile::enabled())
++        {
++            guest_call_profile::Scope profile(reinterpret_cast<uintptr_t>(targetFn), entryPc);
++            targetFn(rdram, ctx, this);
++        }
++        else
++        {
++            targetFn(rdram, ctx, this);
++        }
++        if (isStopRequested() || ctx->pc == 0u)
++        {
++            return false;
++        }
++        if (ctx->pc == entryPc)
++        {
++            ctx->pc = fallthroughPc;
++        }
++        return ctx->pc == fallthroughPc;
++    }
 +    static std::atomic<uint32_t> fileCallTraceCount{0u};
-+    const bool traceFileCall = ([]() -> const char * { static const char *const cached = std::getenv("HOTSHOTS_TRACE_FILEIO"); return cached; }()) != nullptr &&
++    const bool traceFileCall = traceFileIoEnabled &&
 +                               (targetPc == 0x001091A8u || targetPc == 0x001097F0u) &&
 +                               fileCallTraceCount.fetch_add(1u, std::memory_order_relaxed) < 512u;
 +    static std::atomic<uint32_t> resourceCallTraceCount{0u};
 +    const bool binderOpen = targetPc >= 0x00234BE0u && targetPc <= 0x00234D08u;
 +    const bool resourceLoader = targetPc >= 0x00236EF0u && targetPc <= 0x00237910u;
 +    const bool resourcePathHelper = targetPc >= 0x002381A0u && targetPc <= 0x00238320u;
-+    const uint32_t resourceStringAddress = getRegU32(ctx, 4);
-+    const char *resourceString = reinterpret_cast<const char *>(getConstMemPtr(rdram, resourceStringAddress));
-+    const bool looksLikeResourcePath = resourceString &&
-+        (std::strncmp(resourceString, "..", 2u) == 0 ||
-+         std::strncmp(resourceString, "crs/", 4u) == 0 ||
-+         std::strncmp(resourceString, "crs\\", 4u) == 0 ||
-+         std::strncmp(resourceString, "CRS/", 4u) == 0 ||
-+         std::strncmp(resourceString, "CRS\\", 4u) == 0 ||
-+         std::strncmp(resourceString, "database", 8u) == 0);
 +    const bool sourceInResourceLoader = sourcePc >= 0x00236EF0u && sourcePc <= 0x00237910u;
 +    const bool sourceInResourcePathHelper = sourcePc >= 0x002381A0u && sourcePc <= 0x00238320u;
 +    const bool sourceInBinderOpen = sourcePc >= 0x00234BE0u && sourcePc <= 0x00234D08u;
@@ -11816,7 +11843,7 @@ index 45cb9d2..9819087 100644
 +        (resourcePathHelper && !sourceInResourcePathHelper);
 +    const bool largeCourseAllocation = targetPc == 0x00101030u && sourceInResourceLoader &&
 +                                       getRegU32(ctx, 4) >= 0x01000000u;
-+    const bool traceResourceCall = ([]() -> const char * { static const char *const cached = std::getenv("HOTSHOTS_TRACE_FILEIO"); return cached; }()) != nullptr &&
++    const bool traceResourceCall = traceFileIoEnabled &&
 +                                   (externalResourceEntry || largeCourseAllocation) &&
 +                                   resourceCallTraceCount.fetch_add(1u, std::memory_order_relaxed) < 512u;
 +    if (traceFileCall)
@@ -11841,6 +11868,20 @@ index 45cb9d2..9819087 100644
 +    }
 +    if (traceResourceCall)
 +    {
++        const char *resourceString = nullptr;
++        bool looksLikeResourcePath = false;
++        if (!largeCourseAllocation)
++        {
++            const uint32_t resourceStringAddress = getRegU32(ctx, 4);
++            resourceString = reinterpret_cast<const char *>(getConstMemPtr(rdram, resourceStringAddress));
++            looksLikeResourcePath = resourceString &&
++                (std::strncmp(resourceString, "..", 2u) == 0 ||
++                 std::strncmp(resourceString, "crs/", 4u) == 0 ||
++                 std::strncmp(resourceString, "crs\\", 4u) == 0 ||
++                 std::strncmp(resourceString, "CRS/", 4u) == 0 ||
++                 std::strncmp(resourceString, "CRS\\", 4u) == 0 ||
++                 std::strncmp(resourceString, "database", 8u) == 0);
++        }
 +        std::cerr << "[guest-resource-call] target=0x" << std::hex << targetPc
 +                  << " caller=0x" << sourcePc
 +                  << " a0=0x" << getRegU32(ctx, 4)
@@ -11864,17 +11905,82 @@ index 45cb9d2..9819087 100644
 +        return value ? static_cast<uint64_t>(std::strtoull(value, nullptr, 10)) : uint64_t{0};
 +    }();
 +    const bool menuCall = (entryPc >= 0x53CD80u && entryPc < 0x5C2000u) || sourcePc == 0x5536E8u;
-+    const uint64_t tick = menuTraceTick && menuCall && m_eeScheduler ? m_eeScheduler->currentVSyncTick() : 0u;
-+    const bool traceMenuCall = tick != 0 && tick >= menuTraceTick && tick - menuTraceTick < 4;
++    const bool padReadCall = entryPc == 0x00230938u;
++    const uint64_t tick = menuTraceTick && (menuCall || padReadCall) && m_eeScheduler ? m_eeScheduler->currentVSyncTick() : 0u;
++    const bool traceTick = tick != 0 && tick >= menuTraceTick && tick - menuTraceTick < 4;
++    const bool traceMenuCall = traceTick && menuCall;
++    const bool tracePadPacket = traceTick && padReadCall && std::getenv("HOTSHOTS_TRACE_PAD_STATE");
++    static const bool traceGameTargets = std::getenv("HOTSHOTS_TRACE_GAME_TARGETS") != nullptr;
++    const bool isGameTraceTarget = entryPc == 0x560C70u || entryPc == 0x5882E0u || entryPc == 0x5881D0u;
++    static std::atomic<unsigned> gameTargetTraceCount{0};
++    const bool traceGameTarget = traceGameTargets && isGameTraceTarget &&
++                                 gameTargetTraceCount.fetch_add(1u, std::memory_order_relaxed) < 512u;
++    if (traceGameTarget)
++    {
++        const uint64_t tick = m_eeScheduler ? m_eeScheduler->currentVSyncTick() : 0u;
++        const uint32_t a0 = getRegU32(ctx, 4);
++        std::fprintf(stderr, "[hotshots:game-target] tick=%llu source=0x%x target=0x%x a0=0x%x a1=0x%x a2=0x%x a3=0x%x",
++                     static_cast<unsigned long long>(tick), sourcePc, entryPc, a0,
++                     getRegU32(ctx, 5), getRegU32(ctx, 6), getRegU32(ctx, 7));
++        if (entryPc == 0x5882E0u)
++        {
++            const uint32_t object = a0 & 0x01FFFFFFu;
++            if (object <= 0x01FFEEEFu)
++            {
++                const uint32_t address = object + 0x110Cu;
++                const uint32_t flag = static_cast<uint32_t>(rdram[address]) |
++                                      (static_cast<uint32_t>(rdram[address + 1u]) << 8u) |
++                                      (static_cast<uint32_t>(rdram[address + 2u]) << 16u) |
++                                      (static_cast<uint32_t>(rdram[address + 3u]) << 24u);
++                std::fprintf(stderr, " object+110c=0x%x", flag);
++            }
++            else
++            {
++                std::fprintf(stderr, " object+110c=unmapped");
++            }
++        }
++        std::fputc('\n', stderr);
++    }
 +    if (traceMenuCall)
 +    {
-+        std::fprintf(stderr, "[hotshots:menu-call] tick=%llu source=0x%x target=0x%x a0=0x%x a1=0x%x\n",
++        std::fprintf(stderr, "[hotshots:menu-call] tick=%llu source=0x%x target=0x%x a0=0x%x a1=0x%x a2=0x%x a3=0x%x\n",
 +                     static_cast<unsigned long long>(tick), sourcePc, entryPc,
-+                     getRegU32(ctx, 4), getRegU32(ctx, 5));
++                     getRegU32(ctx, 4), getRegU32(ctx, 5), getRegU32(ctx, 6), getRegU32(ctx, 7));
++        if (entryPc == 0x5A08B0u && std::getenv("HOTSHOTS_TRACE_PAD_STATE"))
++        {
++            std::fprintf(stderr, "[hotshots:pad-state] tick=%llu", static_cast<unsigned long long>(tick));
++            for (uint32_t row = 0; row < 16u; ++row)
++            {
++                const uint32_t currentAddress = 0x0050E9E2u + row * 0x84u;
++                const uint32_t previousAddress = 0x0050EA06u + row * 0x84u;
++                const uint16_t current = static_cast<uint16_t>(rdram[currentAddress]) |
++                                         (static_cast<uint16_t>(rdram[currentAddress + 1u]) << 8u);
++                const uint16_t previous = static_cast<uint16_t>(rdram[previousAddress]) |
++                                          (static_cast<uint16_t>(rdram[previousAddress + 1u]) << 8u);
++                std::fprintf(stderr, " row%u=%04x/%04x", row, current, previous);
++            }
++            std::fprintf(stderr, "\n");
++        }
 +    }
 +    {
 +        guest_call_profile::Scope profile(reinterpret_cast<uintptr_t>(targetFn), entryPc);
 +        targetFn(rdram, ctx, this);
++    }
++    if (tracePadPacket)
++    {
++        const uint32_t dataAddress = getRegU32(ctx, 6);
++        const uint32_t dataOffset = dataAddress & 0x01FFFFFFu;
++        if (dataOffset + 4u <= 0x02000000u)
++        {
++            const uint16_t packetButtons = (static_cast<uint16_t>(rdram[dataOffset + 2u]) << 8u) |
++                                           static_cast<uint16_t>(rdram[dataOffset + 3u]);
++            if (packetButtons != 0xFFFFu)
++            {
++                std::fprintf(stderr, "[hotshots:pad-packet] tick=%llu port=%u slot=%u data=0x%x result=%u id=0x%02x buttons=0x%04x\n",
++                             static_cast<unsigned long long>(tick), getRegU32(ctx, 4), getRegU32(ctx, 5),
++                             dataAddress, getRegU32(ctx, 2), rdram[dataOffset + 1u], packetButtons);
++            }
++        }
 +    }
 +    if (traceFileCall)
 +    {
@@ -11898,7 +12004,7 @@ index 45cb9d2..9819087 100644
  
      if (isStopRequested() || ctx->pc == 0u)
      {
-@@ -1437,6 +1812,42 @@ void PS2Runtime::executeVU0Microprogram(uint8_t *rdram, R5900Context *ctx, uint3
+@@ -1437,6 +1844,42 @@ void PS2Runtime::executeVU0Microprogram(uint8_t *rdram, R5900Context *ctx, uint3
          return;
      }
  
@@ -11941,7 +12047,7 @@ index 45cb9d2..9819087 100644
      m_vu0.reset();
      copyVu0ContextToState(ctx, m_vu0.state());
      m_vu0.execute(vu0Code, PS2_VU0_CODE_SIZE,
-@@ -1485,8 +1896,18 @@ void PS2Runtime::handleBreak(uint8_t *rdram, R5900Context *ctx)
+@@ -1485,8 +1928,18 @@ void PS2Runtime::handleBreak(uint8_t *rdram, R5900Context *ctx)
  
  void PS2Runtime::drainCompletedDmacHandlers(uint8_t *rdram)
  {
@@ -11960,7 +12066,7 @@ index 45cb9d2..9819087 100644
          ps2_syscalls::dispatchDmacHandlersForCause(rdram, this, cause);
      }
  }
-@@ -1658,10 +2079,11 @@ void PS2Runtime::resetGuestHeapLocked(uint32_t guestBase, uint32_t guestLimit)
+@@ -1658,10 +2103,11 @@ void PS2Runtime::resetGuestHeapLocked(uint32_t guestBase, uint32_t guestLimit)
          limit = 0u;
      }
  
@@ -11974,7 +12080,7 @@ index 45cb9d2..9819087 100644
      }
  
      m_guestHeapBase = base;
-@@ -1681,20 +2103,6 @@ void PS2Runtime::ensureGuestHeapInitializedLocked()
+@@ -1681,20 +2127,6 @@ void PS2Runtime::ensureGuestHeapInitializedLocked()
      resetGuestHeapLocked(suggested, clampGuestHeapLimit(0u));
  }
  
@@ -11995,7 +12101,7 @@ index 45cb9d2..9819087 100644
  uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
  {
      if (size == 0u)
-@@ -1714,53 +2122,43 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
+@@ -1714,53 +2146,43 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
          return 0u;
      }
  
@@ -12066,7 +12172,7 @@ index 45cb9d2..9819087 100644
  
          m_guestHeapEnd = std::max(m_guestHeapEnd, static_cast<uint32_t>(allocEnd));
          return alignedAddr;
-@@ -1769,39 +2167,250 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
+@@ -1769,39 +2191,250 @@ uint32_t PS2Runtime::allocateGuestBlockLocked(uint32_t size, uint32_t alignment)
      return 0u;
  }
  
@@ -12334,7 +12440,7 @@ index 45cb9d2..9819087 100644
  }
  
  void PS2Runtime::configureGuestHeap(uint32_t guestBase, uint32_t guestLimit)
-@@ -1873,55 +2482,40 @@ uint32_t PS2Runtime::guestRealloc(uint32_t guestAddr, uint32_t newSize, uint32_t
+@@ -1873,55 +2506,40 @@ uint32_t PS2Runtime::guestRealloc(uint32_t guestAddr, uint32_t newSize, uint32_t
      std::lock_guard<std::mutex> lock(m_guestHeapMutex);
      ensureGuestHeapInitializedLocked();
  
@@ -12407,7 +12513,7 @@ index 45cb9d2..9819087 100644
          }
      }
  
-@@ -2165,12 +2759,18 @@ void PS2Runtime::kickGifDmaChainFromMMIO(uint8_t *rdram,
+@@ -2165,12 +2783,18 @@ void PS2Runtime::kickGifDmaChainFromMMIO(uint8_t *rdram,
      ps2TraceGuestWrite(rdram, GIF_TADR, 4u, tadr, 0u, "WRITE32", ctx);
      m_memory.writeIORegister(GIF_TADR, tadr);
      ps2TraceGuestWrite(rdram, GIF_CHCR, 4u, chcr, 0u, "WRITE32", ctx);
@@ -12432,7 +12538,7 @@ index 45cb9d2..9819087 100644
      {
          drainCompletedDmacHandlers(rdram);
          return;
-@@ -2346,6 +2946,7 @@ void PS2Runtime::run()
+@@ -2346,6 +2970,7 @@ void PS2Runtime::run()
      resetIop();
      ps2_stubs::resetAudioStubState();
      ps2_stubs::resetMpegStubState();
@@ -12440,7 +12546,7 @@ index 45cb9d2..9819087 100644
      initializeEeKernelState(m_memory.getRDRAM());
      m_cpuContext.r[4] = _mm_setzero_si128();
      m_cpuContext.r[5] = _mm_setzero_si128();
-@@ -2357,10 +2958,19 @@ void PS2Runtime::run()
+@@ -2357,10 +2982,19 @@ void PS2Runtime::run()
  
      RUNTIME_LOG("Starting execution at address 0x" << std::hex << m_cpuContext.pc << std::dec);
  
@@ -12464,7 +12570,7 @@ index 45cb9d2..9819087 100644
  
      std::atomic<bool> gameThreadFinished{false};
  
-@@ -2386,8 +2996,334 @@ void PS2Runtime::run()
+@@ -2386,8 +3020,334 @@ void PS2Runtime::run()
          gameThreadFinished.store(true, std::memory_order_release); });
  
      uint64_t tick = 0;
@@ -12799,7 +12905,7 @@ index 45cb9d2..9819087 100644
          PS2_IF_AGRESSIVE_LOGS({
              tick++;
              if ((tick % 120) == 0)
-@@ -2422,36 +3358,252 @@ void PS2Runtime::run()
+@@ -2422,36 +3382,252 @@ void PS2Runtime::run()
          });
          uint32_t presentWidth = FB_WIDTH;
          uint32_t presentHeight = DEFAULT_DISPLAY_HEIGHT;
@@ -13077,7 +13183,7 @@ index 45cb9d2..9819087 100644
      }
  
      requestStop();
-@@ -2460,13 +3612,25 @@ void PS2Runtime::run()
+@@ -2460,13 +3636,25 @@ void PS2Runtime::run()
          gameThread.join();
      }
  
@@ -21554,3 +21660,245 @@ index b50a4cf..5b6a2c6 100644
                      ++g_padReadLogCount;
                  }
              }
+
+diff --git a/ps2xRecomp/src/lib/function_emitter.cpp b/ps2xRecomp/src/lib/function_emitter.cpp
+index 84c3cd2..12f09a0 100644
+--- a/ps2xRecomp/src/lib/function_emitter.cpp
++++ b/ps2xRecomp/src/lib/function_emitter.cpp
+@@ -7,6 +7,7 @@
+ #include "ps2recomp/types.h"
+ 
+ #include <algorithm>
++#include <cstdlib>
+ #include <sstream>
+ #include <stdexcept>
+ #include <unordered_set>
+@@ -24,6 +25,68 @@ namespace ps2recomp
+             inst.function = SPECIAL_SLL;
+             return inst;
+         }
++
++        bool needsPrecisePc(const Instruction &inst)
++        {
++            if (inst.isMmio)
++            {
++                return true;
++            }
++
++            switch (inst.opcode)
++            {
++            case OPCODE_LDL:
++            case OPCODE_LDR:
++            case OPCODE_LQ:
++            case OPCODE_SQ:
++            case OPCODE_LB:
++            case OPCODE_LH:
++            case OPCODE_LWL:
++            case OPCODE_LW:
++            case OPCODE_LBU:
++            case OPCODE_LHU:
++            case OPCODE_LWR:
++            case OPCODE_LWU:
++            case OPCODE_SB:
++            case OPCODE_SH:
++            case OPCODE_SWL:
++            case OPCODE_SW:
++            case OPCODE_SDL:
++            case OPCODE_SDR:
++            case OPCODE_SWR:
++            case OPCODE_CACHE:
++            case OPCODE_LL:
++            case OPCODE_LWC1:
++            case OPCODE_LWC2:
++            case OPCODE_LLD:
++            case OPCODE_LDC1:
++            case OPCODE_LDC2:
++            case OPCODE_LD:
++            case OPCODE_SC:
++            case OPCODE_SWC1:
++            case OPCODE_SWC2:
++            case OPCODE_SCD:
++            case OPCODE_SDC1:
++            case OPCODE_SDC2:
++            case OPCODE_SD:
++            case OPCODE_COP0:
++            case OPCODE_COP2:
++            case OPCODE_COP3:
++                return true;
++            case OPCODE_SPECIAL:
++                return inst.function == SPECIAL_SYSCALL ||
++                       inst.function == SPECIAL_BREAK ||
++                       inst.function == SPECIAL_SYNC;
++            default:
++                return false;
++            }
++        }
++
++        bool exactInstructionPcEnabled()
++        {
++            static const bool enabled = std::getenv("PS2RECOMP_EXACT_INSTRUCTION_PC") != nullptr;
++            return enabled;
++        }
+     }
+ 
+     FunctionEmitter::FunctionEmitter(CodeGenerator &codeGenerator)
+@@ -39,20 +102,20 @@ namespace ps2recomp
+         CodeGenerator &cg = m_codeGenerator;
+         std::stringstream ss;
+         cg.m_currentFunctionName = function.name;
++        const bool emitExactInstructionPc = exactInstructionPcEnabled();
+ 
+         if (useHeaders)
+         {
+             ss << "#include <stdexcept>\n";
+             ss << "#include \"ps2_runtime_macros.h\"\n";
+             ss << "#include \"ps2_runtime.h\"\n";
+-            ss << cg.includeGeneratedHeader(cg.functionsHeaderName());
+-            ss << cg.includeGeneratedHeader(cg.stubsHeaderName()) << "\n";
++            ss << "#include <ps2_recompiled_functions.h>\n";
++            ss << "#include <ps2_recompiled_stubs.h>\n\n";
+             ss << "#include \"ps2_syscalls.h\"\n";
+             ss << "#include \"ps2_stubs.h\"\n\n";
+             ss << "#ifdef PS2_FUNCTION_LOG_TRACKER\n";
+             ss << "#include \"ps2_log.h\"\n";
+             ss << "#endif\n\n";
+-            ss << cg.namespaceOpen();
+         }
+ 
+         CodeGenerator::AnalysisResult analysisResult = cg.collectInternalBranchTargets(function, instructions);
+@@ -201,8 +264,11 @@ namespace ps2recomp
+                         continue;
+                     }
+ 
+-                    ss << "    ctx->pc = 0x" << std::hex << inst.address << "u;\n"
+-                       << std::dec;
++                    if (emitExactInstructionPc || needsPrecisePc(inst))
++                    {
++                        ss << "    ctx->pc = 0x" << std::hex << inst.address << "u;\n"
++                           << std::dec;
++                    }
+                     const MemoryAccessHint memoryHint = resolveMemoryAccessHint(inst, constantRegisters);
+                     ss << "    " << cg.translateInstruction(inst, memoryHint);
+                     if (inst.isMmio)
+@@ -235,10 +301,6 @@ namespace ps2recomp
+         }
+ 
+         ss << "}\n";
+-        if (useHeaders)
+-        {
+-            ss << cg.namespaceClose();
+-        }
+         return ss.str();
+     }
+ }
+
+diff --git a/ps2xRuntime/include/runtime/ps2_memory.h b/ps2xRuntime/include/runtime/ps2_memory.h
+--- a/ps2xRuntime/include/runtime/ps2_memory.h
++++ b/ps2xRuntime/include/runtime/ps2_memory.h
+@@ -390,6 +390,8 @@
+     std::atomic<uint64_t> m_vu1CodeGeneration{0};
+     // I/O registers
+     std::unordered_map<uint32_t, uint32_t> m_ioRegisters;
++    // Stable pointer to the map-backed GIF_STAT value used by EE-cycle checkpoints.
++    uint32_t *m_gifStatRegister = nullptr;
+ 
+     // Registers
+     GSRegisters gs_regs;
+@@ -465,6 +467,7 @@
+     };
+ 
+     std::array<EeTimer, 4> m_eeTimers{};
++    uint8_t m_activeEeTimerMask = 0u;
+     bool tryProcessScratchpadDma(uint32_t channelBase, uint32_t chcr);
+     void completeDmacChannel(uint32_t channelBase, uint32_t cause);
+     void queueCompletedDmacCause(uint32_t cause);
+
+diff --git a/ps2xRuntime/src/lib/ps2_memory.cpp b/ps2xRuntime/src/lib/ps2_memory.cpp
+--- a/ps2xRuntime/src/lib/ps2_memory.cpp
++++ b/ps2xRuntime/src/lib/ps2_memory.cpp
+@@ -412,6 +412,7 @@
+ 
+         // Initialize I/O registers
+         m_ioRegisters.clear();
++        m_gifStatRegister = &m_ioRegisters[0x10003020u];
+         resetIpu();
+ 
+         // Initialize GS registers
+@@ -483,6 +484,7 @@
+ void PS2Memory::resetEeTimers() noexcept
+ {
+     m_eeTimers = {};
++    m_activeEeTimerMask = 0u;
+ }
+ 
+ uint32_t PS2Memory::advanceEeTimers(uint64_t eeCycles) noexcept
+@@ -492,24 +494,25 @@
+         return 0u;
+     }
+ 
+-    constexpr uint32_t kGifStat = 0x10003020u;
+     constexpr uint32_t kGifFqcMask = 0x1F000000u;
+-    auto gifStatIt = m_ioRegisters.find(kGifStat);
+-    if (gifStatIt != m_ioRegisters.end())
+-        gifStatIt->second &= ~kGifFqcMask;
++    if (m_gifStatRegister)
++        *m_gifStatRegister &= ~kGifFqcMask;
++
++    if (m_activeEeTimerMask == 0u)
++        return 0u;
++
++    const uint64_t wholeSeconds = eeCycles / kEeClockHz;
++    const uint64_t remainingCycles = eeCycles % kEeClockHz;
+ 
+     uint32_t interruptMask = 0u;
+     for (size_t index = 0; index < m_eeTimers.size(); ++index)
+     {
++        if ((m_activeEeTimerMask & (1u << index)) == 0u)
++            continue;
++
+         EeTimer &timer = m_eeTimers[index];
+-        if ((timer.mode & kEeTimerModeCue) == 0u)
+-        {
+-            continue;
+-        }
+ 
+         const uint64_t clockHz = kEeTimerClockHz[timer.mode & kEeTimerModeClksMask];
+-        const uint64_t wholeSeconds = eeCycles / kEeClockHz;
+-        const uint64_t remainingCycles = eeCycles % kEeClockHz;
+         const uint64_t scaled = remainingCycles * clockHz + timer.clockRemainder;
+         const uint64_t ticks = wholeSeconds * clockHz + scaled / kEeClockHz;
+         timer.clockRemainder = scaled % kEeClockHz;
+@@ -563,13 +566,16 @@
+ 
+ uint64_t PS2Memory::cyclesUntilNextEeTimerInterrupt() const noexcept
+ {
++    if (m_activeEeTimerMask == 0u)
++        return std::numeric_limits<uint64_t>::max();
++
+     uint64_t nearest = std::numeric_limits<uint64_t>::max();
+-    for (const EeTimer &timer : m_eeTimers)
+-    {
+-        if ((timer.mode & kEeTimerModeCue) == 0u)
+-        {
++    for (size_t index = 0; index < m_eeTimers.size(); ++index)
++    {
++        if ((m_activeEeTimerMask & (1u << index)) == 0u)
+             continue;
+-        }
++
++        const EeTimer &timer = m_eeTimers[index];
+ 
+         const uint32_t count = timer.count & 0xFFFFu;
+         const uint32_t compare = timer.compare & 0xFFFFu;
+@@ -1485,6 +1491,11 @@
+             {
+                 timer.clockRemainder = 0u;
+             }
++            const uint8_t timerBit = static_cast<uint8_t>(1u << timerIndex);
++            if ((timer.mode & kEeTimerModeCue) != 0u)
++                m_activeEeTimerMask |= timerBit;
++            else
++                m_activeEeTimerMask &= static_cast<uint8_t>(~timerBit);
+             break;
+         }
+         case kEeTimerCompareOffset:

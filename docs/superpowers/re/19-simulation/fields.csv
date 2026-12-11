@@ -1,0 +1,99 @@
+area,structure,field,offset,size,type,meaning,evidence,confidence
+shot-state,FUN_00647180 param_1,state,0x40,1,u8,swing/putt state 0-8,FUN_00647180 switch on *(iVar29+0x40),Confirmed
+shot-state,FUN_00647180 param_1,armed,0x41,1,u8,nonzero when the shot object is armed,checked before state 2 gate,Confirmed
+shot-state,FUN_00647180 param_1,secondary_flag,0x42,1,u8,second arming flag read by FUN_0057E5C0,FUN_0057E5C0 +0x41/+0x42 checks,Inferred
+shot-state,FUN_00647180 param_1,blocked_flag,0x43,1,u8,nonzero blocks the state 2 gate,FUN_00647180 state 2 condition,Confirmed
+shot-state,FUN_00647180 param_1,max_power,0x48,4,f32,meter target/maximum power,FUN_00647180 state 3 compares +0x94 to +0x48,Confirmed
+shot-state,FUN_00647180 param_1,club_or_lie_a,0x50,1,u8,club/lie selector 0-5,FUN_00647180 club/lie branch,Inferred
+shot-state,FUN_00647180 param_1,club_or_lie_b,0x51,1,u8,second club/lie selector 0-5,FUN_00647180 club/lie branch,Inferred
+shot-state,FUN_00647180 param_1,action_bits,0x68,4,u32,shot action bitfield assembled from 0x6BAC50 table,FUN_00647180 state 5 and 0x6BAC50,Confirmed
+shot-state,FUN_00647180 param_1,shot_flags,0x6c,4,u32,shot flags: 1/2/4/8/0x10/0x80/0x100/0x200/0x400,FUN_00647180 state 5/6,Confirmed
+shot-state,FUN_00647180 param_1,accuracy_flags,0x70,4,u32,accuracy result flags 1/2/4/8,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,accuracy_result,0x74,4,f32,accuracy result; zero until the meter finishes,FUN_00647180 state 5/6,Confirmed
+shot-state,FUN_00647180 param_1,spin_a,0x78,4,f32,backspin/trajectory term computed from power,FUN_00647180 state 5,Inferred
+shot-state,FUN_00647180 param_1,power_int,0x7c,4,s32,rounded power,FUN_00647180 state 5,Confirmed
+shot-state,FUN_00647180 param_1,spin_b,0x80,4,s32,sidespin/impact term,FUN_00647180 state 5,Inferred
+shot-state,FUN_00647180 param_1,club_id,0x84,4,s32,club/action identifier stored when the swing starts,FUN_00647180 state 5,Inferred
+shot-state,FUN_00647180 param_1,limit,0x88,4,s32,clamped power limit,FUN_00647180 state 5,Inferred
+shot-state,FUN_00647180 param_1,min_sample,0x8c,4,f32,minimum accuracy sample,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,started,0x90,1,u8,set to 1/2 across the swing lifecycle,FUN_00647180 states 2/8,Confirmed
+shot-state,FUN_00647180 param_1,meter,0x94,4,f32,current power meter position; +1.0 up and -1.0 down,FUN_00647180 states 3/5,Confirmed
+shot-state,FUN_00647180 param_1,target_power,0x9c,4,f32,target power before impact,FUN_00647180 states 5/6,Confirmed
+shot-state,FUN_00647180 param_1,selected_power,0xa0,4,f32,selected/impact power,FUN_00647180 states 5/6,Confirmed
+shot-state,FUN_00647180 param_1,finished,0xa4,1,u8,set when the meter has a nonzero result and no gate,FUN_00647180 after state 2,Inferred
+shot-state,FUN_00647180 param_1,sample_count,0xa8,4,s32,accuracy sample count; DAT_006BAC24 is 5,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,sample_avg,0xac,4,f32,accuracy sample average,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,sample_max,0xb0,4,f32,accuracy sample maximum,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,sample_min,0xb4,4,f32,accuracy sample minimum,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,sample_mean,0xb8,4,f32,accuracy sample mean used for perfect/nice windows,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,frame_counter,0xbc,4,s32,incremented once the state is above 5,FUN_00647180 tail,Confirmed
+shot-state,FUN_00647180 param_1,samples,0xc0,32,f32[8],accuracy samples 0-7,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,active_low_pad,0xe8,2,u16,raw active-low pad captured at impact,FUN_00647180 states 5/6,Confirmed
+shot-state,FUN_00647180 param_1,raw_pad,0xea,2,u16,raw pad captured in state 6,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,countdown,0xec,4,s32,swing-start countdown 1-4,FUN_00647180 state 2,Confirmed
+shot-state,FUN_00647180 param_1,random_flag,0x100,1,u8,randomly set at state init,FUN_00647180 case 1,Confirmed
+shot-state,FUN_00647180 param_1,putt_flag,0x101,1,u8,nonzero selects putting meter behavior,FUN_00647180 states 2/5/6; FUN_0064D7F0,Confirmed
+shot-state,FUN_00647180 param_1,putt_phase,0x102,1,u8,putt phase 0-3,FUN_00647180 states 2/5,Confirmed
+shot-state,FUN_00647180 param_1,putt_target,0x110,2,u16,"putt target magnitude used by the +0x102==2 impact test; label Inferred",FUN_00647180:410-416,Inferred
+shot-state,FUN_00647180 param_1,unresolved_112,0x112,2,u16,"shot-object field not independently traced; do not confuse with the trajectory object's +0x112 event interval",none found,Unresolved
+shot-state,*(iRam006d0c48+0x44) (0x140-byte class 0x1F7100),putt_input,0x114,2,u16,"16-bit value copied into +0x68 at putting impact; written by GAME 0x0064D790 from the signed halfword at shot-record +0x10; state 0 clears it so the value is imported per shot; flight/ball has a float spin-Y at +0x114 and trajectory has a segment-frame short",FUN_00647180:390-391/616; GAME 0x64D790; SYSTEM FUN_002f8390; trace-meter-0x114-report.txt,Confirmed
+shot-state,FUN_00647180 param_1,unresolved_116,0x116,2,u16,"not read by FUN_00647180; the trajectory object's +0x116 is the frames-remaining counter",none found,Unresolved
+shot-state,FUN_00647180 param_1,putt_counter,0x124,4,s32,incremented in state 6,FUN_00647180 state 6,Confirmed
+shot-state,FUN_00647180 param_1,ready_flag,0x128,1,u8,set when the shot is ready and the gate is not satisfied,FUN_00647180 early gate,Confirmed
+shot-state,FUN_00647180 param_1,button_latch,0x129,1,u8,latches the logical pad bit 0x20 between frames,FUN_00647180 states 2/3/5,Confirmed
+shot-state,FUN_00647180 param_1,start_delay,0x130,4,s32,delay countdown before the meter starts,FUN_00647180 state 3,Confirmed
+shot-state,FUN_00647180 param_1,stroke_phase,0x1cd,1,u8,per-stroke phase 0/1/2/3 set by FUN_0055DF50,FUN_0055DF50; FUN_00647180 callers,Confirmed
+shot-state,FUN_00647180 param_1,phase_reset,0x1d0,4,s32,cleared by FUN_0055DF50,FUN_0055DF50,Confirmed
+ball,FUN_0059DF20/FE10 param,trajectory_flag,0x29,1,u8,per-shot trajectory mode/FUN_0054A7E0 param_12,FUN_0054A7E0 and FUN_0059DF20,Inferred
+ball,FUN_0059DF20/FE10 param,club_type,0x40,1,u8,club type 0x87-0x93; indexes 0x68B520,FUN_0059DF20 line 31; FUN_0059FE10 line 215,Confirmed
+ball,FUN_0059DF20/FE10 param,done,0x104,1,u8,set when the trajectory switch completes,FUN_0059FE10 state 5,Confirmed
+ball,FUN_0059DF20/FE10 param,frame_count,0x106,2,u16,trajectory frame count,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,frame_index,0x108,2,u16,current trajectory frame,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,previous_frame,0x10a,2,u16,previous trajectory frame,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,on_target,0x10d,1,u8,zero when the ball is within the cup/target radius,FUN_0059DF20,Inferred
+ball,FUN_0059DF20/FE10 param,trajectory_steps,0x10e,2,u16,trajectory step count copy,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,steps,0x110,2,u16,computed trajectory steps,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,event_interval,0x112,2,u16,trajectory event interval copied from club-record +0x28,FUN_0059FE10:222-231,Confirmed
+ball,FUN_0059DF20/FE10 param,frame_total,0x114,2,u16,active trajectory-segment frame total from club-record +0x0E/+0x30,FUN_0059DF20:80-87; FUN_0059FE10:231-239; FUN_0059E2A0:558-579,Confirmed
+ball,FUN_0059DF20/FE10 param,frames_remaining,0x116,2,u16,frames remaining in the active segment; decremented and divided by +0x114,FUN_0059DF20:87; FUN_0059E2A0:558-579,Confirmed
+ball,FUN_0059DF20/FE10 param,step_vector,0x120,16,f32[4],per-step direction/velocity vector,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,direction,0x130,16,f32[4],trajectory direction/velocity vector,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,previous_point,0x140,16,f32[4],previous trajectory point,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,current_point,0x150,16,f32[4],current trajectory point,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,flag_162,0x162,1,u8,trajectory flag copied from record byte,FUN_0059FE10,Inferred
+ball,FUN_0059DF20/FE10 param,angle_a,0x164,4,f32,trajectory angle from func_0x00236270,FUN_0059FE10,Inferred
+ball,FUN_0059DF20/FE10 param,angle_b,0x168,4,f32,trajectory angle from func_0x00236230,FUN_0059FE10,Inferred
+ball,FUN_0059DF20/FE10 param,angle_c,0x16c,4,f32,secondary angle,FUN_0059FE10,Inferred
+ball,FUN_0059DF20/FE10 param,angle_d,0x170,4,f32,secondary angle,FUN_0059FE10,Inferred
+ball,FUN_0059DF20/FE10 param,position,0x1c0,16,f32[4],current ball position vector,FUN_0059FE10,Confirmed
+ball,FUN_0059DF20/FE10 param,landed,0x250,1,u8,landed/target flag,FUN_0059DF20,Inferred
+ball,FUN_0059DF20/FE10 param,scale,0x254,4,f32,scale set to 1.0,FUN_0059DF20,Confirmed
+ball,FUN_0059DF20/FE10 param,flag_2e0,0x2e0,1,u8,shot/trajectory flag,FUN_0054A7E0,Inferred
+global,GAME,current_course,0x6cd7b0,4,s32,course ID; indexes course tables,FUN_0054A7E0/FUN_00587F10,Confirmed
+global,GAME,current_hole,0x6cd7b4,4,s32,1-based hole number,FUN_0054A7E0/FUN_00587F10,Confirmed
+global,GAME,event_or_stage,0x6cd7b8,4,s32,event/stage selector passed to FUN_0055AE30,FUN_0055AE30 caller,Inferred
+global,GAME,hole_index,0x6cd7e0,4,s32,0-based hole index used by the score array,FUN_0057E5C0/FUN_005877C0,Confirmed
+global,GAME,hole_count,0x6cd850,4,s32,number of holes in the round,FUN_0057E5C0 last-hole test,Confirmed
+global,GAME,distance_to_pin_m,0x6cd984,4,f32,2D ball-to-pin distance in metres,FUN_0055E700,Confirmed
+global,GAME,distance_to_pin_y,0x6cd988,4,f32,distance in yards (m * 1.0936),FUN_0055E700,Confirmed
+global,GAME,distance_2d,0x6cd98c,4,f32,2D distance copy,FUN_0055E700,Confirmed
+global,GAME,distance_2d_b,0x6cd990,4,f32,2D distance computed in the shot state,FUN_00560C70 line 1334,Confirmed
+global,GAME,distance_2d_y,0x6cd994,4,f32,2D distance in yards,FUN_00560C70 line 1335,Confirmed
+global,GAME,wind_direction,0x6cdab4,4,f32,current wind direction in degrees (wrapped -180..180),FUN_0055BB50/FUN_0054A7E0,Confirmed
+global,GAME,wind_force,0x6cdab8,4,s32,current wind force 0-9,FUN_0055BB50/FUN_0054A7E0,Confirmed
+global,GAME,wind_forecast,0x6cdabc,4,s32,forecast/selected wind force,FUN_0055BB50/FUN_00594320,Confirmed
+global,GAME,wind_force_by_hole,0x6cdd60,19,u8[19],per-hole wind force bytes generated by FUN_0055AE30,FUN_0055AE30/FUN_0055BB50,Confirmed
+global,GAME,wind_dir_by_hole,0x6cdd80,19,f32[19],per-hole wind direction floats generated by FUN_0055AE30,FUN_0055AE30/FUN_0055BB50,Confirmed
+global,GAME,wind_forecast_by_hole,0x6cddf0,19,s32[19],per-hole forecast force generated by FUN_0055B4A0,FUN_0055B4A0/FUN_0055BB50,Confirmed
+global,GAME,rng_state,0x6cfe00,4,u32,MSVC LCG state base; the shot path uses +0x1ee8,FUN_0059DF20/FUN_0054A7E0,Confirmed
+global,GAME,shot_trail_log,0x6cd7d0,0x190,struct,shot trail/event recorder used by FUN_00548E20,FUN_00548E20,Inferred
+participant,0x51BCE8 + index*0x38,flags,0x110C,4,u32,participant descriptor flags copied into the live participant; bit 0 autoplay and bit 3 coupon score, PINCH-HIT.md,Confirmed
+participant,0x51BCE8 + index*0x38,score_array,0x1084,4*n,s32[],per-hole score/result array indexed by 0x6cd7e0,FUN_005877C0/FUN_00587F10/FUN_0058E500,Confirmed
+participant,0x51BCE8 + index*0x38,score_adjust,0x10D0,4,s32,score adjustment accumulator,FUN_005877C0,Confirmed
+table,GAME,button_action_table,0x6bac50,48,record[8],8 records {u16 always; u16 button; s16 action},FUN_00647180; derived/button-actions.csv,Confirmed
+table,GAME,physics_constants,0x687a60,128,f32[16],16 floats at 8-byte stride; see derived/physics-constants.csv,GAME.BIN static data,Confirmed
+table,GAME,club_record,0x68b520,0x6c*13,record[13],13 club records of 0x6C bytes indexed by club_type-0x87,FUN_0059DF20/FUN_0059FE10,Confirmed
+table,GAME,wind_direction_selector,0x6bcf9f,225,u8[225],15x15 direction selector used by FUN_0055AE30,FUN_0055AE30; derived/wind-tables.csv,Inferred
+table,GAME,wind_direction_bias,0x6bcfdf,270,s8[270],15x18 per-hole direction bias used by FUN_0055AE30,FUN_0055AE30; derived/wind-tables.csv,Inferred
+table,GAME,scorecard_yardage_formats,0x6c71c0,0x1a0,string-table,scorecard format strings; 0x6C71C0 is " %d:%.1fy" and is NOT a result-label table. The result-label pointer table is at 0x6B1600.,FUN_0060B3B0:215; GAME.BIN 0x6C71C0,Confirmed
+table,GAME,vs_hole_base,0x6cc73c,4*n,s32[],per-hole base results copied by FUN_00587F10,FUN_00587F10,Confirmed

@@ -47,7 +47,7 @@ A Ghidra script, `-scriptPath`-compatible like the existing `tools/*.java` scrip
 
 - [ ] **Step 3: Run the script against SYSTEM, MENU, GAME, and OFFMN**
 
-Run `CollectModeSelectWriters.java` with `0x004F9BA8` against each of the four overlay programs already analyzed in `Full Disassembley/04-overlays/`. Concatenate the output into `port/outputs/HotShotsRemastered/native/mode-select-writers.csv`, prefixing each row with its source overlay in the `Overlay` column.
+Run `CollectModeSelectWriters.java` with `0x004F9BA8` against each of the four overlay programs already analyzed in `Full Disassembly/04-overlays/`. Concatenate the output into `port/outputs/HotShotsRemastered/native/mode-select-writers.csv`, prefixing each row with its source overlay in the `Overlay` column.
 
 - [ ] **Step 4: Classify every writer**
 

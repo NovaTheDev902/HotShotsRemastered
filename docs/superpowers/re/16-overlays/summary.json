@@ -1,0 +1,139 @@
+{
+  "boot": {
+    "auto": 2576,
+    "callback_cpp": 62,
+    "decompiled": 2812,
+    "external_calls": 1568,
+    "external_targets": 205,
+    "families": {
+      "GAME": 60,
+      "MENU/MOVIE/GAME": 9,
+      "OFFMN/ONMN/GAME": 47,
+      "ONMN/GAME": 16,
+      "OUT_OF_IMAGE": 11,
+      "SYSTEM": 1425
+    },
+    "init_cpp": 0,
+    "named": 236,
+    "staged_cpp": 2812,
+    "symbol_extra": 16,
+    "symbol_rows": 2828
+  },
+  "game": {
+    "auto": 1750,
+    "callback_cpp": 0,
+    "decompiled": 1751,
+    "external_calls": 9379,
+    "external_targets": 678,
+    "families": {
+      "BOOT/NTGUI": 3031,
+      "SYSTEM": 6348
+    },
+    "init_cpp": 0,
+    "named": 1,
+    "staged_cpp": 1757,
+    "symbol_extra": 135,
+    "symbol_rows": 1881
+  },
+  "gui": {
+    "auto": 2843,
+    "callback_cpp": 0,
+    "decompiled": 3012,
+    "external_calls": 11,
+    "external_targets": 7,
+    "families": {
+      "OUT_OF_IMAGE": 11
+    },
+    "init_cpp": 0,
+    "named": 169,
+    "staged_cpp": 0,
+    "symbol_extra": 0,
+    "symbol_rows": 3007
+  },
+  "menu": {
+    "auto": 184,
+    "callback_cpp": 13,
+    "decompiled": 185,
+    "external_calls": 766,
+    "external_targets": 142,
+    "families": {
+      "BOOT/NTGUI": 242,
+      "OFFMN/ONMN/GAME": 2,
+      "SYSTEM": 522
+    },
+    "init_cpp": 2,
+    "named": 1,
+    "staged_cpp": 190,
+    "symbol_extra": 8,
+    "symbol_rows": 190
+  },
+  "movie": {
+    "auto": 220,
+    "callback_cpp": 0,
+    "decompiled": 222,
+    "external_calls": 176,
+    "external_targets": 57,
+    "families": {
+      "BOOT/NTGUI": 164,
+      "SYSTEM": 12
+    },
+    "init_cpp": 16,
+    "named": 2,
+    "staged_cpp": 223,
+    "symbol_extra": 2,
+    "symbol_rows": 223
+  },
+  "offmn": {
+    "auto": 343,
+    "callback_cpp": 0,
+    "decompiled": 344,
+    "external_calls": 3422,
+    "external_targets": 263,
+    "families": {
+      "BOOT/NTGUI": 557,
+      "MENU/MOVIE/GAME": 501,
+      "SYSTEM": 2364
+    },
+    "init_cpp": 7,
+    "named": 1,
+    "staged_cpp": 355,
+    "symbol_extra": 14,
+    "symbol_rows": 355
+  },
+  "onmn": {
+    "auto": 2097,
+    "callback_cpp": 0,
+    "decompiled": 2098,
+    "external_calls": 3072,
+    "external_targets": 279,
+    "families": {
+      "BOOT/NTGUI": 1269,
+      "MENU/MOVIE/GAME": 230,
+      "SYSTEM": 1573
+    },
+    "init_cpp": 0,
+    "named": 1,
+    "staged_cpp": 2119,
+    "symbol_extra": 25,
+    "symbol_rows": 2118
+  },
+  "system": {
+    "auto": 4421,
+    "callback_cpp": 0,
+    "decompiled": 4667,
+    "external_calls": 236,
+    "external_targets": 87,
+    "families": {
+      "GAME": 72,
+      "MENU/MOVIE/GAME": 32,
+      "OFFMN/ONMN/GAME": 85,
+      "ONMN/GAME": 36,
+      "OUT_OF_IMAGE": 11
+    },
+    "init_cpp": 355,
+    "named": 246,
+    "staged_cpp": 1843,
+    "symbol_extra": 15,
+    "symbol_rows": 1843
+  }
+}

@@ -1,0 +1,5 @@
+codec_type,label,entries,decoded_bytes,containers
+0,Huffman then LZ (compound),141795,4261932727,6115
+1,Huffman,1174,49272720,89
+2,LZ,1167,1577137,98
+3,stored,2,9792,2

@@ -1,0 +1,59 @@
+offset,size,type,field,source,confidence,notes
+0x000000,1,u8,save version/marker,FUN_00550DA0 line 22 writes 1; save1[0]=0x01,Confirmed,"Serializer copies 0x51BE50 to 0x00 then overwrites 0x00 with 1."
+0x000001,12,bytes,profile name (from 0x51BE51),FUN_00550DA0 lines 15-27; MENU FUN_00546330 copies the entered name to 0x51BE51,Inferred,"The name entry writes 0x51BE51; the serializer copies it to 0x0001..0x000C. Baseline is blank/space-padded and not ASCII; the game's glyph-table encoding/non-blank sample remains unresolved."
+0x00000D,1,pad,unwritten gap,FUN_00550DA0 lines 27-31,Unresolved,"Next copy starts at 0x0E; value is zero in baseline."
+0x00000E,13,bytes,header block B (0x51BE5E),FUN_00550DA0 lines 31-40,Inferred,"Header/profile text or packed fields."
+0x00001B,13,bytes,header block C (0x51BE6B),FUN_00550DA0 lines 40-49,Inferred,"Header/profile text or packed fields."
+0x000028,33,bytes,header block D (0x51BE78),FUN_00550DA0 lines 49-58,Inferred,"Largest header block; role unresolved."
+0x000049,1,u8,profile header byte (0x51BE99),FUN_00550DA0 line 60,Unresolved,
+0x00004A,2,u16,profile header word (0x51BE9A),FUN_00550DA0 line 61,Unresolved,
+0x00004C,1,u8,profile header byte (0x51BE9C),FUN_00550DA0 line 64,Unresolved,
+0x00004D,3,pad,unwritten gap,FUN_00550DA0 lines 64-65,Unresolved,"0x4D..0x4F not copied; next field starts at 0x50."
+0x000050,4,u32,profile header dword (0x51BEA0),FUN_00550DA0 line 65,Unresolved,
+0x000054,4,u32,profile header dword (0x51BEA4),FUN_00550DA0 line 66,Unresolved,
+0x000058,2,u16,profile header word (0x51BEA8),FUN_00550DA0 line 67,Unresolved,
+0x00005A,24,bytes,24 character relation/love levels,FUN_00550DA0 lines 88-98,Inferred,"Confirmed 24 one-byte entries from 0x51BED0; +4 when the love/flag lookup is nonzero. Meaning inferred from the 24-character roster; exact level thresholds unresolved."
+0x000072,8,bytes,4 x u16 from 0x51BEC2 + func_0x002b77e0,FUN_00550DA0 lines 75-86,Unresolved,"Likely date/time or packed settings; func_0x002b77e0 also called here."
+0x00007A,2,pad,unwritten gap,FUN_00550DA0 lines 86-101,Unresolved,"0x7A..0x7B not copied; next field starts at 0x7C."
+0x00007C,4,u32,points/currency,FUN_00550DA0 line 101; baseline save1=0 vs pinch-hitter profile=1000,Inferred,"Value difference is confirmed; the semantic name is inferred from the shop/points context. Owned by 06-shop-items for confirmation."
+0x000080,59,bytes,shop item ownership/flag table (0x51BED4),FUN_00550DA0 lines 99-107,Inferred,"Exactly 59 one-byte entries, matching the 59 shop items; byte values 0/1/2/5 in the seeded save."
+0x0000BB,1,u8,profile flag (0x51BF0F),FUN_00550DA0 line 106,Unresolved,
+0x0000BC,8,bytes,4 x u16 (0x51BF10),FUN_00550DA0 lines 108-116,Unresolved,
+0x0000C4,8,bytes,4 x u16 (0x51BF18),FUN_00550DA0 lines 118-126,Unresolved,
+0x0000CC,8,bytes,4 x u16 (0x51BF20),FUN_00550DA0 lines 128-136,Unresolved,
+0x0000D4,13,bytes,profile block (0x51BF28),FUN_00550DA0 lines 138-146,Unresolved,
+0x0000E1,13,bytes,profile block (0x51BF35),FUN_00550DA0 lines 148-156,Unresolved,
+0x0000EE,13,bytes,profile block (0x51BF42),FUN_00550DA0 lines 158-166,Unresolved,
+0x0000FB,13,bytes,profile block (0x51BF4F),FUN_00550DA0 lines 168-176,Unresolved,
+0x000108,10,bytes,5 x u16 (0x51BF5C),FUN_00550DA0 lines 178-186,Unresolved,
+0x000112,10,bytes,5 x u16 (0x51BF66),FUN_00550DA0 lines 188-196,Unresolved,
+0x00011C,24,bytes,12 x u16 (0x51BF70),FUN_00550DA0 lines 198-206,Inferred,"12-entry array; candidate course-related table (13 course names exist)."
+0x000134,48,bytes,24 x u16 (0x51BF88),FUN_00550DA0 lines 208-216,Inferred,"24-entry array; candidate per-character stat/flag table."
+0x000164,24,bytes,12 x u16 (0x51BFB8),FUN_00550DA0 lines 218-226,Inferred,"12-entry array; candidate course-related table."
+0x00017C,48,bytes,24 x u16 (0x51BFD0),FUN_00550DA0 lines 228-236,Inferred,"24-entry array; candidate per-character table."
+0x0001AC,48,bytes,24 x u16 (0x51C000),FUN_00550DA0 lines 238-246,Inferred,"24-entry array; candidate per-character table."
+0x0001DC,11,bytes,profile block (0x51C030),FUN_00550DA0 lines 248-256,Unresolved,
+0x0001E7,1,u8,profile byte (0x51C03B),FUN_00550DA0 line 259,Unresolved,
+0x0001E8,1,u8,profile byte (0x51C03C),FUN_00550DA0 line 260,Unresolved,
+0x0001E9,3,pad,unwritten gap,FUN_00550DA0 lines 260-262,Unresolved,"0x1E9..0x1EB not copied; next field starts at 0x1EC."
+0x0001EC,12,bytes,6 x u16 flags (0x51C040),FUN_00550DA0 lines 262-274; FUN_00543390 lines 43-49,Confirmed,"Initializer sets 1,1,1,1,0,1; serializer copies six u16."
+0x0001F8,0xF730,bytes,5 x 14 record table (0x51C050),FUN_00550DA0 lines 278-291; FUN_002e10e0 lines 30-47,Inferred,"70 records of 0x388. Initialized by SYSTEM FUN_002e30b0; candidate course/tee/equipment table. Exact per-record meaning unresolved."
+0x00F928,8,bytes,2 x u32 from 0x52B780/84,FUN_00550DA0 lines 293-296,Unresolved,"Copied verbatim; -1 sentinel values in the new-save initializer."
+0x00F930,18,bytes,9 x u16 from 0x52B788,FUN_00550DA0 lines 298-306,Unresolved,
+0x00F942,18,bytes,9 x u16 from 0x52B79A,FUN_00550DA0 lines 308-316,Unresolved,
+0x00F954,72,bytes,9 x 2 u32 from 0x52B7AC,FUN_00550DA0 lines 318-326,Unresolved,
+0x00F99C,72,bytes,9 x 2 u32 from 0x52B7F4,FUN_00550DA0 lines 328-336,Unresolved,
+0x00F9E4,24,bytes,12 x u16 from 0x52B83C,FUN_00550DA0 lines 338-346,Unresolved,
+0x00F9FC,24,pad,unwritten gap,FUN_00550DA0 lines 346-348,Unresolved,"0xF9FC..0xFA13 not copied; next field starts at 0xFA14."
+0x00FA14,12,bytes,6 x u16 from 0x52B86C,FUN_00550DA0 lines 348-356,Unresolved,
+0x00FA20,8,pad,unwritten gap,FUN_00550DA0 lines 356-358,Unresolved,"0xFA20..0xFA27 not copied; next field starts at 0xFA28."
+0x00FA28,22,bytes,11 x u16 from 0x52B880,FUN_00550DA0 lines 358-366,Unresolved,
+0x00FA3E,2,pad,unwritten gap,FUN_00550DA0 lines 366-369,Unresolved,"0xFA3E..0xFA3F not copied; next field starts at 0xFA40."
+0x00FA40,8,bytes,2 x u32 from 0x52B8A0/A4,FUN_00550DA0 lines 369-372,Unresolved,"New-save initializer sets two -1.0 floats at 0xFA40..0xFA47."
+0x00FA48,0x4204,bytes,13 course scorecards x 0x514,FUN_00550DA0 lines 369-380; FUN_00543390 lines 67-150; OFFMN FUN_005827E0; SYSTEM FUN_002E1BD0,Confirmed mapping; per-hole fields Inferred,"Region is exactly 13 x 0x514. OFFMN FUN_005827E0 copies live 0x511FC0 -> 0x52B8A8+course*0x514 after a round; SYSTEM FUN_002E1BD0 copies it back before a round. Each 0x514 record has 19 x 0x1C entries at +0, timestamp at +0x214, u16 at +0x218, 10 x 0x4C player rows at +0x21A ending at +0x512, then a final u16 at +0x512."
+0x013C4C,0x210,bytes,one current-round record from 0x52FAB0,FUN_00550DA0 lines 381-447; FUN_0054F500 lines 366-414,Confirmed save/load; live writer Inferred/Unresolved,"Saved and restored as one 0x210 record; fields include u16s at +0, +2, +4, +6, byte +8, u32 +0xC, then arrays at +0x18/+0x60. No live writer of 0x52FAB0 was located in GAME/OFFMN/ONMN, so per-field semantics remain inferred."
+0x013E5C,0x9060,bytes,70 x 0x210 records from 0x52FCC0,FUN_00550DA0 lines 449-548; FUN_002e10e0 lines 140-190,Inferred,"70-record table with per-record flags/defaults (1,1,1,0,300,1.0,0x12,0xFF); candidate character/caddie/opponent stat table."
+0x01CEBC,0x19CC,bytes,13 x 4 x 0x7F records from 0x538D20,FUN_00550DA0 lines 550-559; FUN_002e10e0 lines 240-303,Inferred,"52 records of 0x7F; counts match 13 courses x 4 seasons. Candidate season/course progress table."
+0x01E888,0x8F0,bytes,0x8F0 block from 0x53A6F0,FUN_00550DA0 lines 561-568; FUN_002e10e0 line 310,Inferred,"Candidate shop/inventory or settings block; zero-initialized."
+0x01F178,0x18,bytes,0x18 block from 0x53AFE0,FUN_00550DA0 lines 570-580; FUN_002e10e0 line 311,Inferred,"Candidate options/settings block; zero-initialized."
+0x01F190,4,u32,XOR checksum,FUN_00543F80; FUN_00542DB0 lines 181-205; recomputed,Confirmed,"XOR of 0x7C64 little-endian u32 words over 0x1F190 bytes. Baseline save1: stored 0x4BD5C61C = computed 0x4BD5C61C."

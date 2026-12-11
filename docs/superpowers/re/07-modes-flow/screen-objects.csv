@@ -1,0 +1,21 @@
+state,alloc_size,vtable_or_ctor,switch_case,screen_candidate,archive_candidate,confidence
+0,0x1e0,0x1f8170,default,boot/default object,,Confirmed generic object
+1,0x60,0x1f41a0,1,Title / press-start,MENU/M_MENU2/MENU00.XB,Inferred
+2,0x80,0x1f42c0,2,Data / load-save,MENU/M_MENU2/MENU02.XB,Inferred
+3,0x180,0x1f77a0,3,Top Menu,MENU2/MAINMENU.XB,Inferred
+4,0x1e0,0x1f8170,default,generic/default object,,Confirmed generic object
+5,0x1e0,0x1f8170,5,Player Select,MENU/M_MENU1/MENU05.XB,Inferred
+6,0xc30,external 0x5a3830,6,Character Select,MENU/M_MENU1/MENU06.XB,Inferred
+7,0x170,0x1f81d0,7,4P setup,,Confirmed object
+8,0x3d0,0x1f7800,8,setup step,,Confirmed object
+9,0x280,0x1f7860,9,1P setup list,,Confirmed object
+0xA,0x1e0,0x1f8170,default,generic/default object,,Confirmed generic object
+0xB,0x3e0,0x1f76e0,0xb,VS/opponent setup,,Confirmed object
+0xC,0x52b0,0x1f8730,0xc,Round,MENU/M_MENU1/MENU0C.XB,Inferred
+0xD,0x450,0x1f8790,0xd,Options entry,MENU/M_MENU1/MENU11.XB,Inferred
+0xE,0x6d0,0x1f7920,0xe,Guide-like loop-back,,Inferred
+0xF,0x1fcf0,0x1f4260,0xf,Data/profile and save block,,Confirmed object; screen archive Unresolved
+0x10,0x70,0x1f4080,0x10,confirm dialog,,Inferred
+0x11,0x60,0x1f4380,0x11,Options,MENU/M_MENU1/MENU11.XB,Inferred
+0x12,0x80,0x1f78c0,0x12,Status,MENU/M_MENU1/MENU12.XB,Inferred
+0x13,0x70,0x1f8a30,0x13,VTR / movie gallery,MENU/M_MENU1/MENU13.XB,Inferred

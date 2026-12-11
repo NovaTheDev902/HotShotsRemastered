@@ -1,0 +1,8 @@
+owner,object,offset,width,writer,value,meaning,evidence,confidence
+meter-writer,meter/shot object,0x114,16-bit write,"GAME 0x0064D790 (sh $v1,0x114($a0))","signed halfword at shot-record +0x10","imports the record's +0x104..+0x118 block and the two shot-type bytes at +0x50/+0x51; +0x114 is read into +0x68 before putting impact","GAME 0x64D790; SYSTEM FUN_002f8390",Confirmed
+meter-read,meter/shot object,0x114,16-bit read,FUN_00647180:390-391/616,read into +0x68,putting impact input copied to +0x68,FUN_00647180; state 0 clears +0x64..+0x140,Confirmed
+meter-reset,meter/shot object,0x114,32-bit write,FUN_0054A040:20,0,state reset; no 16-bit producer follows,FUN_0054A040,Confirmed
+flight-reset,flight/ball object,0x114,32-bit write,FUN_0054A260:121,0,reset of the spin vector,FUN_0054A260,Confirmed
+flight-spin,flight/ball object,0x114,float (pfVar25[0x45]),FUN_0054B370:3288/3298,random or 0,same-offset Y component of the +0x110..+0x11C spin vector,FUN_0054B370,Confirmed
+trajectory-frame,trajectory object,0x114,16-bit write,FUN_0059DF20:80-87; FUN_0059FE10:231-239,club-record frame total,"active-segment frame total; +0x116 is divided by it","FUN_0059DF20; FUN_0059FE10; FUN_0059E2A0:558-579",Confirmed
+club-index,club/player object,0x41,byte,FUN_0064D800,0..0xD,club index 1W..PT; 0xD is PT; not a camera state,GAME 0x6BAAC0; FUN_006493D0:75-78,Confirmed

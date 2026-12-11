@@ -1,0 +1,17 @@
+kind,index,address,value_a,value_b,value_c,consumer,effect,confidence
+shot_option_bits,0,0x688D80,0x0000,,,GAME FUN_0058AA60:276; FUN_0058BF60:675,Base candidate with no extra shot-option bit,Confirmed
+shot_option_bits,1,0x688D84,0x0004,,,GAME FUN_0058AA60:276; FUN_0058BF60:675,Candidate bit 0x0004,Confirmed
+shot_option_bits,2,0x688D88,0x0008,,,GAME FUN_0058AA60:276; FUN_0058BF60:675,Candidate bit 0x0008,Confirmed
+shot_option_bits,3,0x688D8C,0x0014,,,GAME FUN_0058AA60:276; FUN_0058BF60:675,Candidate bits 0x0014; only reached by the 5-candidate special path,Confirmed
+shot_option_bits,4,0x688D90,0x0018,,,GAME FUN_0058AA60:276; FUN_0058BF60:675,Candidate bits 0x0018; only reached by the 5-candidate special path,Confirmed
+aim_offset_pair,0,0x688E30,-0.157080,0.052360,24,GAME FUN_0058AA60:441; FUN_0058BF60,Near-left pair; angle -9 degrees, secondary offset +3 degrees, mode 24,Confirmed table / role Inferred
+aim_offset_pair,1,0x688E3C,0.157080,-0.052360,24,GAME FUN_0058AA60:441; FUN_0058BF60,Near-right pair; angle +9 degrees, secondary offset -3 degrees, mode 24,Confirmed table / role Inferred
+aim_offset_pair,2,0x688E48,-1.047200,-0.052360,41,GAME FUN_0058AA60:441; FUN_0058BF60,Far-left pair; angle -60 degrees, secondary offset -3 degrees, mode 41,Confirmed table / role Inferred
+aim_offset_pair,3,0x688E54,1.047200,0.052360,41,GAME FUN_0058AA60:441; FUN_0058BF60,Far-right pair; angle +60 degrees, secondary offset +3 degrees, mode 41,Confirmed table / role Inferred
+search_depth,0,0x5882E0,3,player+0x1080==0,,GAME FUN_005882E0:280,Outer candidate-pass count when the input latch is clear,Confirmed
+search_depth,1,0x5882E0,10,player+0x1080!=0,,GAME FUN_005882E0:288,Outer candidate-pass count when the input latch is set,Confirmed
+inner_candidate_count,0,0x5881A0,3,special_a==0,,GAME FUN_005881A0,Three shot-option-bit candidates,Confirmed
+inner_candidate_count,1,0x5881A0,5,special_a!=0,,GAME FUN_005881A0,Five shot-option-bit candidates,Confirmed
+selection_metric,0,0x58AA60,nearest_valid_to_pin,0x53B140..14C,,GAME FUN_0058AA60:260-310; FUN_0058D700; FUN_0058BF60,Chooses the smallest planar distance among valid simulated candidates; no weighted hazard score table found,Confirmed code metric / design intent Inferred
+minimum_target_distance,0,0x688E28,0.01,,,GAME FUN_0058AA60:156,Lower clamp for the target-distance scale,Confirmed
+target_power_clamp,0,0x688E60,1.0,,,GAME FUN_0058AA60:549,Upper clamp for target power fraction,Confirmed

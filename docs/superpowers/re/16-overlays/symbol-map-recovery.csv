@@ -1,0 +1,216 @@
+binary,address,size,name,relation,parent_function,parent_address,partial_overlap,staged,staged_file,first_instruction,evidence
+BOOT,0x0012B4C0,8,FUN_0012b4c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0012B610,8,FUN_0012b610,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0012F7C0,8,FUN_0012f7c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x001313F0,8,FUN_001313f0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x001378E0,44,FUN_001378e0,unique-body,,,,not-staged,,"move $a1, $a0",Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x001391C0,8,FUN_001391c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0013AE00,8,FUN_0013ae00,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0013CFB0,8,FUN_0013cfb0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0013E400,44,FUN_0013e400,unique-body,,,,not-staged,,"addiu $a1, $a0, 0x30",Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x00143D40,8,FUN_00143d40,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0014A8C0,8,FUN_0014a8c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0014C2B0,8,FUN_0014c2b0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0014E1D0,8,FUN_0014e1d0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x00150110,8,FUN_00150110,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x00151A00,8,FUN_00151a00,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+BOOT,0x0015E770,8,FUN_0015e770,unique-body,,,,not-staged,,jr $ra,Full Disassembly/02-boot-SCUS_974.01/functions.csv
+GAME,0x0053DEB0,8,game_FUN_0053deb0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00544EF0,12,game_FUN_00544ef0,unique-body,,,,not-staged,,"dps.w.ph $ac0, $a0, $zero",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00546C30,8,game_FUN_00546c30,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00547180,8,game_FUN_00547180,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00547EF0,20,game_FUN_00547ef0,unique-body,,,,not-staged,,"lw $v1, ($a2)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00547FC0,20,game_FUN_00547fc0,unique-body,,,,not-staged,,"lw $v1, ($a2)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00548090,20,game_FUN_00548090,unique-body,,,,not-staged,,"lw $v1, ($a2)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005491A0,8,game_FUN_005491a0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005491B0,8,game_FUN_005491b0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00549440,68,game_FUN_00549440,unique-body,,,,not-staged,,"addiu $a1, $a0, 0x60",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00557020,44,game_FUN_00557020,unique-body,,,,not-staged,,"lui $v0, 0x4000",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0055F140,8,game_FUN_0055f140,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0056FDB0,20,game_FUN_0056fdb0,unique-body,,,,not-staged,,"sw $zero, 0x24($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00574270,8,game_FUN_00574270,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00574370,12,game_FUN_00574370,unique-body,,,,not-staged,,"sw $zero, ($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00577740,16,game_FUN_00577740,unique-body,,,,not-staged,,"sh $zero, 0x22($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00593100,8,game_FUN_00593100,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00593110,48,game_FUN_00593110,unique-body,,,,not-staged,,"lui $at, 0x6d",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00593140,8,game_FUN_00593140,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005978F0,128,game_FUN_005978f0,contained-alias,FUN_005976f0,0x005976F0,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005978f0_0x5978f0.cpp,"move $s0, $s1",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00597970,20,game_FUN_00597970,contained-alias,FUN_005976f0,0x005976F0,,staged-cpp,port\work\hotshots-generated\game\game_FUN_00597970_0x597970.cpp,"ld.b $w0, -0x4e($zero)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00597A80,384,game_FUN_00597a80,contained-alias,FUN_00597990,0x00597990,,staged-cpp,port\work\hotshots-generated\game\game_FUN_00597a80_0x597a80.cpp,"addiu $t0, $t0, 0x47f0",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0059AA80,16,game_FUN_0059aa80,unique-body,,,,not-staged,,"sw $zero, ($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0059AB00,20,game_FUN_0059ab00,unique-body,,,,not-staged,,"sw $zero, ($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005A2710,228,game_FUN_005a2710,unique-body,,,,not-staged,,"sub.s $f1, $f1, $f0",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005A90D0,16,game_FUN_005a90d0,unique-body,,,,not-staged,,"addiu $v0, $zero, -0x2710",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AB0C0,12,game_FUN_005ab0c0,unique-body,,,,not-staged,,"sw $zero, ($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005ABAB0,108,game_FUN_005abab0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005ABB20,424,game_FUN_005abb20,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005abb20_0x5abb20.cpp,"lbu $a2, 0x40($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AD8A0,360,game_FUN_005ad8a0,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005ad8a0_0x5ad8a0.cpp,"lbu $a1, 0x40($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005ADF40,360,game_FUN_005adf40,unique-body,,,,not-staged,,"addiu $sp, $sp, -0xb0",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AE0C0,44,game_FUN_005ae0c0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AE0F0,160,game_FUN_005ae0f0,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005ae0f0_0x5ae0f0.cpp,"lui $at, 0x6d",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AF120,212,game_FUN_005af120,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005af120_0x5af120.cpp,"lw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AFD50,376,game_FUN_005afd50,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x70",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005AFF60,44,game_FUN_005aff60,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005aff60_0x5aff60.cpp,"lw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B18A0,92,game_FUN_005b18a0,unique-body,,,,not-staged,,"sw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B4E90,68,game_FUN_005b4e90,unique-body,,,,not-staged,,"sw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B6B60,8,game_FUN_005b6b60,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B7300,8,game_FUN_005b7300,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B78E0,320,game_FUN_005b78e0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0xb0",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B7A30,184,game_FUN_005b7a30,unique-body,,,,not-staged,,"beqz $a1, 0x5b7a40",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B8470,52,game_FUN_005b8470,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B9060,416,game_FUN_005b9060,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005B9DF0,92,game_FUN_005b9df0,unique-body,,,,not-staged,,"sw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BA090,100,game_FUN_005ba090,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BA100,8,game_FUN_005ba100,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BA840,80,game_FUN_005ba840,unique-body,,,,not-staged,,"sw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BAF90,64,game_FUN_005baf90,unique-body,,,,not-staged,,"sw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BC470,124,game_FUN_005bc470,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BEDB0,40,game_FUN_005bedb0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BEDF0,128,game_FUN_005bedf0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BF580,240,game_FUN_005bf580,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x60",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005BF680,128,game_FUN_005bf680,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C04B0,40,game_FUN_005c04b0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C04F0,128,game_FUN_005c04f0,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C1850,36,game_FUN_005c1850,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_005c1850_0x5c1850.cpp,"lw $a1, 0x170($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C6DF0,8,game_FUN_005c6df0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C8360,8,game_FUN_005c8360,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005C8400,96,game_FUN_005c8400,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005CE6F0,16,game_FUN_005ce6f0,unique-body,,,,not-staged,,"lbu $v1, 0x89($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005CE700,16,game_FUN_005ce700,unique-body,,,,not-staged,,"lbu $v1, 0x89($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005CE710,16,game_FUN_005ce710,unique-body,,,,not-staged,,"lbu $v1, 0x89($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005DD000,36,game_FUN_005dd000,unique-body,,,,not-staged,,"andi.b $w0, $w0, 0xc3",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005E8BD0,20,game_FUN_005e8bd0,unique-body,,,,not-staged,,"lui $at, 0x6d",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005E8EA0,8,game_FUN_005e8ea0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005E9790,8,game_FUN_005e9790,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005E9EE0,8,game_FUN_005e9ee0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005F9470,8,game_FUN_005f9470,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x005F9C10,8,game_FUN_005f9c10,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006026C0,56,game_FUN_006026c0,unique-body,,,,not-staged,,"lbu $v1, ($a2)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006039A0,8,game_FUN_006039a0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006039B0,8,game_FUN_006039b0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006039C0,8,game_FUN_006039c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00606AC0,56,game_FUN_00606ac0,unique-body,,,,not-staged,,"addiu $v0, $zero, 9",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006079B0,112,game_FUN_006079b0,unique-body,,,,not-staged,,"addiu $v0, $zero, 9",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0060C510,28,game_FUN_0060c510,unique-body,,,,not-staged,,"lw $v1, 0x68($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00610750,16,game_FUN_00610750,unique-body,,,,not-staged,,"lbu $v1, 0x41($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00611730,8,game_FUN_00611730,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00612930,8,game_FUN_00612930,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00612AC0,8,game_FUN_00612ac0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00612CF0,8,game_FUN_00612cf0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00613C10,104,game_FUN_00613c10,unique-body,,,,not-staged,,"lw $v1, 0xb4($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00617E90,8,game_FUN_00617e90,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00618B60,64,game_FUN_00618b60,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006193D0,96,game_FUN_006193d0,unique-body,,,,not-staged,,"lbu $v1, 0x41($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061ABA0,196,game_FUN_0061aba0,unique-body,,,,not-staged,,"addi $v0, $a1, -5",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061AEF0,8,game_FUN_0061aef0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061BC60,28,game_FUN_0061bc60,unique-body,,,,not-staged,,"lw $v1, 0x8c($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061CEF0,8,game_FUN_0061cef0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061D870,8,game_FUN_0061d870,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061E270,8,game_FUN_0061e270,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0061ECE0,8,game_FUN_0061ece0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00620230,8,game_FUN_00620230,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006202C0,60,game_FUN_006202c0,unique-body,,,,not-staged,,"addiu $v0, $zero, 7",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00620300,8,game_FUN_00620300,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00620340,8,game_FUN_00620340,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00620FA0,56,game_FUN_00620fa0,unique-body,,,,not-staged,,"lbu $v1, 0x54($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00621700,16,game_FUN_00621700,unique-body,,,,not-staged,,"lbu $v1, 0x58($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006223A0,16,game_FUN_006223a0,unique-body,,,,not-staged,,"lbu $v1, 0x58($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00622D40,16,game_FUN_00622d40,unique-body,,,,not-staged,,"lbu $v1, 0x6c($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00622D50,24,game_FUN_00622d50,unique-body,,,,not-staged,,"lui $at, 0x6d",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006244A0,36,game_FUN_006244a0,unique-body,,,,not-staged,,"addiu $v0, $zero, 5",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006251D0,8,game_FUN_006251d0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00626930,8,game_FUN_00626930,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00628420,144,game_FUN_00628420,unique-body,,,,not-staged,,"beqz $a1, 0x628430",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006381B0,8,game_FUN_006381b0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AAF0,8,game_FUN_0063aaf0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AB00,8,game_FUN_0063ab00,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AB10,8,game_FUN_0063ab10,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AB20,8,game_FUN_0063ab20,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AB90,8,game_FUN_0063ab90,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AC60,8,game_FUN_0063ac60,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063ACD0,8,game_FUN_0063acd0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AD40,8,game_FUN_0063ad40,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063ADB0,8,game_FUN_0063adb0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AE20,8,game_FUN_0063ae20,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AE90,8,game_FUN_0063ae90,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AF00,8,game_FUN_0063af00,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063AF40,8,game_FUN_0063af40,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0063FB30,96,game_FUN_0063fb30,unique-body,,,,not-staged,,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00641A90,8,game_FUN_00641a90,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00641AA0,8,game_FUN_00641aa0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0064D5C0,8,game_FUN_0064d5c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0064D5D0,8,game_FUN_0064d5d0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0064E1C0,8,game_FUN_0064e1c0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0064EA30,16,game_FUN_0064ea30,unique-body,,,,not-staged,,"lbu $v1, 0x40($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0065DC90,8,game_FUN_0065dc90,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006772D0,8,game_FUN_006772d0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006772E0,8,game_FUN_006772e0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006772F0,8,game_FUN_006772f0,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x00677500,8,game_FUN_00677500,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x0067B020,8,game_FUN_0067b020,unique-body,,,,not-staged,,jr $ra,Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006816F0,76,game_FUN_006816f0,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_006816f0_0x6816f0.cpp,"lw $v0, 0x5c($a0)",Full Disassembly/05-symbols-labels/game-functions.csv
+GAME,0x006817C0,284,game_FUN_006817c0,unique-body,,,,staged-cpp,port\work\hotshots-generated\game\game_FUN_006817c0_0x6817c0.cpp,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/game-functions.csv
+MENU,0x0053CE00,220,menu_entry,entry-body,,,,staged-cpp,port\work\hotshots-generated\menu\menu_entry_0x53ce00.cpp,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x0053F740,8,menu_FUN_0053f740,unique-body,,,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_0053f740_0x53f740.cpp,jr $ra,Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x0053F750,8,menu_FUN_0053f750,unique-body,,,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_0053f750_0x53f750.cpp,jr $ra,Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x00546850,176,menu_FUN_00546850,contained-alias,FUN_005465a0,0x005465A0,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_00546850_0x546850.cpp,"sw $a0, -0x1fd0($at)",Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x00546900,596,menu_FUN_00546900,contained-alias,FUN_005465a0,0x005465A0,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_00546900_0x546900.cpp,"ext $v1, $sp, 3, 1",Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x00552DC0,304,menu_FUN_00552dc0,contained-alias,FUN_00552d60,0x00552D60,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_00552dc0_0x552dc0.cpp,"lw $a0, ($v1)",Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x00552EF0,20,menu_FUN_00552ef0,contained-alias,FUN_00552d60,0x00552D60,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_00552ef0_0x552ef0.cpp,"lui $v0, 0x40c9",Full Disassembly/05-symbols-labels/menu-functions.csv
+MENU,0x00552F04,480,menu_FUN_00552f04,contained-alias,FUN_00552d60,0x00552D60,,staged-cpp,port\work\hotshots-generated\menu\menu_FUN_00552f04_0x552f04.cpp,"ext $zero, $sp, 1, 1",Full Disassembly/05-symbols-labels/menu-functions.csv
+MOVIE,0x00546850,28,movie_FUN_00546850,contained-alias,FUN_00544d88,0x00544D88,,staged-cpp,port\work\hotshots-generated\movie\movie_FUN_00546850_0x546850.cpp,"sw $v0, 0x14($a3)",Full Disassembly/05-symbols-labels/movie-functions.csv
+MOVIE,0x00546900,368,movie_FUN_00546900,contained-alias,FUN_00544d88,0x00544D88,,staged-cpp,port\work\hotshots-generated\movie\movie_FUN_00546900_0x546900.cpp,"sd $v0, ($a3)",Full Disassembly/05-symbols-labels/movie-functions.csv
+OFFMN,0x0055FC00,1220,offmn_entry,entry-body,,,,staged-cpp,port\work\hotshots-generated\offmn\offmn_entry_0x55fc00.cpp,"addiu $sp, $sp, -0x80",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x0056A8B0,12,offmn_FUN_0056a8b0,contained-alias,FUN_0056a870,0x0056A870,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_0056a8b0_0x56a8b0.cpp,"lw $v1, ($v1)",Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_0056a870_0x56a870.cpp
+OFFMN,0x00575300,2172,offmn_FUN_00575300,contained-alias,FUN_005747c0,0x005747C0,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00575300_0x575300.cpp,jal 0x2dcc30,Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x0057B010,392,offmn_FUN_0057b010,contained-alias,FUN_0057a740,0x0057A740,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_0057b010_0x57b010.cpp,"bgtz $v1, 0x57b044",Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_0057a740_0x57a740.cpp
+OFFMN,0x0057D560,2912,offmn_FUN_0057d560,contained-alias,FUN_0057be50,0x0057BE50,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_0057d560_0x57d560.cpp,"lui $at, 1",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x00587CB0,80,offmn_FUN_00587cb0,contained-alias,FUN_00587b60,0x00587B60,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00587cb0_0x587cb0.cpp,"c.ole.s $f2, $f0",Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_00587b60_0x587b60.cpp
+OFFMN,0x00587D00,48,offmn_FUN_00587d00,contained-alias,FUN_00587b60,0x00587B60,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00587d00_0x587d00.cpp,"addu $a0, $v1, $a0",Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_00587b60_0x587b60.cpp
+OFFMN,0x00587D30,192,offmn_FUN_00587d30,contained-alias,FUN_00587b60,0x00587B60,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00587d30_0x587d30.cpp,nop,Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_00587b60_0x587b60.cpp
+OFFMN,0x005909F0,1100,offmn_FUN_005909f0,contained-alias,FUN_00590860,0x00590860,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_005909f0_0x5909f0.cpp,"addiu $a0, $sp, 0x210",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x005978F0,24,offmn_caseD_3,contained-alias,FUN_005978a0,0x005978A0,,staged-cpp,port\work\hotshots-generated\offmn\offmn_caseD_3_0x5978f0.cpp,jal 0x597be0,Full Disassembly/05-symbols-labels/offmn-functions.csv; staged parent offmn_FUN_005978a0_0x5978a0.cpp
+OFFMN,0x00597970,124,offmn_FUN_00597970,contained-alias,FUN_005978a0,0x005978A0,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00597970_0x597970.cpp,"slt $at, $a0, $v0",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x00597A80,352,offmn_FUN_00597a80,contained-alias,FUN_005979f0,0x005979F0,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_00597a80_0x597a80.cpp,"lui $t3, 0x4358",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x0059D5F0,16,offmn_FUN_0059d5f0,contained-alias,FUN_0059d500,0x0059D500,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_0059d5f0_0x59d5f0.cpp,"sw $s2, 0x84($s1)",Full Disassembly/05-symbols-labels/offmn-functions.csv
+OFFMN,0x0059D600,28,offmn_FUN_0059d600,contained-alias,FUN_0059d500,0x0059D500,,staged-cpp,port\work\hotshots-generated\offmn\offmn_FUN_0059d600_0x59d600.cpp,"move $v0, $s0",Full Disassembly/05-symbols-labels/offmn-functions.csv
+ONMN,0x0055FC00,472,onmn_entry,entry-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_entry_0x55fc00.cpp,"addiu $sp, $sp, -0x20",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0056A8B0,2744,onmn_FUN_0056a8b0,contained-alias,FUN_0056a7f0,0x0056A7F0,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0056a8b0_0x56a8b0.cpp,"beq $a0, $v1, 0x56a8e4",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00575300,800,onmn_FUN_00575300,contained-alias,FUN_00574e80,0x00574E80,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00575300_0x575300.cpp,"ext $a2, $a1, 0, 1",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0057B010,124,onmn_FUN_0057b010,contained-alias,FUN_0057b000,0x0057B000,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0057b010_0x57b010.cpp,nop,Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0057D560,128,onmn_FUN_0057d560,contained-alias,FUN_0057caa0,0x0057CAA0,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0057d560_0x57d560.cpp,"lui $at, 0x51",Full Disassembly/05-symbols-labels/onmn-functions.csv; staged parent onmn_FUN_0057caa0_0x57caa0.cpp
+ONMN,0x00587CB0,80,onmn_FUN_00587cb0,contained-alias,FUN_00587900,0x00587900,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00587cb0_0x587cb0.cpp,"addu $at, $a0, $at",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00587D00,48,onmn_FUN_00587d00,contained-alias,FUN_00587900,0x00587900,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00587d00_0x587d00.cpp,"cvt.s.w $f0, $f0",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00587D30,612,onmn_FUN_00587d30,contained-alias,FUN_00587900,0x00587900,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00587d30_0x587d30.cpp,"lw $v1, ($s4)",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005909F0,304,onmn_FUN_005909f0,contained-alias,FUN_00590870,0x00590870,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005909f0_0x5909f0.cpp,"addiu $a1, $v0, 0xf8",Full Disassembly/05-symbols-labels/onmn-functions.csv; staged parent onmn_FUN_00590870_0x590870.cpp
+ONMN,0x0059D5F0,16,onmn_FUN_0059d5f0,contained-alias,FUN_0059d178,0x0059D178,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0059d5f0_0x59d5f0.cpp,"lui $at, 1",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0059D600,224,onmn_FUN_0059d600,contained-alias,FUN_0059d178,0x0059D178,FUN_0059d178,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0059d600_0x59d600.cpp,"lui $at, 1",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0059D6E0,372,onmn_FUN_0059d6e0,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0059d6e0_0x59d6e0.cpp,"addiu $s0, $s7, -0x3a08",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005A36B8,8,onmn_FUN_005a36b8,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005a36b8_0x5a36b8.cpp,jr $ra,Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005E0160,84,onmn_FUN_005e0160,contained-alias,FUN_005e0038,0x005E0038,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005e0160_0x5e0160.cpp,nop,Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005E3B40,320,onmn_FUN_005e3b40,contained-alias,FUN_005e3960,0x005E3960,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005e3b40_0x5e3b40.cpp,"dsll32 $v0, $v0, 0",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005E3C80,232,onmn_FUN_005e3c80,contained-alias,FUN_005e3960,0x005E3960,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005e3c80_0x5e3c80.cpp,b 0x5e3c9c,Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005E7620,1236,onmn_FUN_005e7620,contained-alias,FUN_005e7430,0x005E7430,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005e7620_0x5e7620.cpp,"lw $a1, ($sp)",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x005E7BB0,52,onmn_FUN_005e7bb0,contained-alias,FUN_005e7430,0x005E7430,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_005e7bb0_0x5e7bb0.cpp,"move $v0, $s6",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00603C60,224,onmn_FUN_00603c60,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00603c60_0x603c60.cpp,"ldl $s4, -0x9d5($t9)",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00604FE8,52,onmn_FUN_00604fe8,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00604fe8_0x604fe8.cpp,"lb $v0, ($a0)",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00606528,20,onmn_FUN_00606528,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00606528_0x606528.cpp,"dsll32 $a0, $a0, 0",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00607778,128,onmn_FUN_00607778,partial-overlap,,,FUN_006077b0,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00607778_0x607778.cpp,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00607C28,44,onmn_FUN_00607c28,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00607c28_0x607c28.cpp,"addiu $sp, $sp, -0x10",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x00609CC8,112,onmn_FUN_00609cc8,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_00609cc8_0x609cc8.cpp,"addiu $sp, $sp, -0x30",Full Disassembly/05-symbols-labels/onmn-functions.csv
+ONMN,0x0060AA08,48,onmn_FUN_0060aa08,unique-body,,,,staged-cpp,port\work\hotshots-generated\onmn\onmn_FUN_0060aa08_0x60aa08.cpp,"lbu $a2, 1($a1)",Full Disassembly/05-symbols-labels/onmn-functions.csv
+SYSTEM,0x0022E400,8,system_FUN_0022e400,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0022e400_0x22e400.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x0022E410,8,system_FUN_0022e410,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0022e410_0x22e410.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x002322F0,380,system_FUN_002322f0,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_002322f0_0x2322f0.cpp,"addiu $sp, $sp, -0xa0",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x0027F260,8,system_FUN_0027f260,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0027f260_0x27f260.cpp,j 0x238470,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x0027F6A0,8,system_FUN_0027f6a0,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0027f6a0_0x27f6a0.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x00280050,8,system_FUN_00280050,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_00280050_0x280050.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x00281680,8,system_FUN_00281680,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_00281680_0x281680.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x00283C90,12,system_FUN_00283c90,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_00283c90_0x283c90.cpp,"lw $v0, 0x10($a0)",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x002844C0,12,system_FUN_002844c0,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_002844c0_0x2844c0.cpp,"lw $v0, 8($a0)",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x00284D50,8,system_FUN_00284d50,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_00284d50_0x284d50.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x002859E0,12,system_FUN_002859e0,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_002859e0_0x2859e0.cpp,"lw $v0, 8($a0)",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x0028D860,8,system_FUN_0028d860,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0028d860_0x28d860.cpp,jr $ra,Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x0029E820,24,system_FUN_0029e820,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_0029e820_0x29e820.cpp,"andi $v1, $a0, 0xff",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x002AA1D0,52,system_FUN_002aa1d0,unique-body,,,,not-staged,,"lui $v0, 0x1f",Full Disassembly/05-symbols-labels/system-functions.csv
+SYSTEM,0x002B4C40,176,system_FUN_002b4c40,unique-body,,,,staged-cpp,port\work\hotshots-generated\system\system_FUN_002b4c40_0x2b4c40.cpp,"sll $v1, $a1, 1",Full Disassembly/05-symbols-labels/system-functions.csv

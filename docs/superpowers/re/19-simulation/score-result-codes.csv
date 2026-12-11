@@ -1,0 +1,26 @@
+code,label_address,label,event_points,points_kind,writer,trigger_evidence,source_evidence,confidence
+0,0x00000000,,0,none,FUN_0060DC40,none; table slot 0 is null; GAME 0x6B1600,FUN_0060DC40; GAME.BIN 0x6B1600,Confirmed
+1,0x006C71F0,Fairway Hit,20,fixed,FUN_0060DC40,FUN_0060DEA0:48; driver distance/proximity block,FUN_0060DEA0:48,Confirmed
+2,0x006C7200,Par Pace,"10,20,30,40,50",distance bands,FUN_0060DC40,FUN_0060DEA0:52-68; fRam006CD998 <= 3/6/9/15 yd,FUN_0060DEA0:52-68,Confirmed
+3,0x006C7210,Under-par Opp,50,fixed,FUN_0060DC40,FUN_0060DEA0:70-75; par 5 and score-to-par < -2,FUN_0060DEA0:70-75,Confirmed
+4,0x006C7210,Under-par Opp,70,fixed,FUN_0060DC40,FUN_0060DEA0:76-80; par 4 and score-to-par < -2,FUN_0060DEA0:76-80,Confirmed
+5,0x006C7220,Hit the Pin,30,fixed,FUN_0060DC40,FUN_0060DEA0:47; shot result block,FUN_0060DEA0:47,Confirmed
+6,0x006C7230,Par,100,fixed,FUN_0060DC40,FUN_0060DEA0:132-135; score-to-par == 0,FUN_0060DEA0:132-135,Confirmed
+7,0x006C7238,Birdie,200,fixed,FUN_0060DC40,FUN_0060DEA0:136-138; score-to-par == -1,FUN_0060DEA0:136-138,Confirmed
+8,0x006C7240,Eagle,300,fixed,FUN_0060DC40,FUN_0060DEA0:139-141; score-to-par == -2,FUN_0060DEA0:139-141,Confirmed
+9,0x006C7248,Hole-in-One,400,fixed,FUN_0060DC40,FUN_0060DEA0:114; *FUN_00587CB0(participant) == 1,FUN_0060DEA0:114,Confirmed
+10,0x006C7258,Double Eagle,500,fixed,FUN_0060DC40,FUN_0060DEA0:142-144; score-to-par == -3,FUN_0060DEA0:142-144,Confirmed
+11,0x006C7268,Chip-in,50,fixed,FUN_0060DC40,FUN_0060DEA0:129; landed and off-green branch,FUN_0060DEA0:129,Confirmed
+12,0x006C7270,Chip-in,"50..300 (distance+40, clamped)",variable,FUN_0060DC40,FUN_0060DEA0:119-128; fRam006CD988,FUN_0060DEA0:119-128,Confirmed
+13,0x006C7280,Long Putt,"50..100 (2*(yd-30)+50, clamped)",variable,FUN_0060DC40,FUN_0060DEA0:104-110; putting camera 0xD and fRam006CD98C >= 10 m,FUN_0060DEA0:104-110,Confirmed
+14,0x006C7290,O.B.,-60,fixed,FUN_0060DC40,FUN_0060DEA0:155-158; cRam006CD9CA != 0,FUN_0060DEA0:155-158,Confirmed
+15,0x006C7298,Unplayable,-60,fixed,FUN_0060DC40,FUN_0060DEA0:151-154; cRam006CDA34 != 0,FUN_0060DEA0:151-154,Confirmed
+16,0x006C72A8,Water Hazard,-40,fixed,FUN_0060DC40,FUN_0060DEA0:160-163; FUN_00552EE0(ball) != 0,FUN_0060DEA0:160-163,Confirmed
+17,0x006C72B8,Sand Trap,-20,fixed,FUN_0060DC40,FUN_0060DEA0:146-151; shot type 0xC..0xF,FUN_0060DEA0:146-151,Confirmed
+18,0x006C72C8,Water Bounce,"0..80 (20*bounce_count, capped 80)",variable,FUN_0060DC40,FUN_0060CCE0:25-37; participant +0x204,FUN_0060CCE0:25-37,Confirmed
+19,0x006C72E0,Bounce Failed...,0,fixed,FUN_0060DC40,FUN_0060DEA0:159-162; water hazard with participant +0x208 != 0,FUN_0060DEA0:159-162,Confirmed
+20,0x006C72F8,Hit the Flag,50,fixed,FUN_0060DC40,FUN_0060DEA0:91-96; participant +0x171 and score-to-par < 0,FUN_0060DEA0:91-96,Confirmed
+21,0x006C7308,Rising Ball,20,fixed,FUN_0060DC40,FUN_0060DEA0:84; iRam006CDA74 > 0,FUN_0060DEA0:84,Confirmed
+22,0x006C7318,Homing Ball,20,fixed,FUN_0060DC40,FUN_0060DEA0:87; ball state +0x128 > 1,FUN_0060DEA0:87,Confirmed
+23,0x006C7328,Spiral Shot,20,fixed,FUN_0060DC40,FUN_0060DEA0:97/101; camera 0xD state iRam006D0208+0x68 != 0,FUN_0060DEA0:97-101,Confirmed
+24,0x006C7338,Spiral Putt,20,fixed,FUN_0060DC40,FUN_0060DEA0:97/101; putting camera 0xD state iRam006D0208+0x68 != 0,FUN_0060DEA0:97-101,Confirmed

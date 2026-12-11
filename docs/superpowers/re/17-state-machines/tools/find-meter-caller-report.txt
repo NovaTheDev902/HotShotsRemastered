@@ -1,0 +1,438 @@
+target pointer word: 0x00647180
+
+=== 1. little-endian pointer words 0x00647180 ===
+SYSTEM: NONE (scanned 1308288 bytes from file offset 0x80)
+MENU: NONE (scanned 140672 bytes from file offset 0x80)
+GAME: NONE (scanned 1636480 bytes from file offset 0x80)
+MOVIE: NONE (scanned 83840 bytes from file offset 0x80)
+OFFMN: NONE (scanned 401024 bytes from file offset 0x80)
+ONMN: NONE (scanned 845184 bytes from file offset 0x80)
+SCUS_974.01 file_offset=0xF7110 guest=0x001F7110 stride=24 run=3 first=0x001F70C8 index_in_run=3
+NTGUI2.ELF: NONE (scanned 2338048 bytes from file offset 0x0)
+total_little_endian_hits=1
+
+=== 2. other byte orders / halfword pairs ===
+total_other_order_hits=0
+
+=== 3. `lui`+`addiu`/`ori` materialisations of 0x00647180 ===
+total_immediate_materialisations=0
+
+=== 3b. record layout around each pointer-word hit ===
+SCUS_974.01 record=0x001F7100 stride=0x50 words=20 target_at_slot=4 slot_offset=0x10
+    slot[ 0] +0x00 0x00000000 zero
+    slot[ 1] +0x04 0x00000000 zero
+    slot[ 2] +0x08 0x0064D9E0 GAME:FUN_0064d9e0
+    slot[ 3] +0x0C 0x00646E20 GAME:FUN_00646e20
+    slot[ 4] +0x10 0x00647180 GAME:FUN_00647180  <== TARGET
+    slot[ 5] +0x14 0x0012B5F0 boot stub (jr $ra)
+    slot[ 6] +0x18 0x00649A30 GAME:FUN_00649a30
+    slot[ 7] +0x1C 0x006493D0 GAME:FUN_006493d0
+    slot[ 8] +0x20 0x00646FC0 GAME:FUN_00646fc0
+    slot[ 9] +0x24 0x0012B590 boot stub (jr $ra)
+    slot[10] +0x28 0x0012B580 boot stub (jr $ra)
+    slot[11] +0x2C 0x0012B4C0 boot stub (jr $ra)
+    slot[12] +0x30 0x0012B570 boot stub (jr $ra)
+    slot[13] +0x34 0x0012B560 boot stub (jr $ra)
+    slot[14] +0x38 0x0012B610 boot stub (jr $ra)
+    slot[15] +0x3C 0x0012B5D0 boot stub (jr $ra)
+    slot[16] +0x40 0x0012B5C0 boot stub (jr $ra)
+    slot[17] +0x44 0x0012B5B0 boot stub (jr $ra)
+    slot[18] +0x48 0x0012B5A0 boot stub (jr $ra)
+    slot[19] +0x4C 0x00000000 zero
+
+=== 4. virtual-dispatch consumers of the target slot ===
+dispatch idiom: (**(code **)(*(int *)(obj + 0x30) + 0x10))(...)
+SYSTEM FUN_002a6370_002A6370.c:15: (**(code **)(*(int *)(iVar1 + 0x30) + 0x10))(iVar1);
+MENU FUN_00548e90_00548E90.c:15: (**(code **)(*(int *)(param_1 + 0x30) + 0x10))();
+GAME FUN_005de480_005DE480.c:236: (**(code **)(*(int *)(iVar13 + 0x30) + 0x10))(param_1);
+GAME FUN_0060d1d0_0060D1D0.c:15: (**(code **)(*(int *)(iVar2 + 0x30) + 0x10))(param_1);
+GAME FUN_00642360_00642360.c:10: (**(code **)(*(int *)(iVar1 + 0x30) + 0x10))(iVar1);
+GAME FUN_0064d5e0_0064D5E0.c:13: (**(code **)(*(int *)(iVar1 + 0x30) + 0x10))();
+GAME FUN_00661110_00661110.c:17: (**(code **)(*(int *)(param_1 + 0x30) + 0x10))();
+total_dispatch_sites=7
+
+=== 4b. decompiled writers of the class pointer 0x001F7100 ===
+GAME FUN_0064d360_0064D360.c:34: puVar1[0xc] = 0x1f7100;
+GAME FUN_0064d9e0_0064D9E0.c:6: *(undefined4 *)((int)param_1 + 0x30) = 0x1f7100;
+total_class_pointer_writers=2
+
+=== 5. decompiled writers of +0x114 ===
+SYSTEM FUN_00144ea0_00144EA0.c:69: *(undefined4 *)(param_1 + 0x114) = uVar9;
+SYSTEM FUN_00157ba0_00157BA0.c:328: *(undefined4 *)(iVar13 + 0x114) = uVar3;
+SYSTEM FUN_00158840_00158840.c:211: *(undefined4 *)(iVar16 + 0x114) = uVar9;
+SYSTEM FUN_0015a530_0015A530.c:50: *(undefined4 *)(iVar6 + 0x114) = uVar8;
+SYSTEM FUN_0015baf0_0015BAF0.c:145: *(undefined4 *)(param_2 + 0x114) = uVar3;
+SYSTEM FUN_0015baf0_0015BAF0.c:223: *(undefined4 *)(param_2 + 0x114) = uStack_8c;
+SYSTEM FUN_0015baf0_0015BAF0.c:275: *(float *)(param_2 + 0x114) = fStack_2c;
+SYSTEM FUN_0023d920_0023D920.c:8: *(undefined4 *)(param_5 + 0x114) = param_3;
+SYSTEM FUN_00269170_00269170.c:34: *(undefined4 *)(param_1 + 0x114) = uVar1;
+SYSTEM FUN_00285a80_00285A80.c:14: *(short *)(iVar2 + 0x114) = 0;
+SYSTEM FUN_002942f0_002942F0.c:88: *(undefined4 *)(param_1 + 0x114) = 0xffffff;
+SYSTEM FUN_0029a570_0029A570.c:57: *(undefined4 *)(param_1 + 0x114) = uVar3;
+SYSTEM FUN_002a13a0_002A13A0.c:21: *(float *)(param_7 + 0x114) = fVar1;
+SYSTEM FUN_002ae6d0_002AE6D0.c:15: *(undefined4 *)(param_3 + 0x114) = 0x3e800000;
+SYSTEM FUN_002b3c70_002B3C70.c:35: *(undefined4 *)(iVar3 + 0x114) = 0;
+SYSTEM FUN_002b44d0_002B44D0.c:11: *(int *)(iVar2 + 0x114) = *(int *)(iVar2 + 0x114) + 1;
+SYSTEM FUN_002b6440_002B6440.c:23: *(undefined4 *)(param_1 + 0x114) = 0;
+SYSTEM FUN_002ded60_002DED60.c:119: *(undefined4 *)(param_1 + 0x114) = DAT_0051aed4;
+SYSTEM FUN_002e9cd0_002E9CD0.c:253: *(int *)(param_1 + 0x114) = (int)((ulong)*(undefined8 *)(param_1 + 0x100) >> 0x20);
+SYSTEM FUN_002e9cd0_002E9CD0.c:256: *(float *)(param_1 + 0x114) = *(float *)(param_1 + 0x114) - -0.14;
+SYSTEM FUN_002e9cd0_002E9CD0.c:260: *(undefined4 *)(param_1 + 0x114) = uStack_bc;
+SYSTEM FUN_002e9cd0_002E9CD0.c:269: *(int *)(iVar10 + 0x114) = (int)((ulong)uVar2 >> 0x20);
+SYSTEM FUN_002ea4c0_002EA4C0.c:256: *(undefined4 *)(iVar2 + 0x114) = 0;
+SYSTEM FUN_002eeb90_002EEB90.c:50: param_1[0x114] = 0x46000000;
+SYSTEM FUN_002f4730_002F4730.c:495: *(float *)(iVar3 + 0x114) = (float)((iVar6 + 0xc) - iVar1);
+SYSTEM FUN_002f4730_002F4730.c:590: *(float *)(iVar3 + 0x114) = (float)(0x188 - iVar6);
+SYSTEM StartThread_00104F60.c:126: *(undefined4 *)(iStack_68 + -0x114) = in_register_0000000c;
+MENU FUN_005458f0_005458F0.c:11: *(undefined4 *)(param_1 + 0x114) = *(undefined4 *)(param_1 + 0x710);
+GAME FUN_00545950_00545950.c:437: *(undefined4 *)(iVar15 + 0x114) = *(undefined4 *)(iVar15 + 0x110);
+GAME FUN_00545950_00545950.c:440: *(undefined4 **)(*(int *)(iVar15 + 0x114) + 4) = puVar5;
+GAME FUN_00545950_00545950.c:441: *(undefined4 *)(iVar15 + 0x114) = *(undefined4 *)(*(int *)(iVar15 + 0x114) + 4);
+GAME FUN_0054a040_0054A040.c:20: *(undefined4 *)(param_1 + 0x114) = 0;
+GAME FUN_0054a260_0054A260.c:121: *(undefined4 *)(iVar6 + 0x114) = 0;
+GAME FUN_00553350_00553350.c:227: *(undefined4 *)(puVar10 + 0x114) = *(undefined4 *)(puVar1 + 0x114);
+GAME FUN_00556110_00556110.c:458: *(float *)(iVar1 + 0x114) = fStack_1c;
+GAME FUN_0055bb50_0055BB50.c:177: *(float *)(iVar8 + 0x114) = fStack_2c;
+GAME FUN_0055e7b0_0055E7B0.c:34: *(float *)(iVar1 + 0x114) = fStack_2c;
+GAME FUN_0055e7b0_0055E7B0.c:52: *(undefined4 *)(iVar1 + 0x114) = uStack_3c;
+GAME FUN_00560c70_00560C70.c:771: *(undefined4 *)(iVar18 + 0x114) = uVar27;
+GAME FUN_00564c10_00564C10.c:264: *(int *)(iVar5 + 0x114) = (int)((ulong)uVar7 >> 0x20);
+GAME FUN_005691c0_005691C0.c:61: *(float *)(iVar1 + 0x114) = fVar6;
+GAME FUN_0057d890_0057D890.c:17: *(int *)(iVar7 + 0x1148) = (int)*param_4;
+GAME FUN_0057d890_0057D890.c:74: *(uint *)(iVar7 + 0x1144) = uVar6;
+GAME FUN_0057d890_0057D890.c:76: *(char *)(iVar7 + 0x114c) = *(char *)(iVar7 + 0x114c) + '\x01';
+GAME FUN_0058f650_0058F650.c:283: *(undefined1 *)(*(int *)(iVar11 + 0xc) + 0x114c) = 0;
+GAME FUN_0058f650_0058F650.c:284: *(undefined4 *)(*(int *)(iVar11 + 0xc) + 0x1144) = 0xffffffff;
+GAME FUN_00590aa0_00590AA0.c:313: *(undefined4 *)(iVar19 + 0x114) = uRam005001e4;
+GAME FUN_00597310_00597310.c:33: *(int *)(iVar1 + 0x1148) = *(int *)(iVar1 + 0x1148) + -1;
+GAME FUN_00597310_00597310.c:37: *(int *)(iVar1 + 0x1148) = *(int *)(iVar1 + 0x1148) + 1;
+GAME FUN_00597990_00597990.c:43: *(float *)(iVar2 + 0x114) = fVar5;
+GAME FUN_0059ac20_0059AC20.c:22: *(float *)(iVar2 + 0x114) = fVar6;
+GAME FUN_0059df20_0059DF20.c:82: *(short *)(iVar3 + 0x114) =
+GAME FUN_0059fe10_0059FE10.c:231: *(undefined2 *)(iVar4 + 0x114) = uStack_300;
+GAME FUN_0059fe10_0059FE10.c:235: *(short *)(iVar4 + 0x114) =
+GAME FUN_0059fe10_0059FE10.c:316: *(short *)(iVar4 + 0x114) = sStack_31c;
+GAME FUN_0059fe10_0059FE10.c:320: *(short *)(iVar4 + 0x114) =
+GAME FUN_0059fe10_0059FE10.c:345: *(short *)(iVar4 + 0x114) = sStack_31c;
+GAME FUN_0059fe10_0059FE10.c:350: *(short *)(iVar4 + 0x114) =
+GAME FUN_005ab2f0_005AB2F0.c:94: *(int *)(iVar3 + 0x114) = (int)((ulong)*(undefined8 *)(iVar3 + 0xb0) >> 0x20);
+GAME FUN_005abe90_005ABE90.c:76: *(int *)(iVar5 + 0x114) = (int)((ulong)*(undefined8 *)(iVar5 + 0xb0) >> 0x20);
+GAME FUN_005b0a00_005B0A00.c:138: *(undefined4 *)(iVar7 + 0x114) = uStack_3c;
+GAME FUN_005b0a00_005B0A00.c:169: *(undefined4 *)(iVar7 + 0x114) = uVar1;
+GAME FUN_005b2470_005B2470.c:20: *(int *)(pbVar3 + 0x114) = (int)((ulong)*(undefined8 *)(pbVar3 + 0xb0) >> 0x20);
+GAME FUN_005b2640_005B2640.c:14: *(int *)(iVar5 + 0x114) = (int)((ulong)*(undefined8 *)(iVar5 + 0xb0) >> 0x20);
+GAME FUN_005b3cd0_005B3CD0.c:20: *(int *)(pbVar3 + 0x114) = (int)((ulong)*(undefined8 *)(pbVar3 + 0xb0) >> 0x20);
+GAME FUN_005b3eb0_005B3EB0.c:14: *(int *)(iVar5 + 0x114) = (int)((ulong)*(undefined8 *)(iVar5 + 0xb0) >> 0x20);
+GAME FUN_005ba010_005BA010.c:11: *(int *)(iVar1 + 0x114) = (int)((ulong)*(undefined8 *)(iVar1 + 0xb0) >> 0x20);
+GAME FUN_005ba380_005BA380.c:31: *(int *)(iVar4 + 0x114) = (int)((ulong)*(undefined8 *)(iVar4 + 0xb0) >> 0x20);
+GAME FUN_005bbe50_005BBE50.c:51: *(int *)(iVar8 + 0x114) = auStack_40._4_4_;
+GAME FUN_005bc740_005BC740.c:23: *(int *)(iVar7 + 0x114) = (int)((ulong)*(undefined8 *)(iVar7 + 0xb0) >> 0x20);
+GAME FUN_005be1f0_005BE1F0.c:12: *(int *)(iVar3 + 0x114) = (int)((ulong)*(undefined8 *)(iVar3 + 0xb0) >> 0x20);
+GAME FUN_005be810_005BE810.c:41: *(int *)(iVar4 + 0x114) = auStack_60._4_4_;
+GAME FUN_005beb50_005BEB50.c:10: *(int *)(param_1 + 0x114) = (int)((ulong)*(undefined8 *)(param_1 + 0xb0) >> 0x20);
+GAME FUN_005bef70_005BEF70.c:12: *(int *)(iVar2 + 0x114) = (int)((ulong)*(undefined8 *)(iVar2 + 0xb0) >> 0x20);
+GAME FUN_005bf050_005BF050.c:15: *(int *)(param_1 + 0x114) = (int)((ulong)*(undefined8 *)(param_1 + 0xb0) >> 0x20);
+GAME FUN_005bf050_005BF050.c:132: *(int *)(param_1 + 0x114) = (int)((ulong)*(undefined8 *)(param_1 + 0xb0) >> 0x20);
+GAME FUN_005bf820_005BF820.c:13: *(int *)(iVar3 + 0x114) = (int)((ulong)*(undefined8 *)(iVar3 + 0xb0) >> 0x20);
+GAME FUN_005c0250_005C0250.c:10: *(int *)(param_1 + 0x114) = (int)((ulong)*(undefined8 *)(param_1 + 0xb0) >> 0x20);
+GAME FUN_005c0700_005C0700.c:23: *(int *)(iVar4 + 0x114) = (int)((ulong)*(undefined8 *)(iVar4 + 0xb0) >> 0x20);
+GAME FUN_005c1c20_005C1C20.c:191: *(undefined4 *)(iVar5 + 0x114) = uStack_3c;
+GAME FUN_005c2240_005C2240.c:22: *(int *)(iVar7 + 0x114) = (int)((ulong)*(undefined8 *)(iVar7 + 0xb0) >> 0x20);
+GAME FUN_005c3d20_005C3D20.c:19: *(int *)(iVar4 + 0x114) = (int)((ulong)*(undefined8 *)(iVar4 + 0xb0) >> 0x20);
+GAME FUN_005c48c0_005C48C0.c:19: *(int *)(iVar4 + 0x114) = (int)((ulong)*(undefined8 *)(iVar4 + 0xb0) >> 0x20);
+GAME FUN_005c6b70_005C6B70.c:10: *(undefined4 *)(iVar1 + 0x114) = *(undefined4 *)(iVar1 + 0xb4);
+GAME FUN_005cd5f0_005CD5F0.c:213: *(undefined4 *)(iVar20 + 0x114) = uVar11;
+GAME FUN_005de480_005DE480.c:184: *(undefined4 *)(iVar13 + 0x114) = 0;
+GAME FUN_005ded20_005DED20.c:308: *(undefined4 *)(iVar11 + 0x114) = uRam006cfcf0;
+GAME FUN_005ef090_005EF090.c:340: *(undefined4 *)(param_1 + 0x114) = *(undefined4 *)(param_1 + 0x94);
+GAME FUN_005ef880_005EF880.c:149: *(int *)(iVar8 + 0x114) = (int)((ulong)*(undefined8 *)(iVar8 + 0x90) >> 0x20);
+GAME FUN_005f01c0_005F01C0.c:333: *(float *)(param_1 + 0x114) = fStack_45c;
+GAME FUN_005f67b0_005F67B0.c:582: *(int *)(iVar13 + 0x114) = (int)((ulong)uVar1 >> 0x20);
+GAME FUN_005fe9d0_005FE9D0.c:191: *(float *)(iVar8 + 0x114) = fVar12;
+GAME FUN_00600940_00600940.c:53: *(undefined4 *)(param_1 + 0x114) = 0xffffffff;
+GAME FUN_00603a00_00603A00.c:212: *(undefined4 *)(param_1 + 0x114) = uStack_6c;
+GAME FUN_00629660_00629660.c:214: *(undefined4 *)(iVar6 + 0x114) = uStack_1c;
+GAME FUN_00637e00_00637E00.c:347: piVar8[0x114] = iRam00361670;
+GAME FUN_00645480_00645480.c:149: *(undefined4 *)(puVar1 + 0x114) = uRam005001f4;
+GAME FUN_00645480_00645480.c:806: *(undefined4 *)(puVar1 + 0x114) = uRam005001f4;
+GAME FUN_00645480_00645480.c:1501: *(undefined4 *)(puVar1 + 0x114) = uRam005001f4;
+GAME FUN_00650460_00650460.c:250: *(undefined4 *)(iVar11 + 0x114) = uStack_7c;
+GAME FUN_00651190_00651190.c:1293: *(undefined4 *)(iVar8 + 0x114) = uStack_10c;
+GAME FUN_00653300_00653300.c:234: *(int *)(iVar5 + 0x114) = (int)((ulong)uVar1 >> 0x20);
+GAME FUN_00653300_00653300.c:389: *(undefined4 *)(param_1 + 0x114) = uStack_1cc;
+GAME FUN_00657730_00657730.c:250: *(int *)(iVar5 + 0x114) = (int)((ulong)*(undefined8 *)(iVar5 + 0x1d0) >> 0x20);
+GAME FUN_00686a70_00686A70.c:28: *(undefined4 *)(iVar1 + 0x114) = uVar5;
+MOVIE FUN_005409e8_005409E8.c:59: *(uint *)(iVar1 + 0x114) = uVar10;
+MOVIE FUN_00541c98_00541C98.c:62: *(undefined4 *)(uVar4 + 0x114) = 0;
+OFFMN FUN_005600d0_005600D0.c:19: *(undefined4 *)(param_1 + 0x114) = 0;
+OFFMN FUN_00576cd0_00576CD0.c:79: *(int *)(iVar6 + 0x114) = *(int *)(iVar6 + 0x114) + 0x20;
+OFFMN FUN_00576cd0_00576CD0.c:83: *(int *)(iVar6 + 0x114) = *(int *)(iVar6 + 0x114) + -0x20;
+OFFMN FUN_00576fa0_00576FA0.c:23: *(undefined4 *)(iVar3 + 0x114) = uVar1;
+OFFMN FUN_0058c640_0058C640.c:146: *(undefined4 *)(iVar4 + 0x114) = 0xf;
+OFFMN FUN_00591490_00591490.c:17: *(undefined4 *)(iVar1 + 0x114) = *(undefined4 *)(iVar1 + 0x124);
+OFFMN FUN_005919c0_005919C0.c:17: *(undefined4 *)(iVar1 + 0x114) = *(undefined4 *)(iVar1 + 0x124);
+OFFMN FUN_00591e00_00591E00.c:22: *(undefined4 *)(iVar3 + 0x114) = uVar2;
+OFFMN FUN_00591e80_00591E80.c:22: *(undefined4 *)(iVar3 + 0x114) = uVar2;
+ONMN FUN_0055fde0_0055FDE0.c:41: *(undefined1 *)(iVar10 + 0x114) = 0;
+ONMN FUN_00560310_00560310.c:37: pbVar18[0x114] = 0;
+ONMN FUN_00560310_00560310.c:66: pbVar18[0x114] = 1;
+ONMN FUN_00560310_00560310.c:70: pbVar18[0x114] = 0;
+ONMN FUN_00560310_00560310.c:464: pbVar18[0x114] = 0;
+ONMN FUN_00560310_00560310.c:478: pbVar18[0x114] = 1;
+ONMN FUN_0056cb70_0056CB70.c:16: *(undefined2 *)(iVar1 + 0x114) = uRam0051ba5c;
+ONMN FUN_00571100_00571100.c:71: *(undefined4 *)(iVar5 + 0x114) = uVar3;
+ONMN FUN_00571100_00571100.c:92: *(undefined4 *)(*(int *)(iVar5 + 0x114) + 0xe044) = 0x43c80000;
+ONMN FUN_00571500_00571500.c:12: *(undefined4 *)(param_1 + 0x114) = 0;
+ONMN FUN_00578ab0_00578AB0.c:38: *(undefined4 *)(*(int *)(iVar6 + 0x114) + 0xe044) = 0x43be0000;
+ONMN FUN_00578ab0_00578AB0.c:271: *(undefined4 *)(*(int *)(iVar6 + 0x114) + 0xe044) = 0x43c80000;
+ONMN FUN_005d6060_005D6060.c:36: *(int *)(param_1 + 0x114) = iVar4;
+ONMN FUN_005d6bd0_005D6BD0.c:49: *(int *)(param_1 + 0x114) = iVar7;
+ONMN FUN_005d7df8_005D7DF8.c:40: *(undefined4 *)(puVar8[0x15] + 0x114) = 0;
+ONMN FUN_005d8b68_005D8B68.c:11: *(undefined4 *)((int)*(ulong **)(param_1 + 0x54) + 0x114) = 1;
+ONMN FUN_005d8ba8_005D8BA8.c:18: *(undefined4 *)(*(int *)(param_1 + 0x54) + 0x114) = 0;
+ONMN FUN_005d9200_005D9200.c:59: *(undefined4 *)(iVar9 + 0x114) = *(undefined4 *)(*(int *)(iVar9 + 0xdc) + 0x118);
+ONMN FUN_005d98d8_005D98D8.c:70: *(undefined4 *)(iVar5 + 0x114) = uVar3;
+total_+0x114_write_lines=135
+
+=== 6. malloc-style allocation sizes 0x100..0x400 ===
+MENU FUN_0053cff0_0053CFF0.c:159: size=0x120
+MENU FUN_0053d930_0053D930.c:47: size=0x1E0
+MENU FUN_0053d930_0053D930.c:172: size=0x180
+MENU FUN_0053d930_0053D930.c:210: size=0x1E0
+MENU FUN_0053d930_0053D930.c:282: size=0x170
+MENU FUN_0053d930_0053D930.c:307: size=0x3D0
+MENU FUN_0053d930_0053D930.c:354: size=0x280
+MENU FUN_0053d930_0053D930.c:385: size=0x220
+MENU FUN_0053d930_0053D930.c:445: size=0x3E0
+MENU FUN_00544cb0_00544CB0.c:18: size=0x360
+MENU FUN_00544eb0_00544EB0.c:18: size=0x360
+MENU FUN_005450c0_005450C0.c:11: size=0x360
+MENU FUN_00545290_00545290.c:17: size=0x360
+MENU FUN_005461a0_005461A0.c:22: size=0x100
+GAME FUN_00541260_00541260.c:240: size=0x1F0
+GAME FUN_00541260_00541260.c:255: size=0x1C0
+GAME FUN_00549780_00549780.c:44: size=0x1F0
+GAME FUN_00549780_00549780.c:56: size=0x1C0
+GAME FUN_00549780_00549780.c:63: size=0x1C0
+GAME FUN_00549780_00549780.c:69: size=0x1C0
+GAME FUN_005499a0_005499A0.c:356: size=0x1F0
+GAME FUN_005499a0_005499A0.c:378: size=0x1C0
+GAME FUN_005499a0_005499A0.c:387: size=0x1C0
+GAME FUN_005499a0_005499A0.c:395: size=0x1C0
+GAME FUN_00554770_00554770.c:7: size=0x320
+GAME FUN_00555980_00555980.c:44: size=0x1E0
+GAME FUN_00559400_00559400.c:213: size=0x2F0
+GAME FUN_00559fa0_00559FA0.c:228: size=0x180
+GAME FUN_00559fa0_00559FA0.c:337: size=0x1C0
+GAME FUN_00559fa0_00559FA0.c:361: size=0x1C0
+GAME FUN_0056c060_0056C060.c:8: size=0x300
+GAME FUN_00570cb0_00570CB0.c:574: size=0x1C0
+GAME FUN_00578710_00578710.c:58: size=0x360
+GAME FUN_00579600_00579600.c:433: size=0x360
+GAME FUN_0057aef0_0057AEF0.c:13: size=0x310
+GAME FUN_0058dc70_0058DC70.c:103: size=0x310
+GAME FUN_00592ae0_00592AE0.c:16: size=0x2D0
+GAME FUN_0059d800_0059D800.c:14: size=0x270
+GAME FUN_005ab1b0_005AB1B0.c:14: size=0x1A0
+GAME FUN_005abd50_005ABD50.c:14: size=0x1A0
+GAME FUN_005acd50_005ACD50.c:14: size=0x220
+GAME FUN_005ada90_005ADA90.c:14: size=0x1F0
+GAME FUN_005ae210_005AE210.c:14: size=0x210
+GAME FUN_005af280_005AF280.c:14: size=0x200
+GAME FUN_005b0010_005B0010.c:14: size=0x190
+GAME FUN_005b0860_005B0860.c:14: size=0x1A0
+GAME FUN_005b11f0_005B11F0.c:14: size=0x1F0
+GAME FUN_005b1980_005B1980.c:14: size=0x190
+GAME FUN_005b2370_005B2370.c:14: size=0x190
+GAME FUN_005b3020_005B3020.c:14: size=0x1F0
+GAME FUN_005b3bd0_005B3BD0.c:14: size=0x190
+GAME FUN_005b4610_005B4610.c:14: size=0x190
+GAME FUN_005b4f60_005B4F60.c:14: size=0x220
+GAME FUN_005b6b70_005B6B70.c:14: size=0x220
+GAME FUN_005b7420_005B7420.c:14: size=0x210
+GAME FUN_005b7b70_005B7B70.c:14: size=0x1D0
+GAME FUN_005b85c0_005B85C0.c:14: size=0x240
+GAME FUN_005b9740_005B9740.c:14: size=0x1F0
+GAME FUN_005b9ed0_005B9ED0.c:14: size=0x1A0
+GAME FUN_005ba240_005BA240.c:14: size=0x1A0
+GAME FUN_005ba910_005BA910.c:14: size=0x1D0
+GAME FUN_005bb050_005BB050.c:14: size=0x210
+GAME FUN_005bbca0_005BBCA0.c:14: size=0x1A0
+GAME FUN_005bc570_005BC570.c:14: size=0x1C0
+GAME FUN_005bd380_005BD380.c:14: size=0x1E0
+GAME FUN_005be0b0_005BE0B0.c:14: size=0x200
+GAME FUN_005be9e0_005BE9E0.c:14: size=0x180
+GAME FUN_005bee70_005BEE70.c:14: size=0x180
+GAME FUN_005bf700_005BF700.c:14: size=0x1C0
+GAME FUN_005c00e0_005C00E0.c:14: size=0x180
+GAME FUN_005c0570_005C0570.c:14: size=0x1B0
+GAME FUN_005c1900_005C1900.c:14: size=0x190
+GAME FUN_005c20b0_005C20B0.c:14: size=0x190
+GAME FUN_005c2d90_005C2D90.c:14: size=0x220
+GAME FUN_005c3b90_005C3B90.c:14: size=0x1A0
+GAME FUN_005c46f0_005C46F0.c:14: size=0x1C0
+GAME FUN_005c5ef0_005C5EF0.c:14: size=0x210
+GAME FUN_005c6a30_005C6A30.c:14: size=0x190
+GAME FUN_005c7290_005C7290.c:61: size=0x1C0
+GAME FUN_005c7550_005C7550.c:30: size=0x1F0
+GAME FUN_005c8ba0_005C8BA0.c:11: size=0x3C0
+GAME FUN_005c8e00_005C8E00.c:16: size=0x340
+GAME FUN_005cc4b0_005CC4B0.c:37: size=0x360
+GAME FUN_005cc720_005CC720.c:316: size=0x360
+GAME FUN_005cd230_005CD230.c:24: size=0x360
+GAME FUN_005e99e0_005E99E0.c:27: size=0x360
+GAME FUN_005ebbe0_005EBBE0.c:13: size=0x1A0
+GAME FUN_005ebca0_005EBCA0.c:13: size=0x1A0
+GAME FUN_005ebd70_005EBD70.c:13: size=0x1A0
+GAME FUN_005ebe40_005EBE40.c:15: size=0x1A0
+GAME FUN_005ef880_005EF880.c:224: size=0x1C0
+GAME FUN_005ef880_005EF880.c:244: size=0x1F0
+GAME FUN_005fc480_005FC480.c:11: size=0x150
+GAME FUN_006024e0_006024E0.c:12: size=0x160
+GAME FUN_00604910_00604910.c:21: size=0x150
+GAME FUN_00604910_00604910.c:409: size=0x260
+GAME FUN_00606610_00606610.c:15: size=0x130
+GAME FUN_00606610_00606610.c:26: size=0x130
+GAME FUN_00606b00_00606B00.c:15: size=0x130
+GAME FUN_00606b00_00606B00.c:26: size=0x130
+GAME FUN_00607140_00607140.c:15: size=0x130
+GAME FUN_00607140_00607140.c:26: size=0x130
+GAME FUN_00607140_00607140.c:42: size=0x130
+GAME FUN_00607a20_00607A20.c:20: size=0x130
+GAME FUN_00608da0_00608DA0.c:25: size=0x130
+GAME FUN_00609730_00609730.c:18: size=0x130
+GAME FUN_0060b2f0_0060B2F0.c:9: size=0x130
+GAME FUN_0060c920_0060C920.c:8: size=0x130
+GAME FUN_006103e0_006103E0.c:33: size=0x130
+GAME FUN_00612d00_00612D00.c:10: size=0x130
+GAME FUN_00613780_00613780.c:25: size=0x130
+GAME FUN_00613780_00613780.c:34: size=0x130
+GAME FUN_00613780_00613780.c:43: size=0x130
+GAME FUN_00617b40_00617B40.c:17: size=0x130
+GAME FUN_00617b40_00617B40.c:25: size=0x130
+GAME FUN_00617b40_00617B40.c:33: size=0x130
+GAME FUN_006187a0_006187A0.c:34: size=0x130
+GAME FUN_00619180_00619180.c:10: size=0x130
+GAME FUN_0061f620_0061F620.c:54: size=0x130
+GAME FUN_00620ee0_00620EE0.c:8: size=0x130
+GAME FUN_006212f0_006212F0.c:20: size=0x130
+GAME FUN_00622270_00622270.c:17: size=0x130
+GAME FUN_006244d0_006244D0.c:8: size=0x130
+GAME FUN_006248b0_006248B0.c:17: size=0x130
+GAME FUN_00626660_00626660.c:23: size=0x130
+GAME FUN_00626660_00626660.c:50: size=0x130
+GAME FUN_00628a00_00628A00.c:35: size=0x1C0
+GAME FUN_00628a00_00628A00.c:41: size=0x1C0
+GAME FUN_00628a00_00628A00.c:47: size=0x1C0
+GAME FUN_00628a00_00628A00.c:53: size=0x360
+GAME FUN_0063af80_0063AF80.c:12: size=0x120
+GAME FUN_0063b0b0_0063B0B0.c:15: size=0x200
+GAME FUN_0063b0b0_0063B0B0.c:32: size=0x2C0
+GAME FUN_0063b0b0_0063B0B0.c:65: size=0x1F0
+GAME FUN_0063b0b0_0063B0B0.c:82: size=0x250
+GAME FUN_0063b0b0_0063B0B0.c:95: size=0x220
+GAME FUN_0063b0b0_0063B0B0.c:104: size=0x310
+GAME FUN_0063b0b0_0063B0B0.c:125: size=0x240
+GAME FUN_0063b0b0_0063B0B0.c:142: size=0x180
+GAME FUN_0063b0b0_0063B0B0.c:151: size=0x230
+GAME FUN_0063b0b0_0063B0B0.c:168: size=0x250
+GAME FUN_0063b0b0_0063B0B0.c:185: size=0x180
+GAME FUN_0063b0b0_0063B0B0.c:194: size=0x1B0
+GAME FUN_0063b0b0_0063B0B0.c:203: size=0x1D0
+GAME FUN_0063b0b0_0063B0B0.c:220: size=0x1E0
+GAME FUN_0063b0b0_0063B0B0.c:237: size=0x170
+GAME FUN_0063b0b0_0063B0B0.c:246: size=0x180
+GAME FUN_0063b0b0_0063B0B0.c:255: size=0x180
+GAME FUN_0063b0b0_0063B0B0.c:309: size=0x170
+GAME FUN_0063b0b0_0063B0B0.c:318: size=0x170
+GAME FUN_0063b0b0_0063B0B0.c:327: size=0x170
+GAME FUN_006451d0_006451D0.c:48: size=0x360
+GAME FUN_00646e20_00646E20.c:40: size=0x130
+GAME FUN_0064d360_0064D360.c:15: size=0x140
+GAME FUN_0064d360_0064D360.c:99: size=0x250
+GAME FUN_0064da40_0064DA40.c:10: size=0x270
+GAME FUN_0064f3a0_0064F3A0.c:108: size=0x360
+GAME FUN_0064f3a0_0064F3A0.c:123: size=0x360
+GAME FUN_0065ffe0_0065FFE0.c:23: size=0x360
+GAME FUN_0065ffe0_0065FFE0.c:29: size=0x360
+GAME FUN_0065ffe0_0065FFE0.c:35: size=0x360
+GAME FUN_00660590_00660590.c:13: size=0x360
+GAME FUN_00661e40_00661E40.c:64: size=0x360
+GAME FUN_00662190_00662190.c:134: size=0x360
+GAME FUN_00662190_00662190.c:140: size=0x360
+GAME FUN_00662190_00662190.c:201: size=0x360
+GAME FUN_00671430_00671430.c:231: size=0x360
+GAME FUN_00671430_00671430.c:258: size=0x360
+GAME FUN_006734f0_006734F0.c:92: size=0x3A0
+GAME FUN_006734f0_006734F0.c:178: size=0x3A0
+GAME FUN_006734f0_006734F0.c:289: size=0x3A0
+GAME FUN_006734f0_006734F0.c:392: size=0x3A0
+GAME FUN_006734f0_006734F0.c:490: size=0x3A0
+GAME FUN_006734f0_006734F0.c:624: size=0x3A0
+GAME FUN_006734f0_006734F0.c:725: size=0x3A0
+GAME FUN_006734f0_006734F0.c:838: size=0x3A0
+GAME FUN_006734f0_006734F0.c:985: size=0x3A0
+GAME FUN_00676160_00676160.c:96: size=0x3A0
+GAME FUN_00676160_00676160.c:182: size=0x360
+GAME FUN_00686980_00686980.c:12: size=0x360
+GAME thunk_FUN_005e99e0_005E99D0.c:27: size=0x360
+OFFMN FUN_00589740_00589740.c:187: size=0x170
+OFFMN FUN_00589740_00589740.c:226: size=0x170
+OFFMN FUN_00589740_00589740.c:265: size=0x170
+OFFMN FUN_00589740_00589740.c:304: size=0x180
+OFFMN FUN_00589740_00589740.c:346: size=0x180
+OFFMN FUN_00589740_00589740.c:388: size=0x180
+OFFMN FUN_00589740_00589740.c:430: size=0x180
+OFFMN FUN_00589740_00589740.c:472: size=0x190
+OFFMN FUN_00589740_00589740.c:514: size=0x180
+OFFMN FUN_00589740_00589740.c:556: size=0x110
+OFFMN FUN_00589740_00589740.c:593: size=0x110
+OFFMN FUN_00589740_00589740.c:630: size=0x110
+OFFMN FUN_00589740_00589740.c:667: size=0x100
+OFFMN FUN_0058dd30_0058DD30.c:156: size=0x100
+OFFMN FUN_00596930_00596930.c:484: size=0x120
+ONMN FUN_00560310_00560310.c:280: size=0x100
+ONMN FUN_005715a0_005715A0.c:162: size=0x100
+ONMN FUN_005715a0_005715A0.c:616: size=0x100
+ONMN FUN_0057b240_0057B240.c:150: size=0x130
+ONMN FUN_0057b7a0_0057B7A0.c:102: size=0x170
+ONMN FUN_0057bcc0_0057BCC0.c:74: size=0x3C0
+ONMN FUN_00593710_00593710.c:100: size=0x100
+ONMN FUN_00594a70_00594A70.c:114: size=0x100
+ONMN FUN_00594a70_00594A70.c:181: size=0x100
+total_allocation_candidates=205
+
+=== 7. object/constructor chain (decompiled excerpts) ===
+owning manager constructor FUN_0064D360 allocates the object at manager+0x44:
+  GAME FUN_0064D360_0064D360.c:15: puVar1 = (undefined4 *)func_0x00101140(0x140);
+  GAME FUN_0064D360_0064D360.c:34: puVar1[0xc] = 0x1f7100;
+  GAME FUN_0064D360_0064D360.c:76: *(undefined4 **)(param_1 + 0x44) = puVar1;
+  GAME FUN_0064D360_0064D360.c:77: func_0x002a6570(0x50ffc4,*(undefined4 *)(param_1 + 0x44),1,0x49505057);
+  GAME FUN_0064D360_0064D360.c:97: *(undefined4 **)(param_1 + 0x48) = puVar1;
+  GAME FUN_0064D360_0064D360.c:98: func_0x002a6570(0x50ffc4,*(undefined4 *)(param_1 + 0x48),1,0x4950434c);
+
+class destructor FUN_0064D9E0 (sets the class pointer, then the base class 0x1f2070):
+  GAME FUN_0064D9E0_0064D9E0.c:2: long FUN_0064d9e0(long param_1,short param_2)
+  GAME FUN_0064D9E0_0064D9E0.c:6: *(undefined4 *)((int)param_1 + 0x30) = 0x1f7100;
+  GAME FUN_0064D9E0_0064D9E0.c:8: *(undefined4 *)((int)param_1 + 0x30) = 0x1f2070;
+  GAME FUN_0064D9E0_0064D9E0.c:10: if (0 < param_2) {
+
+arm-then-dispatch FUN_0064D5E0: takes manager+0x44, sets +0x41/+0x90/+0x40, calls slot 4:
+  GAME FUN_0064D5E0_0064D5E0.c:7: iVar1 = *(int *)(param_1 + 0x44);
+  GAME FUN_0064D5E0_0064D5E0.c:8: *(undefined1 *)(iVar1 + 0x41) = 1;
+  GAME FUN_0064D5E0_0064D5E0.c:9: *(undefined1 *)(iVar1 + 0x90) = 0;
+  GAME FUN_0064D5E0_0064D5E0.c:10: *(undefined1 *)(iVar1 + 0x40) = 0;
+  GAME FUN_0064D5E0_0064D5E0.c:13: (**(code **)(*(int *)(iVar1 + 0x30) + 0x10))();
+
+size cross-check: FUN_00647180 state 0 clears +0x64..+0x140, and the allocation is 0x140:
+  GAME FUN_00647180_00647180.c:627: iVar28 = -iVar26 + 0x140;
+
+=== images scanned ===
+SYSTEM: 1308416 bytes
+MENU: 140800 bytes
+GAME: 1636608 bytes
+MOVIE: 83968 bytes
+OFFMN: 401152 bytes
+ONMN: 845312 bytes
+SCUS_974.01: 1019392 bytes
+NTGUI2.ELF: 2338048 bytes

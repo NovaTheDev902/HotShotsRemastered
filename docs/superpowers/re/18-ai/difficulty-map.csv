@@ -1,0 +1,17 @@
+control,selector,effect,source,confidence
+VS preset normal,0x51BAB8 <= 0x13,"uRam0051BA62=1; uRam0051BA6E=10; reads preset 0x5BE530 + index*0x10",OFFMN FUN_005782C0 (0x5782C0),Confirmed
+VS preset hard,0x51BAB8 > 0x13,"uRam0051BA62=3; uRam0051BA6E=11; same record with hard variant",OFFMN FUN_005782C0 (0x5782C0),Confirmed
+CPU search flag (clear),player +0x1080 == 0,"Outer AI candidate loop uses 3 passes",GAME FUN_005882E0 (0x5882E0):280,Confirmed
+CPU search flag (set),player +0x1080 != 0,"Outer AI candidate loop uses 10 passes",GAME FUN_005882E0 (0x5882E0):288,Confirmed
+CPU search latch source,event 0x09 in FUN_0055E2C0,"FUN_005881D0(player, FUN_0029E230(0,3) < 0). FUN_0029E230 reads the controller-state table at 0x50EE44; therefore +0x1080 is input-latched, not a tournament/stage difficulty field.",GAME FUN_0055E2C0 (0x55E2C0):106; GAME FUN_005881D0 (0x5881D0); SYSTEM FUN_0029E230 (0x29E230),Confirmed source / input-button semantics Unresolved
+AI skill level,participant +0x3,"FUN_00577F80: 0x51BD00 = signed char [0x363129 + char*0x20] + DAT_006BDD18[participant+3]. DAT_006BDD18 = [0,2,4].",GAME FUN_00577F80 (0x577F80):184-186,Confirmed code; participant+3 writer Unresolved
+Special A profile flag,character +0x1B,"0=off; 1=gated by player+0x110C bit 1; 2=on. Controls FUN_005881A0 candidate count 5 vs 3 and adds option bit 0x20.",GAME FUN_005880A0 (0x5880A0); FUN_005881A0 (0x5881A0),Confirmed byte/flow; label Inferred
+Special B profile flag,character +0x1C,"0=off; 1=gated by player+0x110C bit 1; 2=on. Same gate family as special A.",GAME FUN_00588120 (0x588120),Confirmed byte/flow; label Inferred
+Power-jitter profile flag,character +0x1D,"0 uses fixed 0.3/distance jitter; 1 uses remaining-distance fraction.",GAME FUN_005882E0 (0x5882E0):248,Confirmed byte/flow; label Inferred
+Shot-type allowlist,0x6BF5D0 (7 entries),"Entries are 1,4,11,14,15,16,43. FUN_00588010 returns 1 when the active trajectory shot type matches; used by FUN_0058BF60 collision simulation and FUN_0058D5E0 trajectory copy. This is NOT a caddie/advice table.",GAME FUN_00588010 (0x588010); callers FUN_0058BF60/FUN_0058D5E0,Confirmed
+Outer assist flag,0x51BCB4 bit 0x10,"FUN_00588080 returns true when the bit is clear; allows the extra search pass and option-bit adjustments.",GAME FUN_00588080 (0x588080); FUN_005882E0,Confirmed code; design label Inferred
+Demo/last-shot flag,0x6CDAC5,"Changes the dispersion-bias sign and shot-option bits 0x4/0x8 in the CPU generator.",GAME FUN_00584160 (0x584160); FUN_005882E0 (0x5882E0):803,Confirmed code; role Inferred
+Auto/demo setup,0x51BC92 == 3,"Random player count/characters/course/settings; AI power/aim perturbations.",GAME FUN_00559400 (0x559400); FUN_005882E0,Confirmed code; role Inferred
+Demo flag,0x6CD960 != 0,"Skips target-window update in CPU shot generation.",GAME FUN_00560C70 (0x560C70); FUN_005882E0,Confirmed code
+Tournament stage context,0x51BE9C 0..9,"Stage table SYSTEM 0x364E7C; FUN_005787D0 adds the featured character and course/field. No stage-indexed search-depth or profile table was found; the same CPU generator is used.",OFFMN FUN_005787D0 / FUN_00598EF0; SYSTEM 0x364E7C,Confirmed stage context; no per-stage AI Confirmed negative
+Caddie advice,no confirmed routine,"No caddie-indexed decision routine was found in GAME. 0x6BF5D0 is a trajectory shot-type allowlist. Caddie text/voice exists, but club/aim advice is not proven.",GAME 0x6BF5D0 / 0x6CD7F0 negative; 04-caddies inventory,Unresolved: behavior may be UI/voice-only

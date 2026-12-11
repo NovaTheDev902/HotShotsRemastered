@@ -10,7 +10,16 @@
 #include <fstream>
 #include <iostream>
 #include <memory>
+#include <sstream>
 #include <stdexcept>
+#include <string>
+
+std::string hexText(uint64_t value)
+{
+    std::ostringstream text;
+    text << std::hex << value;
+    return text.str();
+}
 
 template <typename T>
 void readCapture(const std::filesystem::path &file, T &value)
@@ -22,9 +31,9 @@ void readCapture(const std::filesystem::path &file, T &value)
 
 int main(int argc, char **argv)
 {
-    if (argc != 3)
+    if (argc != 3 && argc != 4)
     {
-        std::cerr << "Usage: hotshots_vu_replay <capture-prefix> <iterations>\n";
+        std::cerr << "Usage: hotshots_vu_replay <capture-prefix> <iterations> [golden-file]\n";
         return 2;
     }
     try
@@ -100,6 +109,47 @@ int main(int argc, char **argv)
         std::cout << "iterations=" << iterations << " elapsed_ms=" << elapsed.count()
                   << " cycles=" << cycles << " end_pc=" << pc << " packet_bytes=" << packetBytes
                   << " digest=" << std::hex << digest << '\n';
+
+        if (const std::filesystem::path goldenPath = argc == 4 ? argv[3] : ""; !goldenPath.empty())
+        {
+            std::ifstream golden(goldenPath);
+            if (!golden)
+                throw std::runtime_error("Cannot open golden file: " + goldenPath.string());
+            const std::string captureName = std::filesystem::path(prefix).filename().string();
+            bool found = false;
+            uint64_t expected = 0;
+            std::string line;
+            while (std::getline(golden, line))
+            {
+                const auto comment = line.find('#');
+                if (comment != std::string::npos)
+                    line.erase(comment);
+                std::istringstream fields(line);
+                std::string name;
+                std::string digestText;
+                unsigned expectedIterations = 0;
+                if (!(fields >> name >> expectedIterations >> digestText))
+                    continue;
+                if (name != captureName)
+                    continue;
+                if (expectedIterations != iterations)
+                    throw std::runtime_error("Golden entry for " + captureName + " expects " +
+                                             std::to_string(expectedIterations) + " iterations, got " +
+                                             std::to_string(iterations));
+                const auto parsed = std::from_chars(digestText.data(), digestText.data() + digestText.size(),
+                                                    expected, 16);
+                if (parsed.ec != std::errc{} || parsed.ptr != digestText.data() + digestText.size())
+                    throw std::runtime_error("Invalid golden digest for " + captureName + ": " + digestText);
+                found = true;
+                break;
+            }
+            if (!found)
+                throw std::runtime_error("No golden entry for capture: " + captureName);
+            if (digest != expected)
+                throw std::runtime_error("Golden digest mismatch for " + captureName + ": expected 0x" +
+                                         hexText(expected) + ", got 0x" + hexText(digest));
+            std::cout << "golden=ok capture=" << captureName << " digest=0x" << std::hex << expected << '\n';
+        }
     }
     catch (const std::exception &error)
     {

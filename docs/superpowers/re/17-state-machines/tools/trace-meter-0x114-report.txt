@@ -1,0 +1,223 @@
+=== GAP-STATE-01: stores that can write object offset +0x114 ===
+
+images scanned: 8  store instructions decoded: 181970  unresolved-base stores: 80415  folded addiu chains: 11909  static-base stores: 8067  frame stores skipped: 81087
+
+--- ARG-OBJ (1) ---
+GAME          0x0064D7B8 sh $v1, 0x114($a0)                 root=a0                 off=0x114 size=2 value=? in ?
+
+--- OBJ (63) ---
+SYSTEM        0x0023D928 swc1 $f14, 0x114($a0)              root=a0                 off=0x114 size=4 value=? in FUN_0023d920
+SYSTEM        0x00285A58 sh $a1, 0x114($v1)                 root=v1                 off=0x114 size=2 value=0xFFFFFFFF in ?
+SYSTEM        0x002A13E4 swc1 $f0, 0x114($a0)               root=a0                 off=0x114 size=4 value=? in FUN_002a13a0
+SYSTEM        0x002B3D30 sw $zero, 0x114($s0)               root=s0                 off=0x114 size=4 value=? in FUN_002b3c70
+SYSTEM        0x002B4508 sw $a1, 0x114($a0)                 root=a0                 off=0x114 size=4 value=? in FUN_002b44d0
+SYSTEM        0x002B64BC sw $zero, 0x114($s3)               root=s3                 off=0x114 size=4 value=? in FUN_002b6440
+SYSTEM        0x002CC958 sd $t1, 0x110($s0)                 root=s0                 off=0x110 size=8 value=? in FUN_002cc670
+SYSTEM        0x002CF2A0 sd $v1, 0x110($s1)                 root=s1                 off=0x110 size=8 value=? in FUN_002cf020
+SYSTEM        0x002D0D08 sd $v1, 0x110($s1)                 root=s1                 off=0x110 size=8 value=? in FUN_002d0a00
+SYSTEM        0x002DEFCC swc1 $f0, 0x114($s0)               root=s0                 off=0x114 size=4 value=? in FUN_002ded60
+SYSTEM        0x002EA204 swc1 $f0, 0x114($s6)               root=s6                 off=0x114 size=4 value=? in FUN_002e9cd0
+SYSTEM        0x002F5BA4 swc1 $f1, 0x114($s1)               root=s1                 off=0x114 size=4 value=? in FUN_002f4730
+SYSTEM        0x002F60FC swc1 $f1, 0x114($s1)               root=s1                 off=0x114 size=4 value=? in FUN_002f4730
+MENU          0x0053E38C sw $v1, 0x114($v0)                 root=v0                 off=0x114 size=4 value=0xF in FUN_0053d930
+MENU          0x0053F59C sw $v1, 0x114($v0)                 root=v0                 off=0x114 size=4 value=0xF in FUN_0053d930
+MENU          0x0054592C swc1 $f5, 0x114($a0)               root=a0                 off=0x114 size=4 value=? in FUN_005458f0
+GAME          0x00553820 swc1 $f0, 0x114($s1)               root=s1                 off=0x114 size=4 value=? in FUN_00553350
+GAME          0x0059E130 sh $v1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059df20
+GAME          0x0059E1EC sh $v1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059df20
+GAME          0x0059FF58 sh $v1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005A0018 sh $v1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005A0248 sh $s1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005A030C sh $v1, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005A039C sh $s4, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005A0460 sh $v0, 0x114($s0)                 root=s0                 off=0x114 size=2 value=? in FUN_0059fe10
+GAME          0x005DEAB4 sw $zero, 0x114($s4)               root=s4                 off=0x114 size=4 value=? in FUN_005de480
+GAME          0x005DF2D4 sw $v0, 0x114($s5)                 root=s5                 off=0x114 size=4 value=? in FUN_005ded20
+GAME          0x005E0C14 sw $v1, 0x114($s2)                 root=s2                 off=0x114 size=4 value=? in FUN_005e0bd0
+GAME          0x005FF68C swc1 $f0, 0x114($s1)               root=s1                 off=0x114 size=4 value=? in FUN_005fe9d0
+GAME          0x00600A10 sw $v0, 0x114($s5)                 root=s5                 off=0x114 size=4 value=0xFFFFFFFF in FUN_00600940
+GAME          0x00645708 swc1 $f0, 0x114($v1)               root=v1                 off=0x114 size=4 value=? in FUN_00645480
+GAME          0x00645C20 swc1 $f0, 0x114($v1)               root=v1                 off=0x114 size=4 value=? in FUN_00645480
+GAME          0x00646198 swc1 $f0, 0x114($v0)               root=v0                 off=0x114 size=4 value=? in FUN_00645480
+MOVIE         0x00540B18 sw $t0, 0x114($s2)                 root=s2                 off=0x114 size=4 value=? in FUN_005409e8
+MOVIE         0x00541DD4 sw $zero, 0x114($s2)               root=s2                 off=0x114 size=4 value=? in FUN_00541c98
+OFFMN         0x0055FD40 sw $v0, 0x114($s3)                 root=s3                 off=0x114 size=4 value=? in ?
+OFFMN         0x00560140 sw $zero, 0x114($s3)               root=s3                 off=0x114 size=4 value=? in FUN_005600d0
+OFFMN         0x00576F38 sw $v1, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_00576cd0
+OFFMN         0x00576F50 sw $v1, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_00576cd0
+OFFMN         0x00577018 sw $v0, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_00576fa0
+OFFMN         0x0058CBF0 sw $v0, 0x114($s0)                 root=s0                 off=0x114 size=4 value=0xF in FUN_0058c640
+ONMN          0x0055FF08 sb $zero, 0x114($s3)               root=s3                 off=0x114 size=1 value=? in FUN_0055fde0
+ONMN          0x005604A0 sb $zero, 0x114($s0)               root=s0                 off=0x114 size=1 value=? in FUN_00560310
+ONMN          0x005604F8 sb $v0, 0x114($s0)                 root=s0                 off=0x114 size=1 value=0x1 in FUN_00560310
+ONMN          0x0056052C sb $zero, 0x114($s0)               root=s0                 off=0x114 size=1 value=? in FUN_00560310
+ONMN          0x00560610 sb $v0, 0x114($s0)                 root=s0                 off=0x114 size=1 value=0x1 in FUN_00560310
+ONMN          0x00560678 sb $zero, 0x114($s0)               root=s0                 off=0x114 size=1 value=? in FUN_00560310
+ONMN          0x005712F4 sw $v0, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_00571100
+ONMN          0x0057154C sw $zero, 0x114($s0)               root=s0                 off=0x114 size=4 value=? in FUN_00571500
+ONMN          0x0057BBB4 sw $v1, 0x114($v0)                 root=v0                 off=0x114 size=4 value=0x43600000 in FUN_0057b7a0
+ONMN          0x005D60E4 sw $s1, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_005d6060
+ONMN          0x005D6C7C sw $s1, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_005d6bd0
+ONMN          0x005D7ECC sw $zero, 0x114($v1)               root=v1                 off=0x114 size=4 value=? in FUN_005d7df8
+ONMN          0x005D8BA4 sw $v1, 0x114($a0)                 root=a0                 off=0x114 size=4 value=? in FUN_005d8b68
+ONMN          0x005D8C08 sw $zero, 0x114($a0)               root=a0                 off=0x114 size=4 value=? in FUN_005d8ba8
+ONMN          0x005D93B4 sw $v0, 0x114($s0)                 root=s0                 off=0x114 size=4 value=? in FUN_005d9200
+ONMN          0x005D99DC sw $v0, 0x114($t0)                 root=t0                 off=0x114 size=4 value=? in FUN_005d98d8
+ONMN          0x005D9B94 sw $v0, 0x114($t0)                 root=t0                 off=0x114 size=4 value=? in FUN_005d9a18
+ONMN          0x005DA19C sw $v1, 0x114($s0)                 root=s0                 off=0x114 size=4 value=0x4000 in FUN_005d9f20
+NTGUI2.ELF    0x00134C4C sw $v0, 0x114($s2)                 root=s2                 off=0x114 size=4 value=? in ?
+NTGUI2.ELF    0x00134CDC sw $v0, 0x114($s2)                 root=s2                 off=0x114 size=4 value=? in ?
+NTGUI2.ELF    0x00198B6C sd $t0, 0x110($t9)                 root=t9                 off=0x110 size=8 value=? in ?
+NTGUI2.ELF    0x001B00DC swc1 $f2, 0x114($t2)               root=t2                 off=0x114 size=4 value=? in ?
+
+--- STATIC (3) ---
+SYSTEM        0x00291184 sd $t8, 0x110($s4)                 root=static 0x00506AB0  off=0x110 size=8 value=? abs=0x00506BC0 in FUN_00290450
+GAME          0x0065D3C8 swc1 $f1, 0x114($s1)               root=static 0x006D0F50  off=0x114 size=4 value=? abs=0x006D1064 in FUN_0065cdf0
+OFFMN         0x005B47B4 sb $zero, 0x114($a1)               root=static 0x005124E0  off=0x114 size=1 value=? abs=0x005125F4 in FUN_005b45e0
+
+--- FRAME (57) ---
+SYSTEM        0x0024F004 swc1 $f2, ($t4)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_0024ed30
+SYSTEM        0x00253BB8 swc1 $f1, 8($t7)                   root=sp                 off=0x114 size=4 value=? chain=[disp 0x8] in FUN_00253480
+SYSTEM        0x002A4890 sd $t1, ($t2)                      root=sp                 off=0x110 size=8 value=? chain=[disp 0x0] in FUN_002a4640
+SYSTEM        0x002B91A8 sb $a0, ($v1)                      root=sp                 off=0x114 size=1 value=? chain=[disp 0x0] in FUN_002b8d60
+SYSTEM        0x002B91B4 sb $a0, ($v1)                      root=sp                 off=0x115 size=1 value=? chain=[disp 0x0] in FUN_002b8d60
+SYSTEM        0x002B932C sb $a0, ($v0)                      root=sp                 off=0x114 size=1 value=? chain=[disp 0x0] in FUN_002b8d60
+SYSTEM        0x002B9338 sb $a0, ($v0)                      root=sp                 off=0x115 size=1 value=? chain=[disp 0x0] in FUN_002b8d60
+SYSTEM        0x002D0284 sw $v0, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_002cf510
+SYSTEM        0x002F8B00 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_002f8980
+SYSTEM        0x002F8C6C sw $zero, ($v1)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_002f8980
+SYSTEM        0x002F9014 sw $t3, ($t2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_002f8980
+GAME          0x0054A3BC sw $zero, ($s6)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_0054a260
+GAME          0x0054A3E4 sw $zero, ($s6)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_0054a260
+GAME          0x0059A44C swc1 $f1, ($t7)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00599a80
+GAME          0x005A2DC4 swc1 $f3, ($v1)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a2980
+GAME          0x005A45C8 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a42a0
+GAME          0x005A4710 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a42a0
+GAME          0x005A7054 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a6eb0
+GAME          0x005A70AC sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a6eb0
+GAME          0x005A7144 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a6eb0
+GAME          0x005A7660 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005a6eb0
+GAME          0x005CDE54 sw $v1, ($s4)                      root=sp                 off=0x114 size=4 value=0x7F7FFFFF chain=[disp 0x0] in FUN_005cd5f0
+GAME          0x005D3160 swc1 $f0, ($a2)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005d2f10
+GAME          0x005E781C swc1 $f0, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005e7620
+GAME          0x005EC30C sw $v1, ($a0)                      root=sp                 off=0x114 size=4 value=0x50 chain=[disp 0x0] in FUN_005ebf80
+GAME          0x00601218 sw $a0, ($t1)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00600fe0
+GAME          0x0060785C sw $v1, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00607360
+GAME          0x00619C5C sw $v1, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00619430
+GAME          0x0061B694 sw $v1, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_0061af00
+GAME          0x00623364 sw $v1, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00622d70
+GAME          0x0062706C swc1 $f0, ($s4)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00626940
+GAME          0x00629A28 sw $zero, ($s7)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_006299c0
+GAME          0x00645F2C swc1 $f1, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00645480
+GAME          0x0066BAC8 sw $v1, ($a1)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_0066aa10
+OFFMN         0x005634B0 sw $zero, ($t2)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_00560190
+OFFMN         0x005634B8 sw $a3, ($t2)                      root=sp                 off=0x114 size=4 value=0x8 chain=[disp 0x0] in FUN_00560190
+OFFMN         0x005729C4 sw $v1, ($v0)                      root=sp                 off=0x114 size=4 value=0x8 chain=[disp 0x0] in FUN_00572060
+OFFMN         0x005A472C sd $v0, ($t4)                      root=sp                 off=0x110 size=8 value=? chain=[disp 0x0] in FUN_005a3e30
+OFFMN         0x005AA700 swc1 $f0, ($a0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005aa3e0
+OFFMN         0x005B4C78 sw $v1, ($a3)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in FUN_005b4ab0
+ONMN          0x00566F20 sw $v1, ($v0)                      root=sp                 off=0x114 size=4 value=0x8 chain=[disp 0x0] in FUN_005665c0
+SCUS_974.01   0x00140670 swc1 $f2, ($a1)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x00153130 swc1 $f1, ($s3)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x001575F4 swc1 $f2, ($a1)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x0015B398 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x0015B524 sw $zero, ($v0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x00166790 sw $a0, ($a3)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x0016A238 sw $v1, ($a2)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x0016B6C4 sw $a0, ($a3)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x0016C338 sw $a1, ($t0)                      root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x00193F6C sdl $v0, 0xf($s1)                  root=sp                 off=0x10F size=8 value=? chain=[disp 0xF] in ?
+SCUS_974.01   0x00193F78 sdr $v1, 0x10($s1)                 root=sp                 off=0x110 size=8 value=? chain=[disp 0x10] in ?
+SCUS_974.01   0x001D2408 sw $zero, ($s3)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x001D37F4 swc1 $f14, ($t0)                   root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+SCUS_974.01   0x001D3838 swc1 $f0, ($t0)                    root=sp                 off=0x114 size=4 value=? chain=[disp 0x0] in ?
+NTGUI2.ELF    0x00128FF8 sb $v0, ($t1)                      root=sp                 off=0x114 size=1 value=? chain=[disp 0x0] in ?
+NTGUI2.ELF    0x00129008 sb $v0, ($t1)                      root=sp                 off=0x114 size=1 value=? chain=[disp 0x0] in ?
+
+--- INDEXED, stride reaches 0x114 (6) ---
+GAME          0x00590E4C swc1 $f0, 0x114($s7)               root=v1                 off=0x114 stride=32 first_index=0 size=4 value=? in FUN_00590aa0
+ONMN          0x0056CBB4 sh $v1, 0x10e($a1)                 root=a0                 off=0x10E stride=2 first_index=3 size=2 value=? in FUN_0056cb70
+ONMN          0x0056CBC0 sh $v1, 0x110($a1)                 root=a0                 off=0x110 stride=2 first_index=2 size=2 value=? in FUN_0056cb70
+ONMN          0x0056CBCC sh $v1, 0x112($a1)                 root=a0                 off=0x112 stride=2 first_index=1 size=2 value=? in FUN_0056cb70
+ONMN          0x0056CBD8 sh $v1, 0x114($a1)                 root=a0                 off=0x114 stride=2 first_index=0 size=2 value=? in FUN_0056cb70
+ONMN          0x005BF48C sw $s1, 0x108($v0)                 root=s0                 off=0x108 stride=4 first_index=3 size=4 value=? in FUN_005bf360
+
+=== GAME-overlay shortlist (16-bit writes, non-frame root) ===
+0x0059E130 sh $v1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059df20
+0x0059E1EC sh $v1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059df20
+0x0059FF58 sh $v1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x005A0018 sh $v1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x005A0248 sh $s1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x005A030C sh $v1, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x005A039C sh $s4, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x005A0460 sh $v0, 0x114($s0)             root=s0         off=0x114 value=? in FUN_0059fe10
+0x0064D7B8 sh $v1, 0x114($a0)             root=a0         off=0x114 value=? in ?
+
+=== GAME-overlay shortlist, only roots a0..a3 ===
+0x0064D7B8 sh $v1, 0x114($a0)             root=a0         off=0x114 value=? in ?
+
+=== false negatives ===
+pointer loaded from guest memory (only its own displacement is known); mult/madd-built address; lwl/lwr pairs; 64-bit high-half split; chains split by a branch; memcpy/DMA into the object
+
+=== analyst notes: the +0x114 chain read off the sweep (verified by hand) ===
+The single ARG-OBJ hit is the writer.  GAME 0x0064D7B8 `sh $v1, 0x114($a0)` lies in
+an UNINDEXED function at 0x0064D790 (absent from functions.csv and
+decompile-index.csv), decoded in full as:
+
+  0x0064D790 lw   $a0, 0x44($a0)     ; a0 = *(shot object + 0x44) = the ball object
+  0x0064D794 lw   $v1, ($a1)         ; record + 0x00
+  0x0064D798 sw   $v1, 0x104($a0)
+  0x0064D79C lwc1 $f0, 4($a1)
+  0x0064D7A0 swc1 $f0, 0x108($a0)
+  0x0064D7A4 lwc1 $f0, 8($a1)
+  0x0064D7A8 swc1 $f0, 0x10c($a0)
+  0x0064D7AC lwc1 $f0, 0xc($a1)
+  0x0064D7B0 swc1 $f0, 0x110($a0)
+  0x0064D7B4 lh   $v1, 0x10($a1)
+  0x0064D7B8 sh   $v1, 0x114($a0)     <-- the 16-bit field
+  0x0064D7BC lb   $v1, 0x12($a1)
+  0x0064D7C0 sb   $v1, 0x116($a0)
+  0x0064D7C4 lb   $v1, 0x13($a1)
+  0x0064D7C8 sb   $v1, 0x117($a0)
+  0x0064D7CC lb   $v1, 0x14($a1)
+  0x0064D7D0 sb   $v1, 0x118($a0)
+  0x0064D7D4 lb   $v1, 0x116($a0)
+  0x0064D7D8 sb   $v1, 0x51($a0)
+  0x0064D7DC jr   $ra
+  0x0064D7E0 sb   $v1, 0x50($a0)
+
+So +0x114 is not computed: it is copied verbatim from the 16-bit at source+0x10,
+and the neighbouring +0x104..+0x110 floats and +0x116..+0x118 bytes come from the
+same record.  Class: Confirmed.
+
+Caller chain (Confirmed, from the decompiled trees):
+  GAME FUN_00560C70:820  func_0x002f8680(*(param_1 + 0x44) + 0x7fc)
+  SYSTEM FUN_002f8680    idx = *(s16 *)(0x5124e0-resolved record + 2) - 1; if idx < 15
+                         -> FUN_002f8390(ball + 0x7fc + 0xc + idx * 0x18)
+  SYSTEM FUN_002f8390    func_0x0064d800(shot, rec+0x13); func_0x0064d790(shot, rec);
+                         func_0x0064d7f0(shot, 1)
+  GAME   FUN_0064D790    writes ball + 0x104..+0x118 from rec + 0x00..+0x14
+
+The record address simplifies to ball + 0x808 + idx * 0x18, therefore
+  ball+0x114 = 16-bit at (ball + 0x818 + idx * 0x18)
+and the whole 0x18-byte record array is filled flat by GAME FUN_006665B0 from a
+RAM blob at 0x005000F0:
+  0x00666... (iVar9 = param_1): obj+0x7f0 = 0x5000f0, obj+0x800 = 0x500100,
+  obj+0x808 = 0x500108, obj+0x810 = 0x500110, obj+0x818 = 0x500118, ...
+so for idx 0 the field is the low half of the word at 0x00500118, and by the flat
+0x18 stride (Inferred) idx N takes 0x00500118 + 0x18*N.
+
+0x005000F0..0x005006FC is never written by any decompiled function (only read);
+no extracted segment in 01-iso-extraction/manifest.json maps 0x500000, and no
+overlay load base reaches it, so that blob is a runtime RAM area.  Identifying
+its loader is the only remaining hop and is outside this raw sweep -> Unresolved.
+
+Rival 16-bit writers at object+0x114 on non-argument roots, all still unexplained
+but on different objects: GAME FUN_0059DF20 (0x0059E130/0x0059E1EC) and
+FUN_0059FE10 (0x0059FF58..0x005A0460).  They are s0-rooted, not the shot object.
+
+Method caveat: GAME ZZBIN addresses use guest = overlay base + FILE OFFSET
+(the 0x80-byte header is part of the address space).  Adding 0x80 to a file
+offset instead of subtracting it shifts everything by 32 instructions and makes
+the 0x64D7xx block look like a different function.
+

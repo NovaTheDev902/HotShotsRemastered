@@ -1,0 +1,123 @@
+table,index,entry_addr,text_addr,text,text_len
+characters,0,0x0032BC40,0x003653F8,Phoebe,6
+characters,1,0x0032BC44,0x00365400,Mike,4
+characters,2,0x0032BC48,0x00365408,Emma,4
+characters,3,0x0032BC4C,0x00365410,Sam,3
+characters,4,0x0032BC50,0x00365418,Misaki,6
+characters,5,0x0032BC54,0x00365420,Brad,4
+characters,6,0x0032BC58,0x00365428,Chaos,5
+characters,7,0x0032BC5C,0x00365430,Regis,5
+characters,8,0x0032BC60,0x00365438,Maya,4
+characters,9,0x0032BC64,0x00365440,Falcon,6
+characters,10,0x0032BC68,0x00365448,Renee,5
+characters,11,0x0032BC6C,0x00365450,Z,1
+characters,12,0x0032BC70,0x00365458,Mel,3
+characters,13,0x0032BC74,0x00365460,Allan,5
+characters,14,0x0032BC78,0x00365468,Tiffany,7
+characters,15,0x0032BC7C,0x00365470,Kamala,6
+characters,16,0x0032BC80,0x00365478,Toni,4
+characters,17,0x0032BC84,0x00365480,T-Bone,6
+characters,18,0x0032BC88,0x00365488,Lin,3
+characters,19,0x0032BC8C,0x00365490,Louise,6
+characters,20,0x0032BC90,0x00365498,Zeus,4
+characters,21,0x0032BC94,0x003654A0,Hubert,6
+characters,22,0x0032BC98,0x003654A8,Ratchet,7
+characters,23,0x0032BC9C,0x003654B0,Jak,3
+caddies,0,0x0032BCA0,0x003654B8,Amy,3
+caddies,1,0x0032BCA4,0x003654C0,Bertha,6
+caddies,2,0x0032BCA8,0x003654C8,Kayla,5
+caddies,3,0x0032BCAC,0x003654D0,Greg,4
+caddies,4,0x0032BCB0,0x003654D8,Simon,5
+caddies,5,0x0032BCB4,0x003654E0,Sophie,6
+caddies,6,0x0032BCB8,0x003654E8,Kaz,3
+caddies,7,0x0032BCBC,0x003654F0,Mochi,5
+caddies,8,0x0032BCC0,0x003654F8,Clank,5
+caddies,9,0x0032BCC4,0x00365500,Daxter,6
+password_courses,0,0x0032BCD0,0x00365510,Mt. Sakura C.C.,15
+password_courses,1,0x0032BCD4,0x00365520,Aloha Beach Resort,18
+password_courses,2,0x0032BCD8,0x00365540,Western Valley C.C.,19
+password_courses,3,0x0032BCDC,0x00365560,Bagpipe Classic,15
+password_courses,4,0x0032BCE0,0x00365570,United Forest G.C.,18
+password_courses,5,0x0032BCE4,0x00365590,Northern Fox C.C.,17
+password_courses,6,0x0032BCE8,0x003655A8,Day Dream G.C.,14
+password_courses,7,0x0032BCEC,0x003655C0,Wild Green C.C.,15
+password_courses,8,0x0032BCF0,0x003655D0,Silk Road Classic,17
+password_courses,9,0x0032BCF4,0x003655F0,Blue Lagoon C.C.,16
+password_courses,10,0x0032BCF8,0x00365610,Fujizakura C.C.,15
+password_courses,11,0x0032BCFC,0x00365620,Kawana Hotel G.C.,17
+password_courses,12,0x0032BD00,0x00365640,Samurai Golf Club,17
+clubs,0,0x0032BD10,0x00365658,Standard,8
+clubs,1,0x0032BD14,0x00365668,Beginners,9
+clubs,2,0x0032BD18,0x00365678,Big Air,7
+clubs,3,0x0032BD1C,0x00365680,Pin Hole,8
+clubs,4,0x0032BD20,0x00365690,Turbo Spin,10
+clubs,5,0x0032BD24,0x003656A0,Infinity,8
+clubs,6,0x0032BD28,0x003656B0,100t Hammer,11
+clubs,7,0x0032BD2C,0x003656C0,Everybody's,11
+balls,0,0x0032BD30,0x00365658,Standard,8
+balls,1,0x0032BD34,0x00365668,Beginners,9
+balls,2,0x0032BD38,0x00365678,Big Air,7
+balls,3,0x0032BD3C,0x00365680,Pin Hole,8
+balls,4,0x0032BD40,0x00365690,Turbo Spin,10
+balls,5,0x0032BD44,0x003656A0,Infinity,8
+balls,6,0x0032BD48,0x003656D0,Sidespin,8
+balls,7,0x0032BD4C,0x003656E0,Straight,8
+shop_items,0,0x0032BDC0,0x00365878,Mini-golf 2,11
+shop_items,1,0x0032BDC4,0x00365890,Phoebe's costume,16
+shop_items,2,0x0032BDC8,0x003658A8,Mike's costume,14
+shop_items,3,0x0032BDCC,0x003658B8,Emma's costume,14
+shop_items,4,0x0032BDD0,0x003658C8,Sam's costume,13
+shop_items,5,0x0032BDD4,0x003658E0,Misaki's costume,16
+shop_items,6,0x0032BDD8,0x003658F8,Brad's costume,14
+shop_items,7,0x0032BDDC,0x00365908,Chaos' costume,14
+shop_items,8,0x0032BDE0,0x00365918,Regis' costume,14
+shop_items,9,0x0032BDE4,0x00365928,Maya's costume,14
+shop_items,10,0x0032BDE8,0x00365940,Falcon's costume,16
+shop_items,11,0x0032BDEC,0x00365960,Renee's costume,15
+shop_items,12,0x0032BDF0,0x00365970,Z's costume,11
+shop_items,13,0x0032BDF4,0x00365980,Mel's costume,13
+shop_items,14,0x0032BDF8,0x00365990,Allan's costume,15
+shop_items,15,0x0032BDFC,0x003659A0,Tiffany's costume,17
+shop_items,16,0x0032BE00,0x003659C0,Kamala's costume,16
+shop_items,17,0x0032BE04,0x003659D8,Toni's costume,14
+shop_items,18,0x0032BE08,0x003659F0,T-Bone's costume,16
+shop_items,19,0x0032BE0C,0x00365A08,Lin's costume,13
+shop_items,20,0x0032BE10,0x00365A20,Louise's costume,16
+shop_items,21,0x0032BE14,0x00365A38,Zeus' costume,13
+shop_items,22,0x0032BE18,0x00365A50,Hubert's costume,16
+shop_items,23,0x0032BE1C,0x00365A70,Ratchet's costume,17
+shop_items,24,0x0032BE20,0x00365A88,Jak's costume,13
+shop_items,25,0x0032BE24,0x00365A98,Capsule 01,10
+shop_items,26,0x0032BE28,0x00365AA8,Capsule 02,10
+shop_items,27,0x0032BE2C,0x00365AB8,Capsule 03,10
+shop_items,28,0x0032BE30,0x00365AC8,Capsule 04,10
+shop_items,29,0x0032BE34,0x00365AD8,Capsule 05,10
+shop_items,30,0x0032BE38,0x00365AE8,Capsule 06,10
+shop_items,31,0x0032BE3C,0x00365AF8,Capsule 07,10
+shop_items,32,0x0032BE40,0x00365B08,Capsule 08,10
+shop_items,33,0x0032BE44,0x00365B18,Capsule 09,10
+shop_items,34,0x0032BE48,0x00365B28,Capsule 10,10
+shop_items,35,0x0032BE4C,0x00365B38,Capsule 11,10
+shop_items,36,0x0032BE50,0x00365B50,Wallpaper Set 1,15
+shop_items,37,0x0032BE54,0x00365B60,Wallpaper Set 2,15
+shop_items,38,0x0032BE58,0x00365B70,HSG CD/Music,12
+shop_items,39,0x0032BE5C,0x00365B80,HSG CD/Voice,12
+shop_items,40,0x0032BE60,0x00365B90,HSG Rules,9
+shop_items,41,0x0032BE64,0x00365BA0,Hecklets,8
+shop_items,42,0x0032BE68,0x00365BB0,Voice Changer,13
+shop_items,43,0x0032BE6C,0x00365BC0,Landing Grid,12
+shop_items,44,0x0032BE70,0x00365BD0,Extra Video,11
+shop_items,45,0x0032BE74,0x00365BE0,Replay Cam A,12
+shop_items,46,0x0032BE78,0x00365BF0,Replay Cam B,12
+shop_items,47,0x0032BE7C,0x00365C00,Replay Cam C,12
+shop_items,48,0x0032BE80,0x00365C10,Extra Pose Cam,14
+shop_items,49,0x0032BE84,0x00365C20,Extra Swing Cam,15
+shop_items,50,0x0032BE88,0x00365C30,Hot Tip 1,9
+shop_items,51,0x0032BE8C,0x00365C40,Hot Tip 2,9
+shop_items,52,0x0032BE90,0x00365C50,Hot Tip 3,9
+shop_items,53,0x0032BE94,0x00365C60,Hot Tip 4,9
+shop_items,54,0x0032BE98,0x00365C70,Hot Tip 5,9
+shop_items,55,0x0032BE9C,0x00365C80,Menu Character Phoebe,21
+shop_items,56,0x0032BEA0,0x00365CA0,Menu Character Brad,19
+shop_items,57,0x0032BEA4,0x00365CC0,Menu Character Renee,20
+shop_items,58,0x0032BEA8,0x00365CE0,Pinch-hit Coupon,16

@@ -1,0 +1,293 @@
+binary,kind,address,name,size,source_map,notes
+BOOT,recovered-callback-missing,0x001045F0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x0012B4C0,FUN_0012b4c0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,recovered-callback-missing,0x0012B530,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x0012B610,FUN_0012b610,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,recovered-callback-missing,0x0012BBB0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x0012D3B0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x0012D3C0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x0012D3D0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x0012F7C0,FUN_0012f7c0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x001313F0,FUN_001313f0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,recovered-callback-missing,0x00135660,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x00135A10,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x00135A40,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x001378E0,FUN_001378e0,44,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x001391C0,FUN_001391c0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x0013AE00,FUN_0013ae00,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x0013CFB0,FUN_0013cfb0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x0013E400,FUN_0013e400,44,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x00143D40,FUN_00143d40,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,recovered-callback-missing,0x00144DA0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,recovered-callback-missing,0x00144E10,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x0014A8C0,FUN_0014a8c0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x0014C2B0,FUN_0014c2b0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x0014E1D0,FUN_0014e1d0,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x00150110,FUN_00150110,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,symbol-map-only,0x00151A00,FUN_00151a00,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+BOOT,recovered-callback-missing,0x0015DA20,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+BOOT,symbol-map-only,0x0015E770,FUN_0015e770,8,Full Disassembly/02-boot-SCUS_974.01/functions.csv,symbol map has this function; decompile-index does not
+GAME,decompile-only,0x0053CD80,entry,8,Full Disassembly/04-overlays/GAME/decompile-index.csv,decompile-index has this function; symbol map does not
+GAME,symbol-map-only,0x0053DEB0,game_FUN_0053deb0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-decompiled,0x00540E20,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,symbol-map-only,0x00544EF0,game_FUN_00544ef0,12,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00546C30,game_FUN_00546c30,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00547180,game_FUN_00547180,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00547EF0,game_FUN_00547ef0,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00547FC0,game_FUN_00547fc0,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00548090,game_FUN_00548090,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005491A0,game_FUN_005491a0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005491B0,game_FUN_005491b0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00549440,game_FUN_00549440,68,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00557020,game_FUN_00557020,44,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0055F140,game_FUN_0055f140,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x0056C030,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x0056C050,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x0056C290,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x0056C2F0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x0056C3A0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x0056C410,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x0056E4E0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x0056E500,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,symbol-map-only,0x0056FDB0,game_FUN_0056fdb0,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00574270,game_FUN_00574270,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00574370,game_FUN_00574370,12,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00577740,game_FUN_00577740,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-decompiled,0x00593090,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x005930F0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,symbol-map-only,0x00593100,game_FUN_00593100,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00593110,game_FUN_00593110,48,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00593140,game_FUN_00593140,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005978F0,game_FUN_005978f0,128,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00597970,game_FUN_00597970,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00597A80,game_FUN_00597a80,384,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0059AA80,game_FUN_0059aa80,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0059AB00,game_FUN_0059ab00,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x0059AD00,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x0059AD10,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,symbol-map-only,0x005A2710,game_FUN_005a2710,228,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005A90D0,game_FUN_005a90d0,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AB0C0,game_FUN_005ab0c0,12,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005ABAB0,game_FUN_005abab0,108,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005ABB20,game_FUN_005abb20,424,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AD8A0,game_FUN_005ad8a0,360,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005ADF40,game_FUN_005adf40,360,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AE0C0,game_FUN_005ae0c0,44,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AE0F0,game_FUN_005ae0f0,160,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AF120,game_FUN_005af120,212,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AFD50,game_FUN_005afd50,376,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005AFF60,game_FUN_005aff60,44,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B18A0,game_FUN_005b18a0,92,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B4E90,game_FUN_005b4e90,68,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B6B60,game_FUN_005b6b60,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B7300,game_FUN_005b7300,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B78E0,game_FUN_005b78e0,320,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B7A30,game_FUN_005b7a30,184,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B8470,game_FUN_005b8470,52,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B9060,game_FUN_005b9060,416,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005B9DF0,game_FUN_005b9df0,92,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BA090,game_FUN_005ba090,100,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BA100,game_FUN_005ba100,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BA840,game_FUN_005ba840,80,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BAF90,game_FUN_005baf90,64,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BC470,game_FUN_005bc470,124,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BEDB0,game_FUN_005bedb0,40,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BEDF0,game_FUN_005bedf0,128,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BF580,game_FUN_005bf580,240,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005BF680,game_FUN_005bf680,128,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C04B0,game_FUN_005c04b0,40,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C04F0,game_FUN_005c04f0,128,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C1850,game_FUN_005c1850,36,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C6DF0,game_FUN_005c6df0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C8360,game_FUN_005c8360,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005C8400,game_FUN_005c8400,96,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005CE6F0,game_FUN_005ce6f0,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005CE700,game_FUN_005ce700,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005CE710,game_FUN_005ce710,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x005CE720,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x005CE740,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,symbol-map-only,0x005DD000,game_FUN_005dd000,36,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005E8BD0,game_FUN_005e8bd0,20,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005E8EA0,game_FUN_005e8ea0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005E9790,game_FUN_005e9790,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005E9EE0,game_FUN_005e9ee0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x005EF5D0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x005EF880,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x005F0070,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x005F0080,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,symbol-map-only,0x005F9470,game_FUN_005f9470,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x005F9C10,game_FUN_005f9c10,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x005FC730,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x005FC750,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,symbol-map-only,0x006026C0,game_FUN_006026c0,56,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-decompiled,0x00602870,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x006028F0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x00602930,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,symbol-map-only,0x006039A0,game_FUN_006039a0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006039B0,game_FUN_006039b0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006039C0,game_FUN_006039c0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-missing,0x006042A0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-decompiled,0x006042B0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,symbol-map-only,0x00606AC0,game_FUN_00606ac0,56,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006079B0,game_FUN_006079b0,112,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0060C510,game_FUN_0060c510,28,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00610750,game_FUN_00610750,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00611730,game_FUN_00611730,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00612930,game_FUN_00612930,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00612AC0,game_FUN_00612ac0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00612CF0,game_FUN_00612cf0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00613C10,game_FUN_00613c10,104,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00617E90,game_FUN_00617e90,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00618B60,game_FUN_00618b60,64,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006193D0,game_FUN_006193d0,96,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061ABA0,game_FUN_0061aba0,196,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061AEF0,game_FUN_0061aef0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061BC60,game_FUN_0061bc60,28,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061CEF0,game_FUN_0061cef0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061D870,game_FUN_0061d870,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061E270,game_FUN_0061e270,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0061ECE0,game_FUN_0061ece0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00620230,game_FUN_00620230,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006202C0,game_FUN_006202c0,60,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00620300,game_FUN_00620300,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00620340,game_FUN_00620340,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00620FA0,game_FUN_00620fa0,56,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00621700,game_FUN_00621700,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006223A0,game_FUN_006223a0,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00622D40,game_FUN_00622d40,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00622D50,game_FUN_00622d50,24,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006244A0,game_FUN_006244a0,36,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006251D0,game_FUN_006251d0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00626930,game_FUN_00626930,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00628420,game_FUN_00628420,144,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006381B0,game_FUN_006381b0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AAF0,game_FUN_0063aaf0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AB00,game_FUN_0063ab00,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AB10,game_FUN_0063ab10,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AB20,game_FUN_0063ab20,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AB90,game_FUN_0063ab90,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AC60,game_FUN_0063ac60,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063ACD0,game_FUN_0063acd0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AD40,game_FUN_0063ad40,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063ADB0,game_FUN_0063adb0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AE20,game_FUN_0063ae20,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AE90,game_FUN_0063ae90,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AF00,game_FUN_0063af00,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063AF40,game_FUN_0063af40,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0063FB30,game_FUN_0063fb30,96,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00641A90,game_FUN_00641a90,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00641AA0,game_FUN_00641aa0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0064D5C0,game_FUN_0064d5c0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0064D5D0,game_FUN_0064d5d0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0064E1C0,game_FUN_0064e1c0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0064EA30,game_FUN_0064ea30,16,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0065DC90,game_FUN_0065dc90,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-decompiled,0x0065E4B0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x0065E510,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,recovered-callback-missing,0x0065E5C0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,symbol-map-only,0x006772D0,game_FUN_006772d0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006772E0,game_FUN_006772e0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006772F0,game_FUN_006772f0,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x00677500,game_FUN_00677500,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x0067B020,game_FUN_0067b020,8,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006816F0,game_FUN_006816f0,76,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,symbol-map-only,0x006817C0,game_FUN_006817c0,284,Full Disassembly/05-symbols-labels/game-functions.csv,symbol map has this function; decompile-index does not
+GAME,recovered-callback-decompiled,0x00686F80,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+GAME,recovered-callback-missing,0x006CBB80,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+GAME,decompile-only,0x006CBC10,FUN_006cbc10,408,Full Disassembly/04-overlays/GAME/decompile-index.csv,decompile-index has this function; symbol map does not
+GAME,decompile-only,0x006CBE90,FUN_006cbe90,136,Full Disassembly/04-overlays/GAME/decompile-index.csv,decompile-index has this function; symbol map does not
+GAME,decompile-only,0x006CC090,FUN_006cc090,84,Full Disassembly/04-overlays/GAME/decompile-index.csv,decompile-index has this function; symbol map does not
+GAME,decompile-only,0x006CC0F0,FUN_006cc0f0,1220,Full Disassembly/04-overlays/GAME/decompile-index.csv,decompile-index has this function; symbol map does not
+MENU,decompile-only,0x0053CD80,entry,8,Full Disassembly/04-overlays/MENU/decompile-index.csv,decompile-index has this function; symbol map does not
+MENU,symbol-map-only,0x0053CE00,menu_entry,220,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,symbol-map-only,0x0053F740,menu_FUN_0053f740,8,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,symbol-map-only,0x0053F750,menu_FUN_0053f750,8,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,recovered-callback-missing,0x005401B0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+MENU,symbol-map-only,0x00546850,menu_FUN_00546850,176,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,symbol-map-only,0x00546900,menu_FUN_00546900,596,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,recovered-callback-missing,0x0054A050,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+MENU,symbol-map-only,0x00552DC0,menu_FUN_00552dc0,304,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,symbol-map-only,0x00552EF0,menu_FUN_00552ef0,20,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,symbol-map-only,0x00552F04,menu_FUN_00552f04,480,Full Disassembly/05-symbols-labels/menu-functions.csv,symbol map has this function; decompile-index does not
+MENU,decompile-only,0x0055EF40,FUN_0055ef40,624,Full Disassembly/04-overlays/MENU/decompile-index.csv,decompile-index has this function; symbol map does not
+MENU,decompile-only,0x0055F1B0,FUN_0055f1b0,444,Full Disassembly/04-overlays/MENU/decompile-index.csv,decompile-index has this function; symbol map does not
+MOVIE,decompile-only,0x0053CD80,entry,4,Full Disassembly/04-overlays/MOVIE/decompile-index.csv,decompile-index has this function; symbol map does not
+MOVIE,symbol-map-only,0x00546850,movie_FUN_00546850,28,Full Disassembly/05-symbols-labels/movie-functions.csv,symbol map has this function; decompile-index does not
+MOVIE,symbol-map-only,0x00546900,movie_FUN_00546900,368,Full Disassembly/05-symbols-labels/movie-functions.csv,symbol map has this function; decompile-index does not
+NTGUI,decompile-only,0x001036F8,sceDmaSendI,104,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,decompile-index has this function; symbol map does not
+NTGUI,decompile-only,0x0014E030,FUN_0014e030,60,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,decompile-index has this function; symbol map does not
+NTGUI,decompile-only,0x00172480,FUN_00172480,76,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,decompile-index has this function; symbol map does not
+NTGUI,decompile-only,0x0017A900,FUN_0017a900,300,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,decompile-index has this function; symbol map does not
+NTGUI,decompile-only,0x0017B0B8,FUN_0017b0b8,300,Full Disassembly/03-gui-NTGUI2.ELF/decompile-index.csv,decompile-index has this function; symbol map does not
+OFFMN,decompile-only,0x0055FB80,entry,8,Full Disassembly/04-overlays/OFFMN/decompile-index.csv,decompile-index has this function; symbol map does not
+OFFMN,symbol-map-only,0x0055FC00,offmn_entry,1220,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x0056A8B0,offmn_FUN_0056a8b0,12,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,recovered-callback-missing,0x0056C980,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,recovered-callback-missing,0x0056C990,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,recovered-callback-missing,0x0056C9A0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,recovered-callback-missing,0x0056C9B0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,symbol-map-only,0x00575300,offmn_FUN_00575300,2172,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x0057B010,offmn_FUN_0057b010,392,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x0057D560,offmn_FUN_0057d560,2912,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x00587CB0,offmn_FUN_00587cb0,80,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x00587D00,offmn_FUN_00587d00,48,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x00587D30,offmn_FUN_00587d30,192,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x005909F0,offmn_FUN_005909f0,1100,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x005978F0,offmn_caseD_3,24,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x00597970,offmn_FUN_00597970,124,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x00597A80,offmn_FUN_00597a80,352,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,recovered-callback-missing,0x0059BBA0,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,symbol-map-only,0x0059D5F0,offmn_FUN_0059d5f0,16,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,symbol-map-only,0x0059D600,offmn_FUN_0059d600,28,Full Disassembly/05-symbols-labels/offmn-functions.csv,symbol map has this function; decompile-index does not
+OFFMN,recovered-callback-missing,0x005A1190,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+OFFMN,decompile-only,0x005C1590,FUN_005c1590,704,Full Disassembly/04-overlays/OFFMN/decompile-index.csv,decompile-index has this function; symbol map does not
+OFFMN,decompile-only,0x005C1850,FUN_005c1850,112,Full Disassembly/04-overlays/OFFMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,decompile-only,0x0055FB80,entry,8,Full Disassembly/04-overlays/ONMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,symbol-map-only,0x0055FC00,onmn_entry,472,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0056A8B0,onmn_FUN_0056a8b0,2744,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00575300,onmn_FUN_00575300,800,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0057B010,onmn_FUN_0057b010,124,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0057D560,onmn_FUN_0057d560,128,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00587CB0,onmn_FUN_00587cb0,80,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00587D00,onmn_FUN_00587d00,48,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00587D30,onmn_FUN_00587d30,612,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005909F0,onmn_FUN_005909f0,304,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0059D5F0,onmn_FUN_0059d5f0,16,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0059D600,onmn_FUN_0059d600,224,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0059D6E0,onmn_FUN_0059d6e0,372,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005A36B8,onmn_FUN_005a36b8,8,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,decompile-only,0x005B4030,FUN_005b4030,656,Full Disassembly/04-overlays/ONMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,symbol-map-only,0x005E0160,onmn_FUN_005e0160,84,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005E3B40,onmn_FUN_005e3b40,320,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005E3C80,onmn_FUN_005e3c80,232,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005E7620,onmn_FUN_005e7620,1236,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x005E7BB0,onmn_FUN_005e7bb0,52,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,decompile-only,0x005F34E0,FUN_005f34e0,40,Full Disassembly/04-overlays/ONMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,decompile-only,0x005F3508,FUN_005f3508,36,Full Disassembly/04-overlays/ONMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,symbol-map-only,0x00603C60,onmn_FUN_00603c60,224,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00604FE8,onmn_FUN_00604fe8,52,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00606528,onmn_FUN_00606528,20,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00607778,onmn_FUN_00607778,128,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,decompile-only,0x006077B0,FUN_006077b0,72,Full Disassembly/04-overlays/ONMN/decompile-index.csv,decompile-index has this function; symbol map does not
+ONMN,symbol-map-only,0x00607C28,onmn_FUN_00607c28,44,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x00609CC8,onmn_FUN_00609cc8,112,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+ONMN,symbol-map-only,0x0060AA08,onmn_FUN_0060aa08,48,Full Disassembly/05-symbols-labels/onmn-functions.csv,symbol map has this function; decompile-index does not
+SYSTEM,symbol-map-only,0x0022E400,system_FUN_0022e400,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x0022E410,system_FUN_0022e410,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,recovered-callback-missing,0x00231E90,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+SYSTEM,recovered-callback-missing,0x00231EB8,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+SYSTEM,recovered-callback-missing,0x00231F10,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is absent from decompile-index and symbol map; needs a decompile/stage entry
+SYSTEM,symbol-map-only,0x002322F0,system_FUN_002322f0,380,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,recovered-callback-decompiled,0x0026D990,recovered entry point,,native/BUILD.md; tools/stage_recompiled.py,recovery address is present in decompile-index; verify its staged entry point
+SYSTEM,symbol-map-only,0x0027F260,system_FUN_0027f260,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x0027F6A0,system_FUN_0027f6a0,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x00280050,system_FUN_00280050,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x00281680,system_FUN_00281680,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x00283C90,system_FUN_00283c90,12,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x002844C0,system_FUN_002844c0,12,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x00284D50,system_FUN_00284d50,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x002859E0,system_FUN_002859e0,12,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x0028D860,system_FUN_0028d860,8,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x0029E820,system_FUN_0029e820,24,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x002AA1D0,system_FUN_002aa1d0,52,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"
+SYSTEM,symbol-map-only,0x002B4C40,system_FUN_002b4c40,176,Full Disassembly/05-symbols-labels/system-functions.csv,"symbol map has this function; decompile-index does not (curated map, not exhaustive)"

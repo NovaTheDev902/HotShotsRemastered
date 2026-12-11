@@ -100,6 +100,16 @@ namespace hotshots_dx11
             return enabled;
         }
 
+        bool nvidiaSmoothMotionEnabled()
+        {
+            static const bool enabled = []
+            {
+                const char *value = std::getenv("HOTSHOTS_NVIDIA_SMOOTH_MOTION");
+                return value && std::strcmp(value, "1") == 0;
+            }();
+            return enabled;
+        }
+
         void enqueue(Command &&command)
         {
             std::unique_lock<std::mutex> lock(session.mutex);
@@ -175,6 +185,9 @@ namespace hotshots_dx11
             session.desiredHeight.store(height, std::memory_order_release);
             std::fprintf(stderr, "[hotshots:dx11] live GS owner thread initialized (API v%u)\n",
                          PCSX2GS_API_VERSION);
+            if (nvidiaSmoothMotionEnabled())
+                std::fprintf(stderr,
+                             "[hotshots:dx11] NVIDIA Smooth Motion path requested: presenting guest fields only; enable the per-program driver setting to generate intermediate frames\n");
         }
 
         void applyResize()
@@ -542,7 +555,7 @@ namespace hotshots_dx11
 
     void requestPresent()
     {
-        if (!session.started || !onlyEnabled())
+        if (!session.started || !onlyEnabled() || nvidiaSmoothMotionEnabled())
             return;
         {
             std::lock_guard<std::mutex> lock(session.mutex);

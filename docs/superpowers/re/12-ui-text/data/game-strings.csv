@@ -1,0 +1,332 @@
+block,addr,text
+debug_menu,0x006BF9C8,SPRING
+debug_menu,0x006BF9D0,SUMMER
+debug_menu,0x006BF9D8,AUTUMN
+debug_menu,0x006BF9E0,WINTER
+debug_menu,0x006BFA00,FRONT
+debug_menu,0x006BFA08,BACK
+debug_menu,0x006BFA20,COURSE : %d
+debug_menu,0x006BFA30,HOLE   : %d
+debug_menu,0x006BFA40,SEASON : %s
+debug_menu,0x006BFA50,TEE    : %s
+debug_menu,0x006BFA60,MIRROR : %s
+debug_menu,0x006BFA78,OFF
+debug_menu,0x006BFA80,PLAY
+debug_menu,0x006BFA88,MENU
+debug_menu,0x006BFA90,\EY
+debug_menu,0x006BFAA4,LNY
+debug_menu,0x006BFAA8,pOY
+debug_menu,0x006BFAAC,pWY
+debug_menu,0x006BFAB0,pWY
+debug_menu,0x006BFAB4,pWY
+debug_menu,0x006BFAC0,pWY
+debug_menu,0x006BFAC4,pWY
+debug_menu,0x006BFAC8,pWY
+debug_menu,0x006BFACC,@QY
+debug_menu,0x006BFAD8,pWY
+debug_menu,0x006BFADC,pWY
+debug_menu,0x006BFAE0,\SY
+debug_menu,0x006BFAE8,",TY"
+debug_menu,0x006BFAEC,xTY
+debug_menu,0x006BFAF4,8UY
+debug_menu,0x006BFB00,",VY"
+debug_menu,0x006BFB04,xVY
+debug_menu,0x006BFB08,pWY
+debug_menu,0x006BFB0C,pWY
+debug_menu,0x006BFB10,",WY"
+debug_menu,0x006BFB18,SUNNY
+debug_menu,0x006BFB20,CLOUDY
+debug_menu,0x006BFB28,LIGHT RAIN
+debug_menu,0x006BFB38,HEAVY RAIN
+debug_menu,0x006BFB60,standard
+debug_menu,0x006BFB70,beginners
+debug_menu,0x006BFB80,bigair
+debug_menu,0x006BFB88,pinhole
+debug_menu,0x006BFB90,turbospin
+debug_menu,0x006BFBA0,infinity
+debug_menu,0x006BFBB0,100t
+debug_menu,0x006BFBB8,minna
+debug_menu,0x006BFBE0,sidespin
+debug_menu,0x006BFBF0,straight
+debug_menu,0x006BFC20,WIND DIRECTION: %+4d
+debug_menu,0x006BFC40,WIND FORCE    : %d
+debug_menu,0x006BFC60,CUP           : %d
+debug_menu,0x006BFC80,WEATHER       : %s
+debug_menu,0x006BFCA0,CHARACTER     : %2d %s
+debug_menu,0x006BFCC0,CLUB SET      : %2d %s
+debug_menu,0x006BFCE0,BALL          : %2d %s
+debug_menu,0x006BFCF8,RESTART
+debug_menu,0x006BFD08,HOLE_OUT
+debug_menu,0x006BFD30,PC            : %2d %s
+debug_menu,0x006BFD50,PC COLOR      : %2d
+debug_menu,0x006BFD70,CC            : %2d %s
+debug_menu,0x006BFD90,CC COLOR      : %2d
+debug_menu,0x006BFDB0,CC MOTION     : %2d %s
+debug_menu,0x006BFDD0,KC            : %2d %s
+debug_menu,0x006BFDF0,KC COLOR      : %2d
+debug_menu,0x006BFE10,KC MOTION     : %2d %s
+debug_menu,0x006BFE28,CHARA
+debug_menu,0x006BFE30,SOUND
+debug_menu,0x006BFE40,SHOT MENU     : %s
+debug_menu,0x006BFE60,BGM           : %s
+debug_menu,0x006BFE80,TREE          : %s
+debug_menu,0x006BFEA0,SHADOW        : %s
+debug_menu,0x006BFEC0,WATER         : %d
+debug_menu,0x006BFEE0,COLLISION     : %s
+debug_menu,0x006BFF00,WALL          : %s
+debug_menu,0x006BFF20,BEND          : %s
+debug_menu,0x006BFF40,TRAJECTORY    : %s
+debug_menu,0x006BFF60,VTR           : %s %d
+debug_menu,0x006BFF78,LOAD
+debug_menu,0x006BFF80,SAVE
+debug_menu,0x006BFF88,CHECK POWER
+debug_menu,0x006BFF98,CHECK MEMORY
+debug_menu,0x006BFFB0,SYUZAI MODE   : %s
+debug_menu,0x006BFFD0,x`Y
+debug_menu,0x006BFFD4,x`Y
+debug_menu,0x006BFFD8,x`Y
+debug_menu,0x006BFFDC,x`Y
+debug_menu,0x006BFFE0,x`Y
+debug_menu,0x006BFFE4,x`Y
+debug_menu,0x006C0030,NEXT
+debug_menu,0x006C0038,AGAIN
+debug_menu,0x006C0040,HOLE OUT
+debug_menu,0x006C0070,data/sound/se/cp_%02d
+debug_menu,0x006C0090,data/sound/se/co_%02d
+debug_menu,0x006C00A8,PLSE
+debug_menu,0x006C00B0,MESE1
+debug_menu,0x006C00B8,MESE2
+debug_menu,0x006C00C0,SYS2PC
+debug_menu,0x006C00C8,BOOING0
+debug_menu,0x006C00D0,BOOING1
+debug_menu,0x006C00D8,YA_???
+debug_menu,0x006C00E0,CO_???
+debug_menu,0x006C00E8,GALLERY0
+debug_menu,0x006C00F8,GALLERY1
+debug_menu,0x006C0108,GALLERY2
+debug_menu,0x006C0118,GALLERY3
+debug_menu,0x006C0128,JY0
+debug_menu,0x006C0130,JY1
+debug_menu,0x006C0138,JY2
+debug_menu,0x006C0140,JY3
+debug_menu,0x006C0148,JY4
+debug_menu,0x006C0150,JY5
+debug_menu,0x006C0158,JY6
+debug_menu,0x006C0160,SW_01
+debug_menu,0x006C0168,SW_02
+debug_menu,0x006C0170,SW_03
+debug_menu,0x006C0178,SW_04
+debug_menu,0x006C0180,SW_05
+debug_menu,0x006C0188,SW_06
+debug_menu,0x006C0190,SW_07
+debug_menu,0x006C0198,SW_08
+debug_menu,0x006C01A0,SW_09
+debug_menu,0x006C01A8,SW_10
+debug_menu,0x006C01B0,VSVOICE
+debug_menu,0x006C01B8,GUTSVOICE
+debug_menu,0x006C01C8,CADDIE
+debug_menu,0x006C01D0,CUPIN
+debug_menu,0x006C0270,BLOCK  : CUPIN %d
+debug_menu,0x006C0288,BLOCK  : %s
+debug_menu,0x006C02A0,BLOCK  : CRS%02d
+debug_menu,0x006C02B8,BANK   : %3d
+debug_menu,0x006C02C8,NUMBER : %3d
+debug_menu,0x006C02D8,PITCH  : %3d
+debug_menu,0x006C02F0,VSVOICE: %s%02d
+debug_menu,0x006C0324,HtY
+debug_menu,0x006C0330,4uY
+debug_menu,0x006C0338,sw_pc??_w_f
+debug_menu,0x006C0348,sw_pc??_w_h
+debug_menu,0x006C0358,sw_pc??_i_f
+debug_menu,0x006C0368,sw_pc??_i_h
+debug_menu,0x006C0378,sw_pc??_p_f
+debug_menu,0x006C0388,sw_pc??_p_h
+debug_menu,0x006C0398,sw_pc??_w_m
+debug_menu,0x006C03A8,sw_pc??_w_d
+debug_menu,0x006C03B8,tu_pc??_w
+debug_menu,0x006C03C8,ad_pc??_w_f
+debug_menu,0x006C03D8,ad_pc??_i_f
+debug_menu,0x006C03E8,ad_pc??_t00_w
+debug_menu,0x006C03F8,ad_pc??_t01_w
+debug_menu,0x006C0408,ad_pc??_t00_i
+debug_menu,0x006C0418,ad_pc??_t01_i
+debug_menu,0x006C0428,re_pc??_ga
+debug_menu,0x006C0438,re_pc??_os
+debug_menu,0x006C0448,re_pc??_bw
+debug_menu,0x006C0458,re_pc??_lp
+debug_menu,0x006C0468,re_pc??_tp
+debug_menu,0x006C0478,ga_pc??_ea_r00
+debug_menu,0x006C0488,ga_pc??_bi_r00
+debug_menu,0x006C0498,ga_pc??_pa_r00
+debug_menu,0x006C04A8,ga_pc??_bo_r00
+debug_menu,0x006C04B8,ga_pc??_bi_r01
+debug_menu,0x006C04C8,ga_pc??_ea_r01
+debug_menu,0x006C04E0,VOICE    : %3d
+debug_menu,0x006C04F0,REBW     : %3d
+debug_menu,0x006C0500,JY0      : %+3d
+debug_menu,0x006C0520,JY1      : %+3d
+debug_menu,0x006C0540,JY2      : %+3d
+debug_menu,0x006C0560,GUTS CHR : %3d %s
+debug_menu,0x006C0580,CHG GUTS : %3d
+debug_menu,0x006C0590,CAMERA   : %3d
+debug_menu,0x006C05A0,ALL      : %3d %
+score_names,0x006C71C0, %d:%.1fy
+score_names,0x006C71D0, %d: %.1f~
+score_names,0x006C71E0, %d:%.1f~
+score_names,0x006C71F0,Fairway Hit
+score_names,0x006C7200,Par Pace
+score_names,0x006C7210,Under-par Opp
+score_names,0x006C7220,Hit the Pin
+score_names,0x006C7230,Par
+score_names,0x006C7238,Birdie
+score_names,0x006C7240,Eagle
+score_names,0x006C7248,Hole-in-One
+score_names,0x006C7258,Double Eagle
+score_names,0x006C7268,Chip-in
+score_names,0x006C7270,Chip-in
+score_names,0x006C7280,Long Putt
+score_names,0x006C7290,O.B.
+score_names,0x006C7298,Unplayable
+score_names,0x006C72A8,Water Hazard
+score_names,0x006C72B8,Sand Trap
+score_names,0x006C72C8,Water Bounce
+score_names,0x006C72E0,Bounce Failed...
+score_names,0x006C72F8,Hit the Flag
+score_names,0x006C7308,Rising Ball
+score_names,0x006C7318,Homing Ball
+score_names,0x006C7328,Spiral Shot
+score_names,0x006C7338,Spiral Putt
+score_names,0x006C7350,+%d  
+score_names,0x006C7413,F%s
+score_names,0x006C7529,{%dpts.
+hud_candidate,0x006BC2E0,load hole start ----- mallinfo ------------------- %08x %08x
+hud_candidate,0x006BC320,load hole end   ----- mallinfo ------------------- %08x %08x
+hud_candidate,0x006BC380,load ground start ----- mallinfo ------------------- %08x %08x
+hud_candidate,0x006BC3C0,load ground end   ----- mallinfo ------------------- %08x %08x
+hud_candidate,0x006BC5C0,..\database\course%02d\%s
+hud_candidate,0x006BC810,data/ball/ball1.mdl
+hud_candidate,0x006BC830,data/ball/ball2.mdl
+hud_candidate,0x006BC850,data/ball/ball3.mdl
+hud_candidate,0x006BC880,data/ball/ball1.taf
+hud_candidate,0x006BC8A0,data/ball/ball2.taf
+hud_candidate,0x006BC8C0,data/ball/ball3.taf
+hud_candidate,0x006BCC30,----------SendGameSkipShot
+hud_candidate,0x006BCC50,ReceiveGameSkipShot
+hud_candidate,0x006BCC70,----------SendGameReplay
+hud_candidate,0x006BCC90,ReceiveGameReplay
+hud_candidate,0x006BCF00,data/ge/ballshadow.mdl
+hud_candidate,0x006BD310,----------GameSkipShot::Get()
+hud_candidate,0x006BD420,input.Load()
+hud_candidate,0x006BD4F0,clubKind    %d
+hud_candidate,0x006BD730,----------GameReplay::Get()
+hud_candidate,0x006BD860,course_no = 
+hud_candidate,0x006BDAC0,ge/cup/cup%02d%d.xb
+hud_candidate,0x006BDB00,data/ge/cup/crs%d/%s/cup.mdl
+hud_candidate,0x006BDB20,data/ge/cup/crs%d/%s/cupD.mtl
+hud_candidate,0x006BDBB0,ground.cpp
+hud_candidate,0x006BE7A0,pc/pc%02d/club/cl%02d.xb
+hud_candidate,0x006BE7E8,Camera%02d
+hud_candidate,0x006BF690,pc/ball/ball.xb
+hud_candidate,0x006BF840,data/club/type_%02d/%s/cl%02d_t%02d_w.mdl
+hud_candidate,0x006BF870,data/club/type_%02d/%s/cl%02d_t%02d_i.mdl
+hud_candidate,0x006BF8A0,data/club/type_%02d/%s/cl%02d_t%02d_p.mdl
+hud_candidate,0x006BFA20,COURSE : %d
+hud_candidate,0x006BFC20,WIND DIRECTION: %+4d
+hud_candidate,0x006BFC40,WIND FORCE    : %d
+hud_candidate,0x006BFC60,CUP           : %d
+hud_candidate,0x006BFCA0,CHARACTER     : %2d %s
+hud_candidate,0x006BFCC0,CLUB SET      : %2d %s
+hud_candidate,0x006BFCE0,BALL          : %2d %s
+hud_candidate,0x006BFF78,LOAD
+hud_candidate,0x006BFF80,SAVE
+hud_candidate,0x006C01C8,CADDIE
+hud_candidate,0x006C01D0,CUPIN
+hud_candidate,0x006C0270,BLOCK  : CUPIN %d
+hud_candidate,0x006C0590,CAMERA   : %3d
+hud_candidate,0x006C4D20,data/inpane/cond_ground.mdl
+hud_candidate,0x006C4D80,data/inpane/ball_hilight.mdl
+hud_candidate,0x006C5618,FORPAR
+hud_candidate,0x006C5620,EAGLECHANCE
+hud_candidate,0x006C5630,EAGLECHANCEV
+hud_candidate,0x006C5640,EAGLECHANCEG
+hud_candidate,0x006C5650,BIRDIECHANCE
+hud_candidate,0x006C5660,BIRDIECHANCEV
+hud_candidate,0x006C5670,BIRDIECHANCEG
+hud_candidate,0x006C56B8,TEESHOTWIND5
+hud_candidate,0x006C5738,PUTTFORMATCH
+hud_candidate,0x006C5910,BALLAWAYAAA
+hud_candidate,0x006C5A18,PARON
+hud_candidate,0x006C5A20,PARONVS
+hud_candidate,0x006C5A28,PARONVS2
+hud_candidate,0x006C5AD0,PUTTFORMATCHFAIL
+hud_candidate,0x006C5B18,CUPINHAKUSYU
+hud_candidate,0x006C5B48,CUPINBOGEY
+hud_candidate,0x006C5B58,CUPINPTG
+hud_candidate,0x006C5B68,CUPINPTG2
+hud_candidate,0x006C5B78,CHIPNICEEAGLE
+hud_candidate,0x006C5B88,CHIPNICEBIRDIE
+hud_candidate,0x006C5B98,CHIPNICEPAR
+hud_candidate,0x006C5BC8,NICEEAGLE
+hud_candidate,0x006C5BD8,NICEBIRDIE
+hud_candidate,0x006C5BE8,NICEPAR
+hud_candidate,0x006C5BF0,BOGEY
+hud_candidate,0x006C5BF8,DBOGEY
+hud_candidate,0x006C5C00,TBOGEY
+hud_candidate,0x006C63C0,..\database\course%02d/creature/
+hud_candidate,0x006C6540,data/efct/effect_club.bmp
+hud_candidate,0x006C65A0,data/efct/effect_club00.bmp
+hud_candidate,0x006C65C0,data/efct/effect_club00_a.bmp
+hud_candidate,0x006C65E0,data/efct/effect_club02.bmp
+hud_candidate,0x006C66E0,data/efct/effect_club01.bmp
+hud_candidate,0x006C6700,data/efct/effect_club01_a.bmp
+hud_candidate,0x006C68A0,data/efct/ballrolling.bmp
+hud_candidate,0x006C6BE0,data/efct/ground.mdl
+hud_candidate,0x006C7200,Par Pace
+hud_candidate,0x006C7210,Under-par Opp
+hud_candidate,0x006C7230,Par
+hud_candidate,0x006C7238,Birdie
+hud_candidate,0x006C7240,Eagle
+hud_candidate,0x006C7248,Hole-in-One
+hud_candidate,0x006C7258,Double Eagle
+hud_candidate,0x006C7268,Chip-in
+hud_candidate,0x006C7308,Rising Ball
+hud_candidate,0x006C7318,Homing Ball
+hud_candidate,0x006C7640,PAR%d
+hud_candidate,0x006C7770,REPLAY
+hud_candidate,0x006C77C8,Under-Par Opp
+hud_candidate,0x006C7890,Course Experience Up
+hud_candidate,0x006C7E40,data/msg/trainingchip1.tm2
+hud_candidate,0x006C7E60,data/msg/trainingchip2.tm2
+hud_candidate,0x006C9360,./data/editor/camera.mdl
+hud_candidate,0x006C9FB8,ClubKind %s
+hud_candidate,0x006CA460,data\inpane\windarrow.mor
+hud_candidate,0x006CA490,data\inpane\windarrow.uva
+hud_candidate,0x006CA510,data\inpane\windarrow.mdl
+hud_candidate,0x006CA6A0,data\inpane\club\club%02d.tm2
+hud_candidate,0x006CAC10,data/result/cup.MDL
+hud_candidate,0x006CB0C0,Your round quality
+hud_candidate,0x006CB1D8, course.
+hud_candidate,0x006CB210, mirrored course.
+hud_candidate,0x006CB230, back tee course.
+hud_candidate,0x006CB820,data/efct2/cup4/flash.bmp
+hud_candidate,0x006CB840,data/efct2/cup4/flash_a.bmp
+hud_candidate,0x006CB860,data/efct2/cup/flash.bmp
+hud_candidate,0x006CB880,data/efct2/cup/flash_a.bmp
+hud_candidate,0x006CB8A0,data/efct2/cup4/line01.bmp
+hud_candidate,0x006CB8C0,data/efct2/cup4/line01_a.bmp
+hud_candidate,0x006CB8E0,data/efct2/cup/line01.bmp
+hud_candidate,0x006CB900,data/efct2/cup/line01_a.bmp
+hud_candidate,0x006CB920,data/efct2/cup4/en01.tm2
+hud_candidate,0x006CB940,data/efct2/cup/en01.tm2
+hud_candidate,0x006CB970,data/efct2/cup2/post0.tm2
+hud_candidate,0x006CB990,data/efct2/cup2/shock.tm2
+hud_candidate,0x006CB9B0,data/efct2/cup2/wa00.tm2
+hud_candidate,0x006CB9D0,data/efct2/cup2/post1.tm2
+hud_candidate,0x006CB9F0,data/efct2/cup2/en2.tm2
+hud_candidate,0x006CBA10,data/efct2/cup2/en4.tm2
+hud_candidate,0x006CBA30,data/efct2/cup2/smoke2.bmp
+hud_candidate,0x006CBA50,data/efct2/cup2/smoke2a.bmp
+hud_candidate,0x006CBA70,data/efct2/cup2/ball.tm2
+hud_candidate,0x006CBAE0,data/efct2/cup3/kaeru.ani
+hud_candidate,0x006CBB00,data/efct2/cup3/kaeru.mdl
+hud_candidate,0x006CBB20,data/efct2/cup3/kaeru.mtl

@@ -1,0 +1,850 @@
+table,index,entry_addr,text_addr,text,text_len,encoding
+0x555EE0,0,0x00555EE0,0x0055D4A0,Return to title screen without saving?,38,latin-1/ascii
+0x555EE0,1,0x00555EE4,0x0055D4D0,No network adaptor (Ethernet/modem)\n(for PlayStation\x1E2) detected.,68,latin-1/ascii
+0x555EE0,2,0x00555EE8,0x0055D520,No memory card (PS2) found\nin the MEMORY CARD slot 1.,53,latin-1/ascii
+0x555EE0,3,0x00555EEC,0x0055D560,No memory card (PS2) found\nin the MEMORY CARD slot 2.,53,latin-1/ascii
+0x555EE0,4,0x00555EF0,0x0055D5A0,Memory card (PS2) not formatted.,32,latin-1/ascii
+0x555EE0,5,0x00555EF4,0x0055D5D0,Your Network Configuration file\nis from another PlayStation\x1E2\nconsole and cannot be used.,92,latin-1/ascii
+0x555EE0,6,0x00555EF8,0x0055D630,Your Network Configuration file\nis corrupted.,45,latin-1/ascii
+0x555EE0,7,0x00555EFC,0x0055D660,Could not load\nYour Network Configuration file.,47,latin-1/ascii
+0x555EE0,8,0x00555F00,0x0055D690,Authenticating DNAS data...\nPlease wait.\n\nDNAS logotype is a trademark of\nSony Computer Entertainment Inc.,106,latin-1/ascii
+0x555EE0,9,0x00555F04,0x0055D700,Connecting to internet...,25,latin-1/ascii
+0x555EE0,10,0x00555F08,0x0055D720,Connecting to universe server...,32,latin-1/ascii
+0x555EE0,11,0x00555F0C,0x0055D750,Logging in to game server...,28,latin-1/ascii
+0x555EE0,12,0x00555F10,0x0055D770,Connecting to game server...,28,latin-1/ascii
+0x555EE0,13,0x00555F14,0x0055D790,"Auto saving user name and password...\nPlease do not remove the memory card (PS2),\nthe controller, or turn off/reset the console.",128,latin-1/ascii
+0x555EE0,14,0x00555F18,0x0055D820,Obtaining server info...,24,latin-1/ascii
+0x555EE0,15,0x00555F1C,0x0055D840,Disconnecting...,16,latin-1/ascii
+0x555EE0,16,0x00555F20,0x0055D860,"Failed to connect to game server.(%d,%d,%d)",43,latin-1/ascii
+0x555EE0,17,0x00555F24,0x0055D890,Failed to login to game server.,31,latin-1/ascii
+0x555EE0,18,0x00555F28,0x0055D8B0,Failed to login to game server.(%d),35,latin-1/ascii
+0x555EE0,19,0x00555F2C,0x0055D8E0,Account already exists.,23,latin-1/ascii
+0x555EE0,20,0x00555F30,0x0055D900,Failed to create account.(%d),29,latin-1/ascii
+0x555EE0,21,0x00555F34,0x0055D920,Failed to Autosave.\nMemory card (PS2) may have been removed.,60,latin-1/ascii
+0x555EE0,22,0x00555F38,0x0055D960,Failed to connect to internet.(%d)\n(%s),39,latin-1/ascii
+0x555EE0,23,0x00555F3C,0x0055D990,Failed to connect to universe.,30,latin-1/ascii
+0x555EE0,24,0x00555F40,0x0055D9B0,"Failed to connect to universe.(%d,%d,%d)",40,latin-1/ascii
+0x555EE0,25,0x00555F44,0x0055D9E0,Failed to obtain server info.,29,latin-1/ascii
+0x555EE0,26,0x00555F48,0x0055DA00,Network error.,14,latin-1/ascii
+0x555EE0,27,0x00555F4C,0x0055DA10,DNAS Error (%d)\n,16,latin-1/ascii
+0x555EE0,28,0x00555F50,0x0055DA30,Network Error (%d)\n,19,latin-1/ascii
+0x555EE0,29,0x00555F54,0x0055DA50,"Localization Error (%d,%d)",26,latin-1/ascii
+0x555EE0,30,0x00555F58,0x0055DA70,Disconnect from internet?,25,latin-1/ascii
+0x555EE0,31,0x00555F5C,0x0055DA90,View Rankings?,14,latin-1/ascii
+0x555EE0,32,0x00555F60,0x0055DAA0,Log off?,8,latin-1/ascii
+0x555EE0,33,0x00555F64,0x0055DAB0,No lobby found.,15,latin-1/ascii
+0x555EE0,34,0x00555F68,0x0055D840,Disconnecting...,16,latin-1/ascii
+0x555EE0,35,0x00555F6C,0x0055DAC0,Network error. Disconnecting...\nPlease wait.,44,latin-1/ascii
+0x555EE0,36,0x00555F70,0x0055DAF0,Cannot enter lobby.(%d),23,latin-1/ascii
+0x555EE0,37,0x00555F74,0x0055DB10,"Cannot enter lobby.(%d)\n(%d,%d,%d)",34,latin-1/ascii
+0x555EE0,38,0x00555F78,0x0055DB40,No games found.,15,latin-1/ascii
+0x555EE0,39,0x00555F7C,0x0055DB50,Please wait.,12,latin-1/ascii
+0x555EE0,40,0x00555F80,0x0055DB60,Leave lobby?,12,latin-1/ascii
+0x555EE0,41,0x00555F84,0x0055DB70,Create new game?,16,latin-1/ascii
+0x555EE0,42,0x00555F88,0x0055DB90,ERROR(Wrong password.),22,latin-1/ascii
+0x555EE0,43,0x00555F8C,0x0055DBB0,ERROR(Game is full.),20,latin-1/ascii
+0x555EE0,44,0x00555F90,0x0055DBD0,ERROR(Cannot enter game.),25,latin-1/ascii
+0x555EE0,45,0x00555F94,0x0055DBF0,ERROR(Same name already exists.),32,latin-1/ascii
+0x555EE0,46,0x00555F98,0x0055DC20,"ERROR(%d,%d,%d)",15,latin-1/ascii
+0x555EE0,47,0x00555F9C,0x0055DAC0,Network error. Disconnecting...\nPlease wait.,44,latin-1/ascii
+0x555EE0,48,0x00555FA0,0x0055DC30,Choose command.,15,latin-1/ascii
+0x555EE0,49,0x00555FA4,0x0055DC40,Go to character select?,23,latin-1/ascii
+0x555EE0,50,0x00555FA8,0x0055DC58,Exit game?,10,latin-1/ascii
+0x555EE0,51,0x00555FAC,0x0055DC70,Not enough participants.,24,latin-1/ascii
+0x555EE0,52,0x00555FB0,0x0055DC90,Host has left.,14,latin-1/ascii
+0x555EE0,53,0x00555FB4,0x0055DCA0,Rules cannot be viewed due to error.,36,latin-1/ascii
+0x555EE0,54,0x00555FB8,0x0055DA00,Network error.,14,latin-1/ascii
+0x555EE0,55,0x00555FBC,0x0055DCC8,Error.,6,latin-1/ascii
+0x555EE0,56,0x00555FC0,0x0055DCA0,Rules cannot be viewed due to error.,36,latin-1/ascii
+0x555EE0,57,0x00555FC4,0x0055DCD0,An unexpected error has occurred.,33,latin-1/ascii
+0x555EE0,58,0x00555FC8,0x0055DD00,Unable to allocate memory.,26,latin-1/ascii
+0x555EE0,59,0x00555FCC,0x0055DD20,Disconnecting from the Internet...,34,latin-1/ascii
+0x555EE0,60,0x00555FD0,0x0055DD50,"An authentication error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.c...",160,latin-1/ascii
+0x555EE0,61,0x00555FD4,0x0055DE00,A unique ID error has been detected.,36,latin-1/ascii
+0x555EE0,62,0x00555FD8,0x0055DE30,Network connection has been aborted.,36,latin-1/ascii
+0x555EE0,63,0x00555FDC,0x0055DE60,Error in proxy setting.,23,latin-1/ascii
+0x555EE0,64,0x00555FE0,0x0055DE80,Connection timed out.\nPlease try connecting again at a later time.,66,latin-1/ascii
+0x555EE0,65,0x00555FE4,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,66,0x00555FE8,0x0055DF00,There was an error in the response\nfrom the DNS server.\nPlease check your network configuration.,96,latin-1/ascii
+0x555EE0,67,0x00555FEC,0x0055DF70,There was no response from the DNS server.\nPlease check your network configuration.,83,latin-1/ascii
+0x555EE0,68,0x00555FF0,0x0055DF00,There was an error in the response\nfrom the DNS server.\nPlease check your network configuration.,96,latin-1/ascii
+0x555EE0,69,0x00555FF4,0x0055DF00,There was an error in the response\nfrom the DNS server.\nPlease check your network configuration.,96,latin-1/ascii
+0x555EE0,70,0x00555FF8,0x0055DFD0,There was a DNS error.\nPlease check your network configuration.,63,latin-1/ascii
+0x555EE0,71,0x00555FFC,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,72,0x00556000,0x0055DE80,Connection timed out.\nPlease try connecting again at a later time.,66,latin-1/ascii
+0x555EE0,73,0x00556004,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,74,0x00556008,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,75,0x0055600C,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,76,0x00556010,0x0055E010,There was a connection error.,29,latin-1/ascii
+0x555EE0,77,0x00556014,0x0055E010,There was a connection error.,29,latin-1/ascii
+0x555EE0,78,0x00556018,0x0055E010,There was a connection error.,29,latin-1/ascii
+0x555EE0,79,0x0055601C,0x0055E010,There was a connection error.,29,latin-1/ascii
+0x555EE0,80,0x00556020,0x0055E010,There was a connection error.,29,latin-1/ascii
+0x555EE0,81,0x00556024,0x0055DED0,Connection to the DNAS server failed.,37,latin-1/ascii
+0x555EE0,82,0x00556028,0x0055E030,"A PlayStation\x1E2 hardware information error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's websit...",182,latin-1/ascii
+0x555EE0,83,0x0055602C,0x0055E0F0,"A PlayStation\x1E2 disc information error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, ww...",178,latin-1/ascii
+0x555EE0,84,0x00556030,0x0055E0F0,"A PlayStation\x1E2 disc information error has occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, ww...",178,latin-1/ascii
+0x555EE0,85,0x00556034,0x0055E030,"A PlayStation\x1E2 hardware information error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's websit...",182,latin-1/ascii
+0x555EE0,86,0x00556038,0x0055E1A0,A upload error has occurred.,28,latin-1/ascii
+0x555EE0,87,0x0055603C,0x0055E1C0,A download error has occurred.,30,latin-1/ascii
+0x555EE0,88,0x00556040,0x0055E1E0,The network authentication server is busy.\nPlease try again later.,66,latin-1/ascii
+0x555EE0,89,0x00556044,0x0055E230,"The software title is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.c...",160,latin-1/ascii
+0x555EE0,90,0x00556048,0x0055E230,"The software title is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.us.playstation.c...",160,latin-1/ascii
+0x555EE0,91,0x0055604C,0x0055E2E0,"The network authentication server is not in service.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.u...",175,latin-1/ascii
+0x555EE0,92,0x00556050,0x0055E390,Connection to the network authentication server\nhas timed out.\nPlease try again later.,86,latin-1/ascii
+0x555EE0,93,0x00556054,0x0055E3F0,"A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.u...",174,latin-1/ascii
+0x555EE0,94,0x00556058,0x0055E3F0,"A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.u...",174,latin-1/ascii
+0x555EE0,95,0x0055605C,0x0055E3F0,"A network authentication system error\nhas occurred.\nPlease write down the error code number,\nand contact SCEA at 1-866-466-5333 or\nvia SCEA's website, www.u...",174,latin-1/ascii
+0x555EE0,96,0x00556060,0x0055E4A0,Select Universe,15,latin-1/ascii
+0x555EE0,97,0x00556064,0x0055E4B0,Information,11,latin-1/ascii
+0x555EE0,98,0x00556068,0x0055E4C0,Policy,6,latin-1/ascii
+0x555EE0,99,0x0055606C,0x0055E4C8,System Message,14,latin-1/ascii
+0x555EE0,100,0x00556070,0x0055E4D8,Now Loading,11,latin-1/ascii
+0x555EE0,101,0x00556074,0x0055E4F0,\x07ZUse Pinch-Hit Coupon.(You have %d of these.),49,latin-1/ascii
+0x555EE0,102,0x00556078,0x0055E520,\x07ZSelect using \x0BC   button.,33,latin-1/ascii
+0x555EE0,103,0x0055607C,0x0055E540,Delete this Video data?,23,latin-1/ascii
+0x555EE0,104,0x00556080,0x0055E560,Checking memory card (8MB) (for PlayStation\x1E2).\nPlease do not remove memory card (PS2).,90,latin-1/ascii
+0x555EE0,105,0x00556084,0x0055E5C0,No memory card (8MB) (for PlayStation\x1E2) inserted\nin MEMORY CARD slot 1. At least 801KB is required\nto save your game data. Continue without saving?,151,latin-1/ascii
+0x555EE0,106,0x00556088,0x0055E660,"Not enough memory. To save your game data, insert\na memory card (8MB) (for PlayStation\x1E2) with at\nleast 801KB of free space. Continue without saving?",152,latin-1/ascii
+0x555EE0,107,0x0055608C,0x0055E700,Switch in-game music,20,latin-1/ascii
+0x555EE0,108,0x00556090,0x0055E718,ON/OFF.,7,latin-1/ascii
+0x555EE0,109,0x00556094,0x0055E720,Sound effects will,18,latin-1/ascii
+0x555EE0,110,0x00556098,0x0055E738,not change.,11,latin-1/ascii
+0x555EE0,111,0x0055609C,0x0055E750,Activate Gimme putts,20,latin-1/ascii
+0x555EE0,112,0x005560A0,0x0055E770,for bogey or worse.,19,latin-1/ascii
+0x555EE0,113,0x005560A4,0x0055E790,Cannot be used to,17,latin-1/ascii
+0x555EE0,114,0x005560A8,0x0055E7B0,improve status.,15,latin-1/ascii
+0x555EE0,115,0x005560AC,0x0055E7C0,Use this feature to,19,latin-1/ascii
+0x555EE0,116,0x005560B0,0x0055E7E0,turn the gallery,16,latin-1/ascii
+0x555EE0,117,0x005560B4,0x0055E7F8,display ON/OFF,14,latin-1/ascii
+0x555EE0,118,0x005560B8,0x0055E810,during tournaments.,19,latin-1/ascii
+0x555EE0,119,0x005560BC,0x0055E830,Change the guide,16,latin-1/ascii
+0x555EE0,120,0x005560C0,0x0055E850,character who appears,21,latin-1/ascii
+0x555EE0,121,0x005560C4,0x0055E870,on the menu screen.,19,latin-1/ascii
+0x555EE0,122,0x005560C8,0x0055E890,Change the menu,15,latin-1/ascii
+0x555EE0,123,0x005560CC,0x0055E8A0,wallpapers.,11,latin-1/ascii
+0x555EE0,124,0x005560D0,0x0055E8B0,View previously seen,20,latin-1/ascii
+0x555EE0,125,0x005560D4,0x0055E8D0,loading messages.,17,latin-1/ascii
+0x555EE0,126,0x005560D8,0x0055E8F0,Listen to the in-,17,latin-1/ascii
+0x555EE0,127,0x005560DC,0x0055E910,game music tracks.,18,latin-1/ascii
+0x555EE0,128,0x005560E0,0x0055E928,Open the voice,14,latin-1/ascii
+0x555EE0,129,0x005560E4,0x0055E938,section.,8,latin-1/ascii
+0x555EE0,130,0x005560E8,0x0055E948,Press,5,latin-1/ascii
+0x555EE0,131,0x005560EC,0x0055E950,to stop,7,latin-1/ascii
+0x555EE0,132,0x005560F0,0x0055E958,to play,7,latin-1/ascii
+0x555EE0,133,0x005560F4,0x0055E8B0,View previously seen,20,latin-1/ascii
+0x555EE0,134,0x005560F8,0x0055E960,movies.,7,latin-1/ascii
+0x555EE0,135,0x005560FC,0x0055E970,If you have a secret,20,latin-1/ascii
+0x555EE0,136,0x00556100,0x0055E990,"password, enter it",18,latin-1/ascii
+0x555EE0,137,0x00556104,0x0055E9A8,here.,5,latin-1/ascii
+0x555EE0,138,0x00556108,0x0055E9B0,Use to load Play,16,latin-1/ascii
+0x555EE0,139,0x0055610C,0x0055E9D0,Data from a memory,18,latin-1/ascii
+0x555EE0,140,0x00556110,0x0055E9E8,card (PS2).,11,latin-1/ascii
+0x555EE0,141,0x00556114,0x0055EA00,Use to save Play,16,latin-1/ascii
+0x555EE0,142,0x00556118,0x0055EA20,Data to a memory,16,latin-1/ascii
+0x555EE0,143,0x0055611C,0x0055E9E8,card (PS2).,11,latin-1/ascii
+0x555EE0,144,0x00556120,0x0055EA40,The password entered is incorrect.,34,latin-1/ascii
+0x555EE0,145,0x00556124,0x0055EA70,"Since conditions are not fulfilled,\na password is not received.",63,latin-1/ascii
+0x555EE0,146,0x00556128,0x0055EAB0,%s was\ndisplayed in the store.,30,latin-1/ascii
+0x555EE0,147,0x0055612C,0x0055EAD0,%s(%s) was\ndisplayed in the store.,34,latin-1/ascii
+0x555EE0,148,0x00556130,0x0055EB00,"Caddie""%s"" was\ndisplayed in the store.",38,latin-1/ascii
+0x555EE0,149,0x00556134,0x0055EB30,It became possible to confront\nall characters.,46,latin-1/ascii
+0x555EE0,150,0x00556138,0x0055EB60,The Tourney Stage was downed.,29,latin-1/ascii
+0x555EE0,151,0x0055613C,0x0055EB80,Price-reduction sale is\ncarried out in a store.,47,latin-1/ascii
+0x555EE0,152,0x00556140,0x0055EBB0,The love to %s\nbecomes deep.,28,latin-1/ascii
+0x555EE0,153,0x00556144,0x0055EBD0,\x07CWelcome to the shop!\x07C,30,latin-1/ascii
+0x555EE0,154,0x00556148,0x0055EBF0,\x07CThank you!\x07C,20,latin-1/ascii
+0x555EE0,155,0x0055614C,0x0055EC00,\x07CI'm sorry\x7F\x7F\x7F\x07C,31,latin-1/ascii
+0x555EE0,156,0x00556150,0x0055EC20,\x07COut of stock.\x07C,23,latin-1/ascii
+0x555EE0,157,0x00556154,0x0055EC38,\x07CSold out.\x07C,19,latin-1/ascii
+0x555EE0,158,0x00556158,0x0055EC50,\x07CInterested?\x07C,21,latin-1/ascii
+0x555EE0,159,0x0055615C,0x0055EC60,\x07CSee you soon!\x07C,23,latin-1/ascii
+0x555EE0,160,0x00556160,0x0055EC78,\x07C\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x7F\x07C,42,latin-1/ascii
+0x555EE0,161,0x00556164,0x0055EC88,\x07B%s\x07C,12,latin-1/ascii
+0x555EE0,162,0x00556168,0x0055EC90,\x07B%s\x07C(You have %d),25,latin-1/ascii
+0x555EE0,163,0x0055616C,0x0055ECA8,%s(%s),6,latin-1/ascii
+0x555EE0,164,0x00556170,0x0055ECB0,%s Ball,7,latin-1/ascii
+0x555EE0,165,0x00556174,0x0055ECB8,%s(Caddie),10,latin-1/ascii
+0x555EE0,166,0x00556178,0x0055ECD0,\x07ZDefeated in Normal Mode.,29,latin-1/ascii
+0x555EE0,167,0x0055617C,0x0055ECF0,\x07ZYou can now use %s as your character.,42,latin-1/ascii
+0x555EE0,168,0x00556180,0x0055ED20,\x07ZYou have defeated this character in Hard Mode.,51,latin-1/ascii
+0x555EE0,169,0x00556184,0x0055ED60,\x07ZYou can now use %s in special outfit.,42,latin-1/ascii
+0x554E20,0,0x00554E20,0x00556A30,\x07ZThis mode is for \x07]single player only\x07Z.,51,latin-1/ascii
+0x554E20,1,0x00554E24,0x00556A60,\x07ZGame results will \x07\update player status\x07Z.,54,latin-1/ascii
+0x554E20,2,0x00554E28,0x00556A90,\x07ZMultiplayer mode for \x07]1-4 players\x07Z.,48,latin-1/ascii
+0x554E20,3,0x00554E2C,0x00556AC0,\x07ZGame results will \x07\not affect player status\x07Z.,58,latin-1/ascii
+0x554E20,4,0x00554E30,0x00556B00,\x07ZView player \x07]status\x07Z and good shot \x07]videos\x07Z.,65,latin-1/ascii
+0x554E20,5,0x00554E34,0x00556B40,"\x07ZAlso, see what \x07]items\x07Z you have in your inventory.",63,latin-1/ascii
+0x554E20,6,0x00554E38,0x00556B80,\x07ZPurchase various items using \x07]points\x07Z obtained,59,latin-1/ascii
+0x554E20,7,0x00554E3C,0x00556BC0,\x07Zthrough gameplay.,22,latin-1/ascii
+0x554E20,8,0x00554E40,0x00556BE0,\x07ZChange various game settings.,34,latin-1/ascii
+0x554E20,9,0x00554E44,0x00556C00,\x07ZAlso \x07[save\x07Z/\x07Yload\x07Z data.,45,latin-1/ascii
+0x554E20,10,0x00554E48,0x00556C20,\x07ZTournament mode. Play 18 holes in a stroke game.,53,latin-1/ascii
+0x554E20,11,0x00554E4C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,12,0x00554E50,0x00556C60,\x07ZBattle the top HSGF! characters in a 9-hole,48,latin-1/ascii
+0x554E20,13,0x00554E54,0x00556C90,\x07Zintensive match.,21,latin-1/ascii
+0x554E20,14,0x00554E58,0x00556CB0,\x07ZPractice mode for overcoming your least favorite-,54,latin-1/ascii
+0x554E20,15,0x00554E5C,0x00556CF0,\x07Zcourses. Play in Normal Mode or Putter Mode.,49,latin-1/ascii
+0x554E20,16,0x00554E60,0x00556D20,"\x07ZIn the Mini Game mode, you can play either a par 3",55,latin-1/ascii
+0x554E20,17,0x00554E64,0x00556D60,\x07Zcourse or Mini-golf.,25,latin-1/ascii
+0x554E20,18,0x00554E68,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,19,0x00554E6C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,20,0x00554E70,0x00556D80,\x07ZPlay for the lowest total strokes.,39,latin-1/ascii
+0x554E20,21,0x00554E74,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,22,0x00554E78,0x00556DB0,\x07ZA 2 player competition to win the most holes,49,latin-1/ascii
+0x554E20,23,0x00554E7C,0x00556DE0,\x07Zin a match.,16,latin-1/ascii
+0x554E20,24,0x00554E80,0x00556D20,"\x07ZIn the Mini Game mode, you can play either a par 3",55,latin-1/ascii
+0x554E20,25,0x00554E84,0x00556D60,\x07Zcourse or Mini-golf.,25,latin-1/ascii
+0x554E20,26,0x00554E88,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,27,0x00554E8C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,28,0x00554E90,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,29,0x00554E94,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,30,0x00554E98,0x00556DF0,"\x07ZView round results, character loyalty,",43,latin-1/ascii
+0x554E20,31,0x00554E9C,0x00556E20,"\x07ZVS clear status, etc.",26,latin-1/ascii
+0x554E20,32,0x00554EA0,0x00556E40,"\x07ZUsing Replay, playback supershots taken in ",48,latin-1/ascii
+0x554E20,33,0x00554EA4,0x00556E70,\x07ZAuto / Manual modes.,25,latin-1/ascii
+0x554E20,34,0x00554EA8,0x00556E90,\x07ZSee what Items you have in your possession.,48,latin-1/ascii
+0x554E20,35,0x00554EAC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,36,0x00554EB0,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,37,0x00554EB4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,38,0x00554EB8,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,39,0x00554EBC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,40,0x00554EC0,0x00556EC0,\x07ZBack to the title screen.,30,latin-1/ascii
+0x554E20,41,0x00554EC4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,42,0x00554EC8,0x00556EE0,"\x07ZSelect Item using \x0BF   directional buttons,",51,latin-1/ascii
+0x554E20,43,0x00554ECC,0x00556F10,\x07Zthen press \x0BC   to purchase.,36,latin-1/ascii
+0x554E20,44,0x00554ED0,0x00556F30,\x07ZYou already own this Item.,31,latin-1/ascii
+0x554E20,45,0x00554ED4,0x00556F50,\x07ZView Items to confirm.,27,latin-1/ascii
+0x554E20,46,0x00554ED8,0x00556F70,\x07ZYou do not have enough points to make this purchase.,57,latin-1/ascii
+0x554E20,47,0x00554EDC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,48,0x00554EE0,0x00556FB0,\x07ZPurchase this Item?,24,latin-1/ascii
+0x554E20,49,0x00554EE4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,50,0x00554EE8,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,51,0x00554EEC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,52,0x00554EF0,0x00556FD0,\x07[This Item is not yet in stock.,35,latin-1/ascii
+0x554E20,53,0x00554EF4,0x00557000,\x07ZIt will become available as the game progresses.,53,latin-1/ascii
+0x554E20,54,0x00554EF8,0x00557040,"\x07ZSelect Item using \x0BF   directional buttons, then press \x0BC   to purchase.",83,latin-1/ascii
+0x554E20,55,0x00554EFC,0x00557090,"\x07Z*In current debug version, press Start to increase money",61,latin-1/ascii
+0x554E20,56,0x00554F00,0x005570D0,\x07ZList of Clubs in your possession.,38,latin-1/ascii
+0x554E20,57,0x00554F04,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,58,0x00554F08,0x00557100,\x07ZList of Balls in your possession.,38,latin-1/ascii
+0x554E20,59,0x00554F0C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,60,0x00554F10,0x00557130,\x07ZList of Courses available for play.,40,latin-1/ascii
+0x554E20,61,0x00554F14,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,62,0x00554F18,0x00557160,\x07ZList of Caddies available for play.,40,latin-1/ascii
+0x554E20,63,0x00554F1C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,64,0x00554F20,0x00557190,\x07ZList of Costumes in your character's possession.,53,latin-1/ascii
+0x554E20,65,0x00554F24,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,66,0x00554F28,0x00557190,\x07ZList of Costumes in your character's possession.,53,latin-1/ascii
+0x554E20,67,0x00554F2C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,68,0x00554F30,0x005571D0,\x07ZList of Capsules in your possession,40,latin-1/ascii
+0x554E20,69,0x00554F34,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,70,0x00554F38,0x00557200,\x07ZList of Other Items in your possession.,44,latin-1/ascii
+0x554E20,71,0x00554F3C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,72,0x00554F40,0x00557200,\x07ZList of Other Items in your possession.,44,latin-1/ascii
+0x554E20,73,0x00554F44,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,74,0x00554F48,0x00557230,\x07ZSatisfies a variety of needs regardless of skill.,54,latin-1/ascii
+0x554E20,75,0x00554F4C,0x00557270,\x07ZA club with no weaknesses.,31,latin-1/ascii
+0x554E20,76,0x00554F50,0x00557290,\x07ZGreat for beginners.,25,latin-1/ascii
+0x554E20,77,0x00554F54,0x005572B0,"\x07ZLacks distance, but has great impact.",42,latin-1/ascii
+0x554E20,78,0x00554F58,0x005572E0,\x07ZPopular with long distance hitters.,40,latin-1/ascii
+0x554E20,79,0x00554F5C,0x00557310,\x07ZThe resilient club material gives it great distance.,57,latin-1/ascii
+0x554E20,80,0x00554F60,0x00557350,\x07ZEmphasizes great control.,30,latin-1/ascii
+0x554E20,81,0x00554F64,0x00557370,\x07ZPerfect club for people with control problems.,51,latin-1/ascii
+0x554E20,82,0x00554F68,0x005573B0,\x07ZImproves spin control.,27,latin-1/ascii
+0x554E20,83,0x00554F6C,0x005573D0,"\x07ZUse it correctly, and see some amazing spins.",50,latin-1/ascii
+0x554E20,84,0x00554F70,0x00557400,\x07ZCustom club that all players dream of.,43,latin-1/ascii
+0x554E20,85,0x00554F74,0x00557430,\x07ZIts delicate balance puts all other clubs to shame.,56,latin-1/ascii
+0x554E20,86,0x00554F78,0x00557470,\x07ZA hammer with the impact power of a swinging pendulum.,59,latin-1/ascii
+0x554E20,87,0x00554F7C,0x005574B0,\x07ZProvides great distance at the expense of precision.,57,latin-1/ascii
+0x554E20,88,0x00554F80,0x005574F0,\x07ZFully automatic with the exception of power.,49,latin-1/ascii
+0x554E20,89,0x00554F84,0x00557520,"\x07ZEasy handling, great for beginners.",40,latin-1/ascii
+0x554E20,90,0x00554F88,0x00557550,\x07ZAll-purpose ball with standard performance.,48,latin-1/ascii
+0x554E20,91,0x00554F8C,0x00557580,\x07ZReliable in any situation.,31,latin-1/ascii
+0x554E20,92,0x00554F90,0x005575A0,\x07ZBall designed specifically for beginners.,46,latin-1/ascii
+0x554E20,93,0x00554F94,0x005575D0,\x07ZLight and easy impact makes for fewer missed shots.,56,latin-1/ascii
+0x554E20,94,0x00554F98,0x00557610,\x07ZHigh elasticity material makes the drives long.,52,latin-1/ascii
+0x554E20,95,0x00554F9C,0x00557650,\x07ZUse to get on the green in 2 strokes on Par 5 holes.,57,latin-1/ascii
+0x554E20,96,0x00554FA0,0x00557690,\x07ZGreat for pinpointing your way on a narrow fairway.,56,latin-1/ascii
+0x554E20,97,0x00554FA4,0x005576D0,\x07ZIts high precision lets you place it where you want.,57,latin-1/ascii
+0x554E20,98,0x00554FA8,0x00557710,\x07ZUse this when you want a reliable stop.,44,latin-1/ascii
+0x554E20,99,0x00554FAC,0x00557740,\x07ZIts powerful spin is second to none.,41,latin-1/ascii
+0x554E20,100,0x00554FB0,0x00557770,\x07ZHigh-tech ball that embodies the best technologies.,56,latin-1/ascii
+0x554E20,101,0x00554FB4,0x005577B0,\x07ZPossesses great balance of distance and spin.,50,latin-1/ascii
+0x554E20,102,0x00554FB8,0x005577E0,\x07ZFor dog-legs and stymies. ,31,latin-1/ascii
+0x554E20,103,0x00554FBC,0x00557800,\x07ZIncreases sidespins.,25,latin-1/ascii
+0x554E20,104,0x00554FC0,0x00557820,\x07ZA special ball that cuts down on erratic shots,51,latin-1/ascii
+0x554E20,105,0x00554FC4,0x00557860,\x07Zwithout killing off sidespin.,34,latin-1/ascii
+0x554E20,106,0x00554FC8,0x00557880,\x07ZCourse located by natural hot springs.,43,latin-1/ascii
+0x554E20,107,0x00554FCC,0x005578B0,\x07ZEasy course makes for fun play.,36,latin-1/ascii
+0x554E20,108,0x00554FD0,0x005578E0,\x07ZA resort course on the shores of Hawaii.,45,latin-1/ascii
+0x554E20,109,0x00554FD4,0x00557910,"\x07ZWide fairways, but strong winds.",37,latin-1/ascii
+0x554E20,110,0x00554FD8,0x00557940,\x07ZWild course on a desert mountain.,38,latin-1/ascii
+0x554E20,111,0x00554FDC,0x00557970,\x07ZBe careful of the bare ground!,35,latin-1/ascii
+0x554E20,112,0x00554FE0,0x005579A0,\x07ZA classic course that holds many traditions.,49,latin-1/ascii
+0x554E20,113,0x00554FE4,0x005579D0,\x07ZBeware of the deep rough and sand traps.,45,latin-1/ascii
+0x554E20,114,0x00554FE8,0x00557A00,"\x07ZTop-ranked course in a thick forest. ""Forest of",52,latin-1/ascii
+0x554E20,115,0x00554FEC,0x00557A40,"\x07ZTreachery"" is also known for its difficulty.",49,latin-1/ascii
+0x554E20,116,0x00554FF0,0x00557A70,"\x07ZLocated in the nature filled island of Hokkaido,",53,latin-1/ascii
+0x554E20,117,0x00554FF4,0x00557AB0,\x07ZJapan. Greens are difficult despite the spaciousness.,58,latin-1/ascii
+0x554E20,118,0x00554FF8,0x00557AF0,\x07ZUltimate entertainment next to an amusement park.,54,latin-1/ascii
+0x554E20,119,0x00554FFC,0x00557B30,\x07ZWho can survive this tricky super-long course?,51,latin-1/ascii
+0x554E20,120,0x00555000,0x00557B70,\x07ZDeep in the jungle and not known by many.,46,latin-1/ascii
+0x554E20,121,0x00555004,0x00557BA0,\x07ZCan you battle this bitter wilderness?,43,latin-1/ascii
+0x554E20,122,0x00555008,0x00557BD0,\x07ZSet in the wildlands of China.,35,latin-1/ascii
+0x554E20,123,0x0055500C,0x00557C00,\x07ZA captivating sight with 4000 years of history.,52,latin-1/ascii
+0x554E20,124,0x00555010,0x00557C40,\x07ZBuilt on an intricate topography of a small island.,56,latin-1/ascii
+0x554E20,125,0x00555014,0x00557C80,\x07ZMany undulations make play difficult.,42,latin-1/ascii
+0x554E20,126,0x00555018,0x00557CB0,\x07ZTop-notch course at the foot of Mt. Fuji.,46,latin-1/ascii
+0x554E20,127,0x0055501C,0x00557CE0,\x07ZStage for the 22nd Fujisankei Ladies Classic.,50,latin-1/ascii
+0x554E20,128,0x00555020,0x00557D10,\x07ZPrestigious course in the Tokyo suburbs.,45,latin-1/ascii
+0x554E20,129,0x00555024,0x00557D40,\x07ZStage for the 31st Fujisankei Classic.,43,latin-1/ascii
+0x554E20,130,0x00555028,0x00557D70,\x07ZPar 3 course on the Sea of Japan cliffs. Don't take,56,latin-1/ascii
+0x554E20,131,0x0055502C,0x00557DB0,\x07Zit lightly just because it's a short course.,49,latin-1/ascii
+0x554E20,132,0x00555030,0x00557DE0,\x07ZPractice your putting here.,32,latin-1/ascii
+0x554E20,133,0x00555034,0x00557E00,\x07ZBeginners course with Japanese motifs.,43,latin-1/ascii
+0x554E20,134,0x00555038,0x00557E30,\x07ZPractice your putting here. Advanced course with,53,latin-1/ascii
+0x554E20,135,0x0055503C,0x00557E70,\x07Zmotifs from around the world added.,40,latin-1/ascii
+0x554E20,136,0x00555040,0x00557EA0,\x07Z28-year old female nurse.,30,latin-1/ascii
+0x554E20,137,0x00555044,0x00557EC0,\x07ZHer sexy voice and gentle manners attract many a fan.,58,latin-1/ascii
+0x554E20,138,0x00555048,0x00557F00,\x07ZYou can count on this big momma for great advice.,54,latin-1/ascii
+0x554E20,139,0x0055504C,0x00557F40,\x07ZReturning favorite from Hot Shots 3.,41,latin-1/ascii
+0x554E20,140,0x00555050,0x00557F70,\x07Z7-year old who loves to help out as a caddie.,50,latin-1/ascii
+0x554E20,141,0x00555054,0x00557FA0,\x07ZShe will give you sweet and honest advice.,47,latin-1/ascii
+0x554E20,142,0x00555058,0x00557FD0,\x07Z50-year old pro with a trademark mustache.,47,latin-1/ascii
+0x554E20,143,0x0055505C,0x00558000,\x07ZThe man golfers can count on.,34,latin-1/ascii
+0x554E20,144,0x00555060,0x00558020,\x07Z68-year old butler with a handlebar mustache.,50,latin-1/ascii
+0x554E20,145,0x00555064,0x00558050,\x07ZGentleman manners bring maturity.,38,latin-1/ascii
+0x554E20,146,0x00555068,0x00558080,\x07Z27-year old returning caddie from Hot Shots 3.,51,latin-1/ascii
+0x554E20,147,0x0055506C,0x005580C0,\x07ZDon't let her costume distract you!,40,latin-1/ascii
+0x554E20,148,0x00555070,0x005580F0,\x07ZA 55-year old veteran sushi chef.,38,latin-1/ascii
+0x554E20,149,0x00555074,0x00558120,\x07ZMight seem like a grouch but loves the game.,49,latin-1/ascii
+0x554E20,150,0x00555078,0x00558150,\x07ZA 2-year old Boston Terrier caddie.,40,latin-1/ascii
+0x554E20,151,0x0055507C,0x00558180,\x07ZWanders the courses looking for a golf-loving master.,58,latin-1/ascii
+0x554E20,152,0x00555080,0x005581C0,\x07ZThe perfect robot side-kick for golfers looking to,55,latin-1/ascii
+0x554E20,153,0x00555084,0x00558200,\x07Zget a technological edge over the competition!,51,latin-1/ascii
+0x554E20,154,0x00555088,0x00558240,\x07ZProfessional side-kick and fur meister.,44,latin-1/ascii
+0x554E20,155,0x0055508C,0x00558270,"\x07ZLoves jokes, animals, and hair conditioner.",48,latin-1/ascii
+0x554E20,156,0x00555090,0x00557E30,\x07ZPractice your putting here. Advanced course with,53,latin-1/ascii
+0x554E20,157,0x00555094,0x00557E70,\x07Zmotifs from around the world added.,40,latin-1/ascii
+0x554E20,158,0x00555098,0x005582A0,\x07ZAdd Phoebe's costume to your selection.,44,latin-1/ascii
+0x554E20,159,0x0055509C,0x005582D0,\x07ZPhoebe loves her Hawaiian print golf outfit.,49,latin-1/ascii
+0x554E20,160,0x005550A0,0x00558300,\x07ZAdd Mike's costume to your selection.,42,latin-1/ascii
+0x554E20,161,0x005550A4,0x00558330,\x07ZMike's favorite sport besides golf is snowboarding.,56,latin-1/ascii
+0x554E20,162,0x005550A8,0x00558370,\x07ZAdd Emma's costume to your selection.,42,latin-1/ascii
+0x554E20,163,0x005550AC,0x005583A0,\x07ZAlways ready for some fun in the sun.,42,latin-1/ascii
+0x554E20,164,0x005550B0,0x005583D0,\x07ZAdd Sam's costume to your selection.,41,latin-1/ascii
+0x554E20,165,0x005550B4,0x00558400,\x07ZA samurai must keep up his good figure.,44,latin-1/ascii
+0x554E20,166,0x005550B8,0x00558430,\x07ZAdd Misaki's costume to your selection.,44,latin-1/ascii
+0x554E20,167,0x005550BC,0x00558460,\x07ZShe is always ready for action in her Ninja outfit.,56,latin-1/ascii
+0x554E20,168,0x005550C0,0x005584A0,\x07ZAdd Brad's costume to your selection.,42,latin-1/ascii
+0x554E20,169,0x005550C4,0x005584D0,\x07ZBrad loves his ruffly prom tux.,36,latin-1/ascii
+0x554E20,170,0x005550C8,0x00558500,\x07ZAdd Chaos' costume to your selection.,42,latin-1/ascii
+0x554E20,171,0x005550CC,0x00558530,"\x07ZBesides golfing, his passion lies in wrestling.",52,latin-1/ascii
+0x554E20,172,0x005550D0,0x00558570,\x07ZAdd Regis' costume to your selection.,42,latin-1/ascii
+0x554E20,173,0x005550D4,0x005585A0,\x07ZRegis' favorite silk PJs and doggie slippers.,50,latin-1/ascii
+0x554E20,174,0x005550D8,0x005585D0,\x07ZAdd Maya's costume to your selection.,42,latin-1/ascii
+0x554E20,175,0x005550DC,0x00558600,\x07ZThis chick is ready to take over the world.,48,latin-1/ascii
+0x554E20,176,0x005550E0,0x00558630,\x07ZAdd Falcon's costume to your selection.,44,latin-1/ascii
+0x554E20,177,0x005550E4,0x00558660,\x07ZThe theme of his costume is Turn of the Century.,53,latin-1/ascii
+0x554E20,178,0x005550E8,0x005586A0,\x07ZAdd Renee's costume to your selection.,43,latin-1/ascii
+0x554E20,179,0x005550EC,0x005586D0,\x07ZShe keeps busy in her lab coat during the week.,52,latin-1/ascii
+0x554E20,180,0x005550F0,0x00558710,\x07ZAdd Z's true self to your selection.,41,latin-1/ascii
+0x554E20,181,0x005550F4,0x00558740,\x07ZHe's a cyborg created by a mysterious scientist!,53,latin-1/ascii
+0x554E20,182,0x005550F8,0x00558780,\x07ZAdd Mel's costume to your selection.,41,latin-1/ascii
+0x554E20,183,0x005550FC,0x005587B0,\x07ZMel loves animals as much as golf.,39,latin-1/ascii
+0x554E20,184,0x00555100,0x005587E0,\x07ZAdd Allan's costume to your selection.,43,latin-1/ascii
+0x554E20,185,0x00555104,0x00558810,\x07ZHe loves to play company baseball.,39,latin-1/ascii
+0x554E20,186,0x00555108,0x00558840,\x07ZAdd Tiffany's costume to your selection.,45,latin-1/ascii
+0x554E20,187,0x0055510C,0x00558870,\x07ZShe loves to perform on stage with this outfit.,52,latin-1/ascii
+0x554E20,188,0x00555110,0x005588B0,\x07ZAdd Kamala's costume to your selection.,44,latin-1/ascii
+0x554E20,189,0x00555114,0x005588E0,\x07ZKamala used to be a flight attendant.,42,latin-1/ascii
+0x554E20,190,0x00555118,0x00558910,\x07ZAdd Toni's costume to your selection.,42,latin-1/ascii
+0x554E20,191,0x0055511C,0x00558940,\x07ZToni loves to lounge on the weekends in his jumpsuit.,58,latin-1/ascii
+0x554E20,192,0x00555120,0x00558980,\x07ZAdd T-Bone's costume to your selection.,44,latin-1/ascii
+0x554E20,193,0x00555124,0x005589B0,\x07ZHe loves his pin-striped suits.,36,latin-1/ascii
+0x554E20,194,0x00555128,0x005589E0,\x07ZAdd Lin's costume to your selection.,41,latin-1/ascii
+0x554E20,195,0x0055512C,0x00558A10,\x07ZThe theme of this costume is Chinese attire.,49,latin-1/ascii
+0x554E20,196,0x00555130,0x00558A40,\x07ZAdd Louise's costume to your selection.,44,latin-1/ascii
+0x554E20,197,0x00555134,0x00558A70,\x07ZLouise loves to Bingo in her party outfit.,47,latin-1/ascii
+0x554E20,198,0x00555138,0x00558AA0,\x07ZAdd Zeus's costume to your selection.,42,latin-1/ascii
+0x554E20,199,0x0055513C,0x00558AD0,\x07ZWant to learn some judo tricks?,36,latin-1/ascii
+0x554E20,200,0x00555140,0x00558B00,\x07ZAdd Hubert's costume to your selection.,44,latin-1/ascii
+0x554E20,201,0x00555144,0x00558B30,\x07ZHe has his own style like none other.,42,latin-1/ascii
+0x554E20,202,0x00555148,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,203,0x0055514C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,204,0x00555150,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,205,0x00555154,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,206,0x00555158,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,207,0x0055515C,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,208,0x00555160,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,209,0x00555164,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,210,0x00555168,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,211,0x0055516C,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,212,0x00555170,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,213,0x00555174,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,214,0x00555178,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,215,0x0055517C,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,216,0x00555180,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,217,0x00555184,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,218,0x00555188,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,219,0x0055518C,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,220,0x00555190,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,221,0x00555194,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,222,0x00555198,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,223,0x0055519C,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,224,0x005551A0,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,225,0x005551A4,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,226,0x005551A8,0x00558B60,\x07ZA mysterious capsule made of metal.,40,latin-1/ascii
+0x554E20,227,0x005551AC,0x00558B90,\x07ZOpen this and see what appears on the course...,52,latin-1/ascii
+0x554E20,228,0x005551B0,0x00558BD0,\x07ZAdditional wallpapers 6-15.,32,latin-1/ascii
+0x554E20,229,0x005551B4,0x00558BF0,\x07ZSelect using Options Menu.,31,latin-1/ascii
+0x554E20,230,0x005551B8,0x00558C10,\x07ZAdditional wallpapers 16-28.,33,latin-1/ascii
+0x554E20,231,0x005551BC,0x00558BF0,\x07ZSelect using Options Menu.,31,latin-1/ascii
+0x554E20,232,0x005551C0,0x00558C30,\x07ZCD of HSGF! Music.,23,latin-1/ascii
+0x554E20,233,0x005551C4,0x00558C50,"\x07ZTo listen, go to Options Screen.",37,latin-1/ascii
+0x554E20,234,0x005551C8,0x00558C80,\x07ZCD of HSGF! character voices.,34,latin-1/ascii
+0x554E20,235,0x005551CC,0x00558C50,"\x07ZTo listen, go to Options Screen.",37,latin-1/ascii
+0x554E20,236,0x005551D0,0x00558CA0,"\x07ZSpecial rules such as, ""Sand Trap +2"" can be applied",57,latin-1/ascii
+0x554E20,237,0x005551D4,0x00558CE0,\x07Zin Multi-Play.,19,latin-1/ascii
+0x554E20,238,0x005551D8,0x00558D00,\x07ZPress the L2 button or R2 button to change to jeers.,57,latin-1/ascii
+0x554E20,239,0x005551DC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,240,0x005551E0,0x00558D40,"\x07ZWhen emitting a jeer, move the right or left analog",56,latin-1/ascii
+0x554E20,241,0x005551E4,0x00558D80,\x07Zstick up and down to adjust the tone of voice.,51,latin-1/ascii
+0x554E20,242,0x005551E8,0x00558DC0,\x07ZDisplay grids around the cursor when the cursor is,55,latin-1/ascii
+0x554E20,243,0x005551EC,0x00558E00,\x07Zat dropping point.,23,latin-1/ascii
+0x554E20,244,0x005551F0,0x00558E20,\x07ZIncrease maximum number of supershots allowed in,53,latin-1/ascii
+0x554E20,245,0x005551F4,0x00558E58,\x07ZReplay.,12,latin-1/ascii
+0x554E20,246,0x005551F8,0x00558E70,\x07ZIncrease replay camera angle by one.,41,latin-1/ascii
+0x554E20,247,0x005551FC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,248,0x00555200,0x00558E70,\x07ZIncrease replay camera angle by one.,41,latin-1/ascii
+0x554E20,249,0x00555204,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,250,0x00555208,0x00558E70,\x07ZIncrease replay camera angle by one.,41,latin-1/ascii
+0x554E20,251,0x0055520C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,252,0x00555210,0x00558EA0,\x07ZIncrease victory pose camera angle by one.,47,latin-1/ascii
+0x554E20,253,0x00555214,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,254,0x00555218,0x00558ED0,\x07ZIncrease setup camera angle by one.,40,latin-1/ascii
+0x554E20,255,0x0055521C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,256,0x00555220,0x00558F00,\x07ZFind out hidden moves from this scroll.,44,latin-1/ascii
+0x554E20,257,0x00555224,0x00558F30,\x07ZView this Hot Tip on your Items Screen.,44,latin-1/ascii
+0x554E20,258,0x00555228,0x00558F00,\x07ZFind out hidden moves from this scroll.,44,latin-1/ascii
+0x554E20,259,0x0055522C,0x00558F30,\x07ZView this Hot Tip on your Items Screen.,44,latin-1/ascii
+0x554E20,260,0x00555230,0x00558F00,\x07ZFind out hidden moves from this scroll.,44,latin-1/ascii
+0x554E20,261,0x00555234,0x00558F30,\x07ZView this Hot Tip on your Items Screen.,44,latin-1/ascii
+0x554E20,262,0x00555238,0x00558F00,\x07ZFind out hidden moves from this scroll.,44,latin-1/ascii
+0x554E20,263,0x0055523C,0x00558F30,\x07ZView this Hot Tip on your Items Screen.,44,latin-1/ascii
+0x554E20,264,0x00555240,0x00558F00,\x07ZFind out hidden moves from this scroll.,44,latin-1/ascii
+0x554E20,265,0x00555244,0x00558F30,\x07ZView this Hot Tip on your Items Screen.,44,latin-1/ascii
+0x554E20,266,0x00555248,0x00558F60,\x07ZPhoebe will appear in the Character Menu.,46,latin-1/ascii
+0x554E20,267,0x0055524C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,268,0x00555250,0x00558F90,\x07ZBrad will appear in the Character Menu.,44,latin-1/ascii
+0x554E20,269,0x00555254,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,270,0x00555258,0x00558FC0,\x07ZRenee will appear in the Character Menu.,45,latin-1/ascii
+0x554E20,271,0x0055525C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,272,0x00555260,0x00558FF0,\x07ZThe character chosen will play for you in VS Mode.,55,latin-1/ascii
+0x554E20,273,0x00555264,0x00559030,\x07ZNumber of coupons will determine character strength.,57,latin-1/ascii
+0x554E20,274,0x00555268,0x00559070,\x07ZA-class item gone through quality inspection.,50,latin-1/ascii
+0x554E20,275,0x0055526C,0x005590A0,\x07ZEnables longer distance than a B-class item.,49,latin-1/ascii
+0x554E20,276,0x00555270,0x00559070,\x07ZA-class item gone through quality inspection.,50,latin-1/ascii
+0x554E20,277,0x00555274,0x005590D0,\x07ZMore precise than a B-class item.,38,latin-1/ascii
+0x554E20,278,0x00555278,0x00559070,\x07ZA-class item gone through quality inspection.,50,latin-1/ascii
+0x554E20,279,0x0055527C,0x00559100,\x07ZThe spin this club shows is pure art.,42,latin-1/ascii
+0x554E20,280,0x00555280,0x00559070,\x07ZA-class item gone through quality inspection.,50,latin-1/ascii
+0x554E20,281,0x00555284,0x00559130,\x07ZPerfection pushes golfers to the limits.,45,latin-1/ascii
+0x554E20,282,0x00555288,0x00559070,\x07ZA-class item gone through quality inspection.,50,latin-1/ascii
+0x554E20,283,0x0055528C,0x00559160,\x07ZAdditional head polishing achieves extra distance.,55,latin-1/ascii
+0x554E20,284,0x00555290,0x005591A0,\x07ZMasterpiece that was born out of production.,49,latin-1/ascii
+0x554E20,285,0x00555294,0x005591D0,\x07ZStaggering distance is achieved with this item.,52,latin-1/ascii
+0x554E20,286,0x00555298,0x005591A0,\x07ZMasterpiece that was born out of production.,49,latin-1/ascii
+0x554E20,287,0x0055529C,0x00559210,\x07ZEnables shots as difficult as threading a needle.,54,latin-1/ascii
+0x554E20,288,0x005552A0,0x005591A0,\x07ZMasterpiece that was born out of production.,49,latin-1/ascii
+0x554E20,289,0x005552A4,0x00559250,\x07ZGives off more spin than the designer ever intended.,57,latin-1/ascii
+0x554E20,290,0x005552A8,0x005591A0,\x07ZMasterpiece that was born out of production.,49,latin-1/ascii
+0x554E20,291,0x005552AC,0x00559290,\x07ZWitness the true performance of an Infinity Club.,54,latin-1/ascii
+0x554E20,292,0x005552B0,0x005591A0,\x07ZMasterpiece that was born out of production.,49,latin-1/ascii
+0x554E20,293,0x005552B4,0x005592D0,\x07ZThe craftsman's touch enables shocking distance.,53,latin-1/ascii
+0x554E20,294,0x005552B8,0x00559310,\x07ZA wild bird with beautiful red wings.,42,latin-1/ascii
+0x554E20,295,0x005552BC,0x00559340,\x07ZOccasionally seen at Blue Lagoon C.C.,42,latin-1/ascii
+0x554E20,296,0x005552C0,0x00559370,\x07ZMysterious grass with animal-like behavior.,48,latin-1/ascii
+0x554E20,297,0x005552C4,0x005593A0,\x07ZOccasionally seen at Western Valley C.C.,45,latin-1/ascii
+0x554E20,298,0x005552C8,0x005593D0,\x07ZLargest freshwater fish in the world.,42,latin-1/ascii
+0x554E20,299,0x005552CC,0x00559400,\x07ZOccasionally seen at Wild Green C.C.,41,latin-1/ascii
+0x554E20,300,0x005552D0,0x00559430,\x07ZA pirate ship that shows up during bad weather.,52,latin-1/ascii
+0x554E20,301,0x005552D4,0x00559340,\x07ZOccasionally seen at Blue Lagoon C.C.,42,latin-1/ascii
+0x554E20,302,0x005552D8,0x00559470,\x07ZAn animal you only see at the zoo nowadays: a panda! ,58,latin-1/ascii
+0x554E20,303,0x005552DC,0x005594B0,\x07ZOccasionally seen at Silk Road Classic.,44,latin-1/ascii
+0x554E20,304,0x005552E0,0x005594E0,\x07ZA humorous animal with a huge body and big mouth.,54,latin-1/ascii
+0x554E20,305,0x005552E4,0x00559400,\x07ZOccasionally seen at Wild Green C.C.,41,latin-1/ascii
+0x554E20,306,0x005552E8,0x00559520,\x07ZA super-human that hops on a cloud and flies across,56,latin-1/ascii
+0x554E20,307,0x005552EC,0x00559560,\x07Zthe sky. Occasionally seen at Silk Road Classic.,53,latin-1/ascii
+0x554E20,308,0x005552F0,0x005595A0,\x07ZBeautiful delta-winged airplane that travels at sonic,58,latin-1/ascii
+0x554E20,309,0x005552F4,0x005595E0,\x07Zspeed. Occasionally seen at United Forest G.C.,51,latin-1/ascii
+0x554E20,310,0x005552F8,0x00559620,\x07ZA tropical toy that gracefully flies through the air.,58,latin-1/ascii
+0x554E20,311,0x005552FC,0x00559660,\x07ZOccasionally seen at Aloha Beach Resort.,45,latin-1/ascii
+0x554E20,312,0x00555300,0x00559690,\x07ZA mystery train that travels space on rails of light.,58,latin-1/ascii
+0x554E20,313,0x00555304,0x005596D0,\x07ZOccasionally seen at Day Dream G.C.,40,latin-1/ascii
+0x554E20,314,0x00555308,0x00559700,\x07ZCluster of balloons floating across the sky.,49,latin-1/ascii
+0x554E20,315,0x0055530C,0x005596D0,\x07ZOccasionally seen at Day Dream G.C.,40,latin-1/ascii
+0x554E20,316,0x00555310,0x00559730,\x07ZFrequent use of a character or caddie will strengthen,58,latin-1/ascii
+0x554E20,317,0x00555314,0x00559770,\x07Zyour bond with them. Many changes will follow.,51,latin-1/ascii
+0x554E20,318,0x00555318,0x005597B0,\x07ZPress up when setting power and down at impact.,52,latin-1/ascii
+0x554E20,319,0x0055531C,0x005597F0,"\x07ZIf timed correctly, the ball shall rise upwards.",53,latin-1/ascii
+0x554E20,320,0x00555320,0x00559830,\x07ZStrike the pin with super backspin. A blue flame,53,latin-1/ascii
+0x554E20,321,0x00555324,0x00559870,\x07Zwill appear and the ball will home towards the pin.,56,latin-1/ascii
+0x554E20,322,0x00555328,0x005598B0,"\x07ZWhen using Super Back/Top Spin, press hard on the",54,latin-1/ascii
+0x554E20,323,0x0055532C,0x005598F0,\x07Z\x0BC   button during impact to get even more spin.,56,latin-1/ascii
+0x554E20,324,0x00555330,0x00559930,\x07ZApply the right amount of pressure to the \x0BC   button,61,latin-1/ascii
+0x554E20,325,0x00555334,0x00559970,"\x07Zwhen determining power, and a Spiral Putt will occur.",58,latin-1/ascii
+0x554E20,326,0x00555338,0x005599B0,\x07ZChange categories using L1\x7FR1 button.,45,latin-1/ascii
+0x554E20,327,0x0055533C,0x005599E0,\x07ZSelect Item using \x0BF   directional buttons.,51,latin-1/ascii
+0x554E20,328,0x00555340,0x00557DE0,\x07ZPractice your putting here.,32,latin-1/ascii
+0x554E20,329,0x00555344,0x00557E00,\x07ZBeginners course with Japanese motifs.,43,latin-1/ascii
+0x554E20,330,0x00555348,0x00557E30,\x07ZPractice your putting here. Advanced course with,53,latin-1/ascii
+0x554E20,331,0x0055534C,0x00557E70,\x07Zmotifs from around the world added.,40,latin-1/ascii
+0x554E20,332,0x00555350,0x00559A10,"\x07ZSelect opponent using \x0BF   directional buttons,",55,latin-1/ascii
+0x554E20,333,0x00555354,0x00559A50,\x07Zthen press \x0BC   to confirm.,35,latin-1/ascii
+0x554E20,334,0x00555358,0x00559A70,\x07ZCharacter icons will change as the VS Mode progresses.,59,latin-1/ascii
+0x554E20,335,0x0055535C,0x00559AB0,\x07ZClear Normal Mode with an Easy or Complete Win.,52,latin-1/ascii
+0x554E20,336,0x00555360,0x00559AF0,\x07ZThere are no players available in this region at,53,latin-1/ascii
+0x554E20,337,0x00555364,0x00559B28,\x07Zthis time.,15,latin-1/ascii
+0x554E20,338,0x00555368,0x00559B40,\x07ZSam is a master of perfection.,35,latin-1/ascii
+0x554E20,339,0x0055536C,0x00559B70,\x07ZClever Chinese golfer with art-like spins!,47,latin-1/ascii
+0x554E20,340,0x00555370,0x00559BA0,\x07ZMysterious Ninja who is very well trained in golf.,55,latin-1/ascii
+0x554E20,341,0x00555374,0x00559BE0,"\x07ZShe has great power, control and spin.",43,latin-1/ascii
+0x554E20,342,0x00555378,0x00559C10,\x07ZA fun loving golfer who is particularly good at spins.,59,latin-1/ascii
+0x554E20,343,0x0055537C,0x00559C50,\x07ZBeat this guy and you'll be the talk of the town.,54,latin-1/ascii
+0x554E20,344,0x00555380,0x00559C90,\x07ZPossesses unparalleled power and technique.,48,latin-1/ascii
+0x554E20,345,0x00555384,0x00559CC0,\x07ZFalcon's shots are straight and powerful.,46,latin-1/ascii
+0x554E20,346,0x00555388,0x00559CF0,\x07ZFavorite weapon - the golf club.,37,latin-1/ascii
+0x554E20,347,0x0055538C,0x00559D20,\x07ZKeep your head up when he's at the tee.,44,latin-1/ascii
+0x554E20,348,0x00555390,0x00559D50,\x07ZChaos is a power hitter all the way.,41,latin-1/ascii
+0x554E20,349,0x00555394,0x00559D80,\x07ZHis overwhelming power will be hard to beat.,49,latin-1/ascii
+0x554E20,350,0x00555398,0x00559DB0,\x07ZMaya is tough and notorious for her distance shots.,56,latin-1/ascii
+0x554E20,351,0x0055539C,0x00559DF0,\x07ZThis golf trainee is the master in sand traps.,51,latin-1/ascii
+0x554E20,352,0x005553A0,0x00559E30,\x07ZShe is intelligent on and off the golf course.,51,latin-1/ascii
+0x554E20,353,0x005553A4,0x00559E70,\x07ZA diginified golfer famous for his power shots.,52,latin-1/ascii
+0x554E20,354,0x005553A8,0x00559EB0,\x07ZYou don't want to mess with this guy.,42,latin-1/ascii
+0x554E20,355,0x005553AC,0x00559EE0,"\x07ZDon't let this ""beginner"" fool you with her age.",53,latin-1/ascii
+0x554E20,356,0x005553B0,0x00559F20,\x07ZThis grandma has improved her game even more.,50,latin-1/ascii
+0x554E20,357,0x005553B4,0x00559F50,\x07ZA very smart player who knows how to play.,47,latin-1/ascii
+0x554E20,358,0x005553B8,0x00559F80,\x07ZWinning in Normal Mode with a character gives you the,58,latin-1/ascii
+0x554E20,359,0x005553BC,0x00559FC0,\x07Zright to use that character.,33,latin-1/ascii
+0x554E20,360,0x005553C0,0x00559FE0,\x07ZWinning in Hard Mode gives you the right to play in,56,latin-1/ascii
+0x554E20,361,0x005553C4,0x0055A018,\x07Zcostumes.,14,latin-1/ascii
+0x554E20,362,0x005553C8,0x0055A030,"\x07ZLacks power, but has excellent consistency.",48,latin-1/ascii
+0x554E20,363,0x005553CC,0x0055A060,"\x07ZA cheerful, energetic girl. Perfect for beginners.",55,latin-1/ascii
+0x554E20,364,0x005553D0,0x0055A0A0,\x07ZGifted teenager who's good at any sport.,45,latin-1/ascii
+0x554E20,365,0x005553D4,0x0055A0D0,\x07ZOvercome the lack of power and he should score well.,57,latin-1/ascii
+0x554E20,366,0x005553D8,0x0055A110,\x07ZExcellent choice for novice players.,41,latin-1/ascii
+0x554E20,367,0x005553DC,0x0055A140,"\x07ZGreat impact, and a natural in the 'sandbox'.",50,latin-1/ascii
+0x554E20,368,0x005553E0,0x0055A170,"\x07ZBold, straightforward and great consistency.",49,latin-1/ascii
+0x554E20,369,0x005553E4,0x0055A1A0,\x07ZOnly weakness is in his curveballs.,40,latin-1/ascii
+0x554E20,370,0x005553E8,0x0055A1D0,\x07ZGreat accuracy... resulting from her Ninja heritage?,57,latin-1/ascii
+0x554E20,371,0x005553EC,0x0055A210,"\x07ZFor some reason, not good in the sand trap.",48,latin-1/ascii
+0x554E20,372,0x005553F0,0x0055A240,"\x07ZNot just a fun character to play,",38,latin-1/ascii
+0x554E20,373,0x005553F4,0x0055A270,\x07Zbut he is also a master of spins and curve balls.,54,latin-1/ascii
+0x554E20,374,0x005553F8,0x0055A2B0,\x07ZEx-wrestler who's a pure power hitter. Comfortable in,58,latin-1/ascii
+0x554E20,375,0x005553FC,0x0055A2F0,"\x07Zthe rough, but struggles with finer moves.",47,latin-1/ascii
+0x554E20,376,0x00555400,0x0055A320,"\x07ZLike Emma, a beginner's favorite. Good in the rough",56,latin-1/ascii
+0x554E20,377,0x00555404,0x0055A360,"\x07Zand sand traps. Not surprising, being a dog...",51,latin-1/ascii
+0x554E20,378,0x00555408,0x0055A3A0,\x07ZHer low powerful trajectory cuts through the wind.,55,latin-1/ascii
+0x554E20,379,0x0055540C,0x0055A3E0,\x07ZMore powerful than most men. Does well in deep rough.,58,latin-1/ascii
+0x554E20,380,0x00555410,0x0055A420,\x07ZHe has great power and strength.,37,latin-1/ascii
+0x554E20,381,0x00555414,0x0055A450,\x07ZToo bad he's a bit weak with the approach shots.,53,latin-1/ascii
+0x554E20,382,0x00555418,0x0055A490,\x07ZHer super accurate shots prove her intellect.,50,latin-1/ascii
+0x554E20,383,0x0055541C,0x0055A4C0,\x07ZShe hates fatigues and tall grass.,39,latin-1/ascii
+0x554E20,384,0x00555420,0x0055A4F0,\x07ZMan of mystery with overwhelming power and presence.,57,latin-1/ascii
+0x554E20,385,0x00555424,0x0055A530,\x07ZWhy is it that he's never been seen in the rain?,53,latin-1/ascii
+0x554E20,386,0x00555428,0x0055A570,\x07ZA familiar golfer/caddie Mel.,34,latin-1/ascii
+0x554E20,387,0x0055542C,0x0055A590,\x07ZHe loves the sand trap!,28,latin-1/ascii
+0x554E20,388,0x00555430,0x0055A5B0,"\x07ZHe loves to show off his flashiness,",41,latin-1/ascii
+0x554E20,389,0x00555434,0x0055A5E0,\x07Zas well as his excellent accuracy shots.,45,latin-1/ascii
+0x554E20,390,0x00555438,0x0055A610,\x07ZPerfect for beginners. Poor distance but solid,51,latin-1/ascii
+0x554E20,391,0x0055543C,0x0055A650,\x07Zimpact. Use Big Air gear to compensate for weak power.,59,latin-1/ascii
+0x554E20,392,0x00555440,0x0055A690,\x07ZTough impact makes her suitable for advanced players.,58,latin-1/ascii
+0x554E20,393,0x00555444,0x0055A6D0,"\x07ZExceptional control, but difficulty with sand shots.",57,latin-1/ascii
+0x554E20,394,0x00555448,0x0055A710,"\x07ZA true power-hitter, but has horrible control and",54,latin-1/ascii
+0x554E20,395,0x0055544C,0x0055A750,\x07Zcouldn't produce decent spin to save his life.,51,latin-1/ascii
+0x554E20,396,0x00555450,0x0055A790,\x07ZOverwhelming power and backspin. For advanced,50,latin-1/ascii
+0x554E20,397,0x00555454,0x0055A7C0,"\x07Zplayers only, but a powerful weapon when mastered.",55,latin-1/ascii
+0x554E20,398,0x00555458,0x0055A800,\x07ZA well-rounded player with ferocious sidespin and,54,latin-1/ascii
+0x554E20,399,0x0055545C,0x0055A840,\x07Zbackspin. Keep her out of the sand traps.,46,latin-1/ascii
+0x554E20,400,0x00555460,0x0055A870,"\x07ZAbsolute tops in power, control and spin. Narrow",53,latin-1/ascii
+0x554E20,401,0x00555464,0x0055A8B0,\x07Zimpact range and a tendency to 'choke'.,44,latin-1/ascii
+0x554E20,402,0x00555468,0x0055A8E0,\x07ZA true power-hitter with exceptional control.,50,latin-1/ascii
+0x554E20,403,0x0055546C,0x0055A910,\x07ZHas a hard time producing spins.,37,latin-1/ascii
+0x554E20,404,0x00555470,0x0055A940,\x07ZTough impact makes him suitable for advanced players.,58,latin-1/ascii
+0x554E20,405,0x00555474,0x0055A980,\x07ZGood with control and spin shots.,38,latin-1/ascii
+0x554E20,406,0x00555478,0x0055A9B0,\x07ZHis favorite club is an omni-wrench.,41,latin-1/ascii
+0x554E20,407,0x0055547C,0x0055A9E0,\x07ZTotal destruction is par for the course.,45,latin-1/ascii
+0x554E20,408,0x00555480,0x0055AA10,\x07ZHero extraordinaire.,25,latin-1/ascii
+0x554E20,409,0x00555484,0x0055AA30,\x07ZLoves racing and fighting.,31,latin-1/ascii
+0x554E20,410,0x00555488,0x0055AA50,\x07ZCannot use this character.,31,latin-1/ascii
+0x554E20,411,0x0055548C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,412,0x00555490,0x0055AA70,\x07ZChoose character outfit.,29,latin-1/ascii
+0x554E20,413,0x00555494,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,414,0x00555498,0x0055AA90,\x07ZThis character cannot be used because it does not meet,59,latin-1/ascii
+0x554E20,415,0x0055549C,0x0055AAD0,\x07Zthe criteria required for this tournament.,47,latin-1/ascii
+0x554E20,416,0x005554A0,0x0055AB00,\x07ZChoose your caddie using \x0BE  .,38,latin-1/ascii
+0x554E20,417,0x005554A4,0x0055AB30,\x07ZSelect the costume color using \x0BG  .,44,latin-1/ascii
+0x554E20,418,0x005554A8,0x0055AB60,\x07]Wind strength \x07Zselection.,34,latin-1/ascii
+0x554E20,419,0x005554AC,0x0055AB80,\x07ZChoose using \x0BE   directional buttons.,46,latin-1/ascii
+0x554E20,420,0x005554B0,0x0055ABB0,\x07ZSet \x07]handicap\x07Z.,28,latin-1/ascii
+0x554E20,421,0x005554B4,0x0055ABD0,\x07ZSelect using \x0BC   button.,33,latin-1/ascii
+0x554E20,422,0x005554B8,0x0055ABF0,\x07ZSet \x07]points match\x07Z ON/OFF.,39,latin-1/ascii
+0x554E20,423,0x005554BC,0x0055AC10,\x07ZSelect using \x0BE   directional buttons.,46,latin-1/ascii
+0x554E20,424,0x005554C0,0x0055AC40,\x07ZBetting applied. Multiple selections allowed.,50,latin-1/ascii
+0x554E20,425,0x005554C4,0x0055ABD0,\x07ZSelect using \x0BC   button.,33,latin-1/ascii
+0x554E20,426,0x005554C8,0x0055AC70,\x07ZSet HSGF! Rule. Multiple rules allowed.,44,latin-1/ascii
+0x554E20,427,0x005554CC,0x0055ABD0,\x07ZSelect using \x0BC   button.,33,latin-1/ascii
+0x554E20,428,0x005554D0,0x0055ACA0,\x07]Use Pinch-Hit Coupon.,26,latin-1/ascii
+0x554E20,429,0x005554D4,0x0055ABD0,\x07ZSelect using \x0BC   button.,33,latin-1/ascii
+0x554E20,430,0x005554D8,0x0055ACC0,"\x07ZGo to the course in ""\x07]Easy Mode\x07Z""",46,latin-1/ascii
+0x554E20,431,0x005554DC,0x0055ACF0,"\x07Zusing ""Everybody's Club set"".",34,latin-1/ascii
+0x554E20,432,0x005554E0,0x0055AD10,"\x07ZGo to the course in ""\x07]Standard Mode\x07Z"".",51,latin-1/ascii
+0x554E20,433,0x005554E4,0x0055AD40,\x07ZHave a great game!,23,latin-1/ascii
+0x554E20,434,0x005554E8,0x0055AD60,"\x07ZAll players will go to the course in ""\x07]Easy Mode\x07Z"".",64,latin-1/ascii
+0x554E20,435,0x005554EC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,436,0x005554F0,0x0055ADA0,\x07ZGo to course with these,28,latin-1/ascii
+0x554E20,437,0x005554F4,0x0055ADC0,\x07Zsettings?,14,latin-1/ascii
+0x554E20,438,0x005554F8,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,439,0x005554FC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,440,0x00555500,0x0055ADD0,\x07]+2 for landing in the rough.,33,latin-1/ascii
+0x554E20,441,0x00555504,0x0055ADF0,\x07ZA penalty is issued.,25,latin-1/ascii
+0x554E20,442,0x00555508,0x0055AE10,\x07]+2 for landing in the sand trap.,37,latin-1/ascii
+0x554E20,443,0x0055550C,0x0055ADF0,\x07ZA penalty is issued.,25,latin-1/ascii
+0x554E20,444,0x00555510,0x0055AE40,\x07]+2 for hitting a tree.,27,latin-1/ascii
+0x554E20,445,0x00555514,0x0055ADF0,\x07ZA penalty is issued.,25,latin-1/ascii
+0x554E20,446,0x00555518,0x0055AE60,\x07]Backspins will be made ineffective.,40,latin-1/ascii
+0x554E20,447,0x0055551C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,448,0x00555520,0x0055AE90,\x07ZCup will become larger than normal.,40,latin-1/ascii
+0x554E20,449,0x00555524,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,450,0x00555528,0x0055AEC0,\x07ZCalculate handicap using hidden hole.,42,latin-1/ascii
+0x554E20,451,0x0055552C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,452,0x00555530,0x0055AEF0,\x07ZSet handicap for \x07Y1P\x07Z using \x0BD   directional buttons.,69,latin-1/ascii
+0x554E20,453,0x00555534,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,454,0x00555538,0x0055AF30,\x07ZSet handicap for \x07[2P\x07Z using \x0BD   directional buttons.,69,latin-1/ascii
+0x554E20,455,0x0055553C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,456,0x00555540,0x0055AF70,\x07ZSet handicap for \x07]3P\x07Z using \x0BD   directional buttons.,69,latin-1/ascii
+0x554E20,457,0x00555544,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,458,0x00555548,0x0055AFB0,\x07ZSet handicap for \x07\4P\x07Z using \x0BD   directional buttons.,69,latin-1/ascii
+0x554E20,459,0x0055554C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,460,0x00555550,0x0055AFF0,\x07ZIncrease number of Pinch-Hit Coupons used to add power,59,latin-1/ascii
+0x554E20,461,0x00555554,0x0055B030,\x07Zto pinch-hitter. Use \x0BD   directional buttons to set up.,64,latin-1/ascii
+0x554E20,462,0x00555558,0x0055B070,\x07YNo changes allowed.,24,latin-1/ascii
+0x554E20,463,0x0055555C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,464,0x00555560,0x0055B090,\x07ZLoading data...,20,latin-1/ascii
+0x554E20,465,0x00555564,0x0055B0B0,\x07ZDo not remove memory card (8MB) (for PlayStation\x1E2).,60,latin-1/ascii
+0x554E20,466,0x00555568,0x0055B0F0,\x07ZNo memory card (8MB) (for PlayStation\x1E2) found in,57,latin-1/ascii
+0x554E20,467,0x0055556C,0x0055B130,\x07ZMEMORY CARD slot 1. Retry?,31,latin-1/ascii
+0x554E20,468,0x00555570,0x0055B150,\x07ZHSGF! play data not found. Insert memory card (8MB),56,latin-1/ascii
+0x554E20,469,0x00555574,0x0055B190,\x07Z(for PlayStation\x1E2) with HSGF! play data.,49,latin-1/ascii
+0x554E20,470,0x00555578,0x0055B1C0,\x07ZSelect play data to be loaded.,35,latin-1/ascii
+0x554E20,471,0x0055557C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,472,0x00555580,0x0055B1F0,\x07ZLoad this play data?,25,latin-1/ascii
+0x554E20,473,0x00555584,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,474,0x00555588,0x0055B090,\x07ZLoading data...,20,latin-1/ascii
+0x554E20,475,0x0055558C,0x0055B210,\x07ZDo not extract or insert memory card (PS2).,48,latin-1/ascii
+0x554E20,476,0x00555590,0x0055B240,\x07ZPlay data loaded successfully.,35,latin-1/ascii
+0x554E20,477,0x00555594,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,478,0x00555598,0x0055B270,\x07ZFailed to load play data.,30,latin-1/ascii
+0x554E20,479,0x0055559C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,480,0x005555A0,0x0055B270,\x07ZFailed to load play data.,30,latin-1/ascii
+0x554E20,481,0x005555A4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,482,0x005555A8,0x0055B290,\x07ZChecking data... Do not remove memory card (8MB),53,latin-1/ascii
+0x554E20,483,0x005555AC,0x0055B2D0,\x07Z(for PlayStation\x1E2).,28,latin-1/ascii
+0x554E20,484,0x005555B0,0x0055B090,\x07ZLoading data...,20,latin-1/ascii
+0x554E20,485,0x005555B4,0x0055B0B0,\x07ZDo not remove memory card (8MB) (for PlayStation\x1E2).,60,latin-1/ascii
+0x554E20,486,0x005555B8,0x0055B2F0,\x07ZNo memory card (8MB) (for PlayStation\x1E2) inserted in,60,latin-1/ascii
+0x554E20,487,0x005555BC,0x0055B330,\x07ZMEMORY CARD slot 1. Continue without saving?,49,latin-1/ascii
+0x554E20,488,0x005555C0,0x0055B360,\x07ZMemory card (8MB) (for PlayStation\x1E2) is,48,latin-1/ascii
+0x554E20,489,0x005555C4,0x0055B390,\x07Zunformatted. Do you want to format it?,43,latin-1/ascii
+0x554E20,490,0x005555C8,0x0055B3C0,\x07ZNo play data detected.,27,latin-1/ascii
+0x554E20,491,0x005555CC,0x0055B3E0,\x07ZCreate new file?,21,latin-1/ascii
+0x554E20,492,0x005555D0,0x0055B400,\x07ZPlay data cannot be found.,31,latin-1/ascii
+0x554E20,493,0x005555D4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,494,0x005555D8,0x0055B420,\x07ZThere is insufficient space on the memory card (PS2).,58,latin-1/ascii
+0x554E20,495,0x005555DC,0x0055B460,\x07ZAt least 801KB is needed to save this game.,48,latin-1/ascii
+0x554E20,496,0x005555E0,0x0055B490,\x07ZSelect location to which data should be saved.,51,latin-1/ascii
+0x554E20,497,0x005555E4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,498,0x005555E8,0x0055B4D0,\x07ZPlay data already exists.,30,latin-1/ascii
+0x554E20,499,0x005555EC,0x0055B4F0,\x07ZOverwrite existing data?,29,latin-1/ascii
+0x554E20,500,0x005555F0,0x0055B510,\x07ZFormatting.,16,latin-1/ascii
+0x554E20,501,0x005555F4,0x0055B520,\x07ZPlease do not remove memory card (PS2).,44,latin-1/ascii
+0x554E20,502,0x005555F8,0x0055B550,\x07\Creating Save File.,24,latin-1/ascii
+0x554E20,503,0x005555FC,0x0055B520,\x07ZPlease do not remove memory card (PS2).,44,latin-1/ascii
+0x554E20,504,0x00555600,0x0055B570,\x07ZSaving play data.,22,latin-1/ascii
+0x554E20,505,0x00555604,0x0055B520,\x07ZPlease do not remove memory card (PS2).,44,latin-1/ascii
+0x554E20,506,0x00555608,0x0055B590,\x07ZPlay data was saved successfully.,38,latin-1/ascii
+0x554E20,507,0x0055560C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,508,0x00555610,0x0055B5C0,\x07ZPlay data was unable to save.,34,latin-1/ascii
+0x554E20,509,0x00555614,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,510,0x00555618,0x0055B5E0,\x07ZCreate play data.,22,latin-1/ascii
+0x554E20,511,0x0055561C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,512,0x00555620,0x0055B600,\x07ZOverwrite current play data?,33,latin-1/ascii
+0x554E20,513,0x00555624,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,514,0x00555628,0x0055B620,\x07ZMemory card (PS2) could not be formatted.,46,latin-1/ascii
+0x554E20,515,0x0055562C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,516,0x00555630,0x0055B650,\x07ZSave File could not be created.,36,latin-1/ascii
+0x554E20,517,0x00555634,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,518,0x00555638,0x0055B680,\x07ZData cannot be saved. Try again?,37,latin-1/ascii
+0x554E20,519,0x0055563C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,520,0x00555640,0x0055B290,\x07ZChecking data... Do not remove memory card (8MB),53,latin-1/ascii
+0x554E20,521,0x00555644,0x0055B2D0,\x07Z(for PlayStation\x1E2).,28,latin-1/ascii
+0x554E20,522,0x00555648,0x0055B6B0,\x07ZName play data.,20,latin-1/ascii
+0x554E20,523,0x0055564C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,524,0x00555650,0x0055B6D0,\x07ZAre you sure you want to use this name?,44,latin-1/ascii
+0x554E20,525,0x00555654,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,526,0x00555658,0x0055B700,\x07ZPlayer's Overall Status.,29,latin-1/ascii
+0x554E20,527,0x0055565C,0x0055B720,\x07ZOfficial record of past matches.,37,latin-1/ascii
+0x554E20,528,0x00555660,0x0055B750,\x07ZAverage Putt Success Rate across all courses.,50,latin-1/ascii
+0x554E20,529,0x00555664,0x0055B780,\x07ZOverall Status in short courses.,37,latin-1/ascii
+0x554E20,530,0x00555668,0x0055B7B0,"\x07ZUse L1\x7FR1 to change categories, \x0B@   to change tees.",63,latin-1/ascii
+0x554E20,531,0x0055566C,0x0055B7F0,\x07ZCurrent level.,19,latin-1/ascii
+0x554E20,532,0x00555670,0x0055B810,\x07ZTourney Stage.,19,latin-1/ascii
+0x554E20,533,0x00555674,0x0055B830,\x07ZCurrent points.(Use to make purchases in shops.),53,latin-1/ascii
+0x554E20,534,0x00555678,0x0055B870,\x07ZTotal number of Tournament/VS/Mini-golf games played.,58,latin-1/ascii
+0x554E20,535,0x0055567C,0x0055B8B0,\x07ZTotal tournament wins.,27,latin-1/ascii
+0x554E20,536,0x00555680,0x0055B8D0,\x07ZBest score.,16,latin-1/ascii
+0x554E20,537,0x00555684,0x0055B8E0,\x07ZMost points in a round.,28,latin-1/ascii
+0x554E20,538,0x00555688,0x0055B900,\x07ZLongest successful putt.,29,latin-1/ascii
+0x554E20,539,0x0055568C,0x0055B920,\x07ZLongest successful chip-in.,32,latin-1/ascii
+0x554E20,540,0x00555690,0x0055B940,\x07ZLongest tee shot.,22,latin-1/ascii
+0x554E20,541,0x00555694,0x0055B960,\x07ZSuccess rate of first shot on the fairway/green.,53,latin-1/ascii
+0x554E20,542,0x00555698,0x0055B9A0,\x07ZSuccess rate of ball on to green in less than par -2.,58,latin-1/ascii
+0x554E20,543,0x0055569C,0x0055B9E0,\x07ZSuccess rate for achieving perfect impact on a shot.,57,latin-1/ascii
+0x554E20,544,0x005556A0,0x0055BA20,\x07ZAverage distance to cup after par-on shot.,47,latin-1/ascii
+0x554E20,545,0x005556A4,0x0055BA50,\x07ZScore for Mt. Sakura C.C.,30,latin-1/ascii
+0x554E20,546,0x005556A8,0x0055BA70,\x07ZScore for Aloha Beach Resort.,34,latin-1/ascii
+0x554E20,547,0x005556AC,0x0055BA90,\x07ZScore for Western Valley C.C.,34,latin-1/ascii
+0x554E20,548,0x005556B0,0x0055BAB0,\x07ZScore for Bagpipe Classic.,31,latin-1/ascii
+0x554E20,549,0x005556B4,0x0055BAD0,\x07ZScore for United Forest G.C.,33,latin-1/ascii
+0x554E20,550,0x005556B8,0x0055BAF0,\x07ZScore for Northern Fox C.C.,32,latin-1/ascii
+0x554E20,551,0x005556BC,0x0055BB10,\x07ZScore for Day Dream G.C.,29,latin-1/ascii
+0x554E20,552,0x005556C0,0x0055BB30,\x07ZScore for Wild Green C.C.,30,latin-1/ascii
+0x554E20,553,0x005556C4,0x0055BB50,\x07ZScore for Silk Road Classic.,33,latin-1/ascii
+0x554E20,554,0x005556C8,0x0055BB70,\x07ZScore for Blue Lagoon C.C.,31,latin-1/ascii
+0x554E20,555,0x005556CC,0x0055BB90,\x07ZScore for Fujizakura C.C.,30,latin-1/ascii
+0x554E20,556,0x005556D0,0x0055BBB0,\x07ZScore for Kawana Hotel G.C.,32,latin-1/ascii
+0x554E20,557,0x005556D4,0x0055BBD0,\x07ZPutt Success Rate at Mt. Sakura C.C.,41,latin-1/ascii
+0x554E20,558,0x005556D8,0x0055BC00,\x07ZPutt Success Rate at Aloha Beach Resort.,45,latin-1/ascii
+0x554E20,559,0x005556DC,0x0055BC30,\x07ZPutt Success Rate at Western Valley C.C.,45,latin-1/ascii
+0x554E20,560,0x005556E0,0x0055BC60,\x07ZPutt Success Rate at Bagpipe Classic.,42,latin-1/ascii
+0x554E20,561,0x005556E4,0x0055BC90,\x07ZPutt Success Rate at United Forest G.C.,44,latin-1/ascii
+0x554E20,562,0x005556E8,0x0055BCC0,\x07ZPutt Success Rate at Northern Fox C.C.,43,latin-1/ascii
+0x554E20,563,0x005556EC,0x0055BCF0,\x07ZPutt Success Rate at Day Dream G.C.,40,latin-1/ascii
+0x554E20,564,0x005556F0,0x0055BD20,\x07ZPutt Success Rate at Wild Green C.C.,41,latin-1/ascii
+0x554E20,565,0x005556F4,0x0055BD50,\x07ZPutt Success Rate at Silk Road Classic.,44,latin-1/ascii
+0x554E20,566,0x005556F8,0x0055BD80,\x07ZPutt Success Rate at Blue Lagoon C.C.,42,latin-1/ascii
+0x554E20,567,0x005556FC,0x0055BDB0,\x07ZPutt Success Rate at Fujizakura C.C.,41,latin-1/ascii
+0x554E20,568,0x00555700,0x0055BDE0,\x07ZPutt Success Rate at Kawana Hotel G.C.,43,latin-1/ascii
+0x554E20,569,0x00555704,0x0055B8D0,\x07ZBest score.,16,latin-1/ascii
+0x554E20,570,0x00555708,0x0055B8E0,\x07ZMost points in a round.,28,latin-1/ascii
+0x554E20,571,0x0055570C,0x0055B900,\x07ZLongest successful putt.,29,latin-1/ascii
+0x554E20,572,0x00555710,0x0055B920,\x07ZLongest successful chip-in.,32,latin-1/ascii
+0x554E20,573,0x00555714,0x0055BE10,\x07ZAverage no. of putts taken.,32,latin-1/ascii
+0x554E20,574,0x00555718,0x0055BE30,\x07ZRate of success for getting first shot on green.,53,latin-1/ascii
+0x554E20,575,0x0055571C,0x0055BE70,\x07ZAverage distance to cup after first shot.,46,latin-1/ascii
+0x554E20,576,0x00555720,0x0055BEA0,\x07ZTotal no. of hole-in-ones.,31,latin-1/ascii
+0x554E20,577,0x00555724,0x0055BEC0,\x07ZProbable success rate for achieving hole-in-one.,53,latin-1/ascii
+0x554E20,578,0x00555728,0x0055BF00,\x07ZSelect game mode.,22,latin-1/ascii
+0x554E20,579,0x0055572C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,580,0x00555730,0x0055BF20,\x07ZSelect course.,19,latin-1/ascii
+0x554E20,581,0x00555734,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,582,0x00555738,0x0055BF40,\x07ZSelect number of holes in round.,37,latin-1/ascii
+0x554E20,583,0x0055573C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,584,0x00555740,0x0055BF70,\x07ZSelect tee and mirrored course.,36,latin-1/ascii
+0x554E20,585,0x00555744,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,586,0x00555748,0x0055BFA0,\x07ZSelect skill.,18,latin-1/ascii
+0x554E20,587,0x0055574C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,588,0x00555750,0x0055BFB0,\x07ZSelect shot time limit.,28,latin-1/ascii
+0x554E20,589,0x00555754,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,590,0x00555758,0x0055BFD0,\x07ZCreate password to limit access to your game.,50,latin-1/ascii
+0x554E20,591,0x0055575C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,592,0x00555760,0x0055C000,\x07ZPenalty +2 hits if ball lands on rough.,44,latin-1/ascii
+0x554E20,593,0x00555764,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,594,0x00555768,0x0055C030,\x07ZPenalty +2 hits if ball lands in sand trap.,48,latin-1/ascii
+0x554E20,595,0x0055576C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,596,0x00555770,0x0055C060,\x07ZPenalty +2 hits if ball hits a tree.,41,latin-1/ascii
+0x554E20,597,0x00555774,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,598,0x00555778,0x0055C090,\x07ZDisable backspin.,22,latin-1/ascii
+0x554E20,599,0x0055577C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,600,0x00555780,0x0055C0B0,"\x07ZAvailable clubs limited to 1W, 3W, 7I, PW, and PT.",55,latin-1/ascii
+0x554E20,601,0x00555784,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,602,0x00555788,0x0055C0F0,\x07ZIncrease size of cup.,26,latin-1/ascii
+0x554E20,603,0x0055578C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,604,0x00555790,0x0055C110,\x07ZDetermines win/loss with score and points.,47,latin-1/ascii
+0x554E20,605,0x00555794,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,606,0x00555798,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,607,0x0055579C,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,608,0x005557A0,0x0055C140,\x07ZCreate a new game?,23,latin-1/ascii
+0x554E20,609,0x005557A4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,610,0x005557A8,0x0055C160,\x07ZChange rules?,18,latin-1/ascii
+0x554E20,611,0x005557AC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,612,0x005557B0,0x0055C170,\x07ZCancel creating game?,26,latin-1/ascii
+0x554E20,613,0x005557B4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,614,0x005557B8,0x0055C190,\x07ZCancel changing rules?,27,latin-1/ascii
+0x554E20,615,0x005557BC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,616,0x005557C0,0x0055C1B0,\x07ZCannot change courses due to regulations.,46,latin-1/ascii
+0x554E20,617,0x005557C4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,618,0x005557C8,0x0055C1E0,\x07ZYou cannot play \x07]Mini-golf\x07Z with \x07YCPU\x07Z.,60,latin-1/ascii
+0x554E20,619,0x005557CC,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,620,0x005557D0,0x0055C230,\x07ZYou can take a Stage Trial.,32,latin-1/ascii
+0x554E20,621,0x005557D4,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,622,0x005557D8,0x0055C250,\x07YThis course is not available yet.,38,latin-1/ascii
+0x554E20,623,0x005557DC,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,624,0x005557E0,0x0055C280,"\x07ZSet to mirrored course \x0BD  , Set to back tee \x0B@  ,",61,latin-1/ascii
+0x554E20,625,0x005557E4,0x0055C2C0,"\x07ZSet to advanced mode SELECT, Choose course \x0BE  .",56,latin-1/ascii
+0x554E20,626,0x005557E8,0x0055C280,"\x07ZSet to mirrored course \x0BD  , Set to back tee \x0B@  ,",61,latin-1/ascii
+0x554E20,627,0x005557EC,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,628,0x005557F0,0x0055C300,"\x07ZSet to mirrored course \x0BD  ,",36,latin-1/ascii
+0x554E20,629,0x005557F4,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,630,0x005557F8,0x0055C210,\x07ZChoose course \x0BE  .,27,latin-1/ascii
+0x554E20,631,0x005557FC,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,632,0x00555800,0x0055C320,\x07ZChoose either a par 3 course or Mini-golf.,47,latin-1/ascii
+0x554E20,633,0x00555804,0x0055C350,\x07ZSelect using \x0BE  .,26,latin-1/ascii
+0x554E20,634,0x00555808,0x0055C370,"\x07ZChange number of players using \x0BE   directional buttons,",64,latin-1/ascii
+0x554E20,635,0x0055580C,0x0055C3B0,\x07Zchoose controller using \x0BD   directional buttons.,57,latin-1/ascii
+0x554E20,636,0x00555810,0x0055C3F0,"\x07ZChoose player using \x0BE   directional buttons,",53,latin-1/ascii
+0x554E20,637,0x00555814,0x0055C3B0,\x07Zchoose controller using \x0BD   directional buttons.,57,latin-1/ascii
+0x554E20,638,0x00555818,0x0055C420,\x07ZYou have not defeated this character yet.,46,latin-1/ascii
+0x554E20,639,0x0055581C,0x0055C450,\x07ZYou can challenge this character in Hard Mode now.,55,latin-1/ascii
+0x554E20,640,0x00555820,0x0055C490,\x07ZFinish Easy Win to play the Hard Mode.,43,latin-1/ascii
+0x554E20,641,0x00555824,0x0055C4C0,\x07ZDefeated in Normal & Hard mode.,36,latin-1/ascii
+0x554E20,642,0x00555828,0x0055C4F0,\x07ZDefeated in Normal Mode.,29,latin-1/ascii
+0x554E20,643,0x0055582C,0x0055C510,\x07ZSelect the universe registered in your play data.,54,latin-1/ascii
+0x554E20,644,0x00555830,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,645,0x00555834,0x0055C550,\x07ZNo universe found.,23,latin-1/ascii
+0x554E20,646,0x00555838,0x0055C570,\x07ZPlease press \x0BB   to disconnect.,40,latin-1/ascii
+0x554E20,647,0x0055583C,0x0055C5A0,\x07Z               \x0BD  Scroll     \x0BC  Next,49,latin-1/ascii
+0x554E20,648,0x00555840,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,649,0x00555844,0x0055C5D0,\x07Z                    Do you agree?,38,latin-1/ascii
+0x554E20,650,0x00555848,0x0055C600,\x07Z                      \x0BD  Scroll,40,latin-1/ascii
+0x554E20,651,0x0055584C,0x0055C630,\x07ZConnect to the game server through the Internet.,53,latin-1/ascii
+0x554E20,652,0x00555850,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,653,0x00555854,0x0055C670,\x07ZSelect Your Network Configuration file,43,latin-1/ascii
+0x554E20,654,0x00555858,0x0055C6A0,\x07Zon memory card (PS2).,26,latin-1/ascii
+0x554E20,655,0x0055585C,0x0055C6C0,\x07ZCreate/edit Your Network Configuration file,48,latin-1/ascii
+0x554E20,656,0x00555860,0x0055C6A0,\x07Zon memory card (PS2).,26,latin-1/ascii
+0x554E20,657,0x00555864,0x0055C6F0,\x07ZUser name and password will be autosaved.,46,latin-1/ascii
+0x554E20,658,0x00555868,0x0055B520,\x07ZPlease do not remove memory card (PS2).,44,latin-1/ascii
+0x554E20,659,0x0055586C,0x0055C720,\x07ZChoose MEMORY CARD slot and,32,latin-1/ascii
+0x554E20,660,0x00555870,0x0055C740,\x07Zselect Your Network Configuration file.,44,latin-1/ascii
+0x554E20,661,0x00555874,0x0055C770,\x07ZMemory card (PS2) may have been removed.,45,latin-1/ascii
+0x554E20,662,0x00555878,0x0055C7A0,\x07ZCannot connect to game server.,35,latin-1/ascii
+0x554E20,663,0x0055587C,0x0055C7D0,\x07ZCreating account.,22,latin-1/ascii
+0x554E20,664,0x00555880,0x0055C7F0,\x07ZPassword must be at least 6 characters.,44,latin-1/ascii
+0x554E20,665,0x00555884,0x0055C820,\x07ZConnecting to internet...,30,latin-1/ascii
+0x554E20,666,0x00555888,0x0055C840,\x07ZPlease wait.,17,latin-1/ascii
+0x554E20,667,0x0055588C,0x0055C850,"\x07ZIf DNAS authentication process does not end,",49,latin-1/ascii
+0x554E20,668,0x00555890,0x0055C880,\x07Zpress \x0BB   to disconnect from internet.,47,latin-1/ascii
+0x554E20,669,0x00555894,0x0055C8B0,\x07ZConnecting to universe server...,37,latin-1/ascii
+0x554E20,670,0x00555898,0x0055C840,\x07ZPlease wait.,17,latin-1/ascii
+0x554E20,671,0x0055589C,0x0055C8E0,\x07ZConnecting to game server...,33,latin-1/ascii
+0x554E20,672,0x005558A0,0x0055C840,\x07ZPlease wait.,17,latin-1/ascii
+0x554E20,673,0x005558A4,0x0055C900,\x07ZPlease choose to retry or disconnect.,42,latin-1/ascii
+0x554E20,674,0x005558A8,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,675,0x005558AC,0x0055C930,\x07ZDisconnecting from server and internet...,46,latin-1/ascii
+0x554E20,676,0x005558B0,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,677,0x005558B4,0x00556C58,\x07Z,5,latin-1/ascii
+0x554E20,678,0x005558B8,0x00556C58,\x07Z,5,latin-1/ascii
